@@ -12,7 +12,7 @@ SWE-bench Docker image. swe_runs/TAG/report.json holds the harness result and
 score.py turns it into the "swe" eval. Reruns skip tasks already in preds.json.
 
 The agent and harness live in their own venv so their pins can't disturb the main one.
-Needs Docker Desktop running (Rosetta on, ~150 GB disk limit, ~12 GB memory).
+Needs Docker: Colima (headless) or Docker Desktop, with Rosetta, ~150 GB disk, ~12 GB memory.
 """
 
 import json
@@ -61,7 +61,7 @@ def image(iid):
 
 def docker_ok():
     if subprocess.run(["docker", "info"], capture_output=True).returncode != 0:
-        sys.exit("Docker isn't running. Start Docker Desktop, then rerun.")
+        sys.exit("Docker isn't running. Start Colima (or Docker Desktop), then rerun.")
 
 
 def free_gb():

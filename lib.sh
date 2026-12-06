@@ -3,6 +3,8 @@
 LM="$HOME/.lmstudio/models/local"
 BF="$HOME/ai/models/bf16"
 export PYTHONUNBUFFERED=1
+# Colima (headless Docker): point the Docker SDK used by SWE-bench at its socket
+[ -S "$HOME/.colima/default/docker.sock" ] && export DOCKER_HOST="unix://$HOME/.colima/default/docker.sock"
 
 step() { echo; echo "=== $(date '+%a %H:%M') $*"; }
 free_gb() { df -g "$HOME" | awk 'NR==2 {print $4}'; }
