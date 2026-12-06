@@ -2,3 +2,7 @@
 __pycache__/
 *.pyc
 .DS_Store
+.venv-swe/
+# SWE-bench: per-task trajectories and harness logs stay local; preds.json and report.json are kept
+swe_runs/*/*/
+swe_runs/*/*.log

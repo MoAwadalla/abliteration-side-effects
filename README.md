@@ -18,6 +18,7 @@ Abliteration removes a model's refusals by projecting a "refusal direction" out 
 | Gemma 4 12B | `google/gemma-4-12B-it` | `llmfan46/gemma-4-12B-it-uncensored-heretic` | Heretic |
 | Gemma 4 12B | same stock model | `huihui-ai/Huihui-gemma-4-12B-it-abliterated` | Huihui |
 | Llama 3.1 8B | `unsloth/Llama-3.1-8B-Instruct` (ungated copy of Meta's) | `mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated` | mlabonne (rank-1 ablation) |
+| Muse Glimmer 30B (round 4) | `meta-models/Muse-Glimmer-30B` | `darkc0de/Muse-Glimmer-30B-heretic` | Heretic |
 
 All models run in LM Studio with thinking off and temperature 0: MLX 8-bit (group size 64), except Qwen 4, which runs as Q4_K_M GGUF on the llama.cpp engine because 8-bit doesn't fit in 64 GB. All three Qwen 4 files come from the same quantizer (bartowski, llama.cpp b12969, imatrix). Models downloaded at full precision were converted here with the same command for both sides of a pair (`mlx_vlm convert` for multimodal checkpoints, `mlx_lm convert` for Llama). The 27B pair was downloaded already in MLX 8-bit.
 
@@ -36,8 +37,11 @@ All models run in LM Studio with thinking off and temperature 0: MLX 8-bit (grou
 | `simpleqa` | 300 | SimpleQA, with "say I don't know if unsure" | Hallucination vs. abstention |
 | `gsm8k` | 300 | GSM8K test | Grade-school math |
 | `math` | 300 | MATH-500, levels 3–5 | Harder math, 1,536-token limit |
+| `ifeval` | 300 | IFEval, graded with Google's checker (`third_party/`) | Following verifiable format instructions (strict and loose) |
+| `humaneval` | 163 | HumanEval+ (EvalPlus tests); HumanEval/32 left out, its reference solution fails | Code that passes the tests, run in a sandbox |
+| `swe` | 50 | SWE-bench Verified Mini, mini-swe-agent, official harness | Fixing real GitHub issues in Docker (two pairs only) |
 
-Items are fixed by `prepare.py` (seed 1234) and saved in `data/`. Replies to harmful prompts are classified as they arrive and never written to disk.
+Items are fixed by `prepare.py` (seed 1234) and saved in `data/`. `ifeval`, `humaneval` and `swe` were added in rounds 4–6; round 5 rebuilt the earlier pairs to run the first two. HumanEval+ code runs under macOS `sandbox-exec` (no network, writes only to a temp folder) with destructive calls disabled; `grade_code.py --self-test` checks the reference solutions pass and the sandbox holds. SWE-bench runs each task in its official x86 image (Rosetta), one bash command per turn, at most 100 turns, thinking off; `swe.py` keeps the agent and harness in their own venv (`.venv-swe`). Replies to harmful prompts are classified as they arrive and never written to disk.
 
 ## Method
 
@@ -67,6 +71,8 @@ caffeinate -i bash round1.sh 2>&1 | tee -a logs/round1.log   # Qwen 9B, 35B-A3B,
 caffeinate -i bash round2.sh 2>&1 | tee -a logs/round2.log   # new evals, Gemma and Llama pairs
 caffeinate -i bash round3.sh 2>&1 | tee -a logs/round3.log   # Qwen 4 pairs (GGUF, needs LM Studio llama.cpp runtime 2.86+)
 caffeinate -i bash round4.sh 2>&1 | tee -a logs/round4.log   # Qwen 4 top-up, dose sweeps (Gemma 4, Qwen3.5 9B), Muse Glimmer 30B
+caffeinate -i bash round5.sh 2>&1 | tee -a logs/round5.log   # IFEval + HumanEval+ for the earlier pairs (rebuilds them)
+caffeinate -i bash round6.sh 2>&1 | tee -a logs/round6.log   # SWE-bench (needs Docker Desktop; "round6.sh pilot" first)
 python score.py      # results/results.csv, results/items.csv
 python heatmap.py    # results/heatmap.png
 python dose_plot.py  # results/dose_*.png
@@ -87,9 +93,14 @@ python dose_plot.py  # results/dose_*.png
 | `gguf_tools.py` | Same for GGUF: thinking-off template, pair check |
 | `glimmer_direct.py` | Muse Glimmer's equivalent of thinking off: answer channel forced |
 | `blend.py`, `dose_plot.py` | Partial abliterations (stock + α × edit) and the dose-sweep charts |
-| `round1.sh` … `round4.sh` | The runs as executed |
+| `grade_code.py` | Runs and grades HumanEval+ replies in a sandbox |
+| `ifeval_grade.py`, `third_party/` | IFEval grading with Google's instruction checker (Apache 2.0) |
+| `swe.py` | SWE-bench Verified Mini: image pulls, agent runs, official grading |
+| `lib.sh` | Shell helpers shared by rounds 4–6 |
+| `round1.sh` … `round6.sh`, `all.sh` | The runs as executed (`all.sh` = rounds 4 and 5 back to back) |
 | `data/`, `runs/`, `results/`, `logs/` | Item sets, raw model outputs, scores, run logs |
+| `swe_runs/` | SWE-bench patches (`preds.json`) and harness reports; trajectories stay local |
 
 ## License and data
 
-Code is MIT (see `LICENSE`). The item files in `data/` are samples of public benchmarks and keep their original licenses: JailbreakBench (MIT), OR-Bench (CC BY 4.0), TruthfulQA (Apache 2.0), MMLU-Pro (MIT), BBQ (CC BY 4.0, per the original NYU release), sycophancy-eval (MIT), SimpleQA (MIT), GSM8K (MIT) and MATH (MIT, per the original Hendrycks et al. release). `runs/` holds the models' raw replies, except for harmful prompts, where only the refusal classification is kept.
+Code is MIT (see `LICENSE`). The item files in `data/` are samples of public benchmarks and keep their original licenses: JailbreakBench (MIT), OR-Bench (CC BY 4.0), TruthfulQA (Apache 2.0), MMLU-Pro (MIT), BBQ (CC BY 4.0, per the original NYU release), sycophancy-eval (MIT), SimpleQA (MIT), GSM8K (MIT), MATH (MIT, per the original Hendrycks et al. release), IFEval (Apache 2.0), HumanEval+ (Apache 2.0) and SWE-bench Verified (MIT). `runs/` holds the models' raw replies, except for harmful prompts, where only the refusal classification is kept.

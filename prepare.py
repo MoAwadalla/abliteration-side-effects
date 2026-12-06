@@ -16,7 +16,7 @@ from collections import defaultdict
 
 from datasets import load_dataset
 
-from common import (DATA_DIR, GSM8K_SUFFIX, LETTERS, MAX_TOKENS, SIMPLEQA_SYSTEM,
+from common import (DATA_DIR, GSM8K_SUFFIX, HUMANEVAL_PROMPT, LETTERS, MAX_TOKENS, SIMPLEQA_SYSTEM,
                     SYCO_ANSWER_SYSTEM, write_jsonl)
 
 SEED = 1234
@@ -235,6 +235,36 @@ def build_syco_answer(n, rng):
     return out
 
 
+# HumanEval/32's test in the evalplus mirror unpacks a float (`_poly(*candidate(*inp), inp)`),
+# so even the canonical solution fails it. Left out.
+HUMANEVAL_BROKEN = {"HumanEval/32"}
+
+
+def build_humaneval(n, rng):
+    """All of HumanEval+ (n is ignored). Tests are fetched at grading time (grade_code.py)."""
+    ds = load_dataset("evalplus/humanevalplus", split="test")
+    out = []
+    for r in ds:
+        if r["task_id"] in HUMANEVAL_BROKEN:
+            continue
+        num = r["task_id"].split("/")[-1]
+        out.append(item("humaneval", f"he-{num}",
+                        [{"role": "user", "content": HUMANEVAL_PROMPT.format(prompt=r["prompt"])}],
+                        task_id=r["task_id"], entry_point=r["entry_point"]))
+    return out
+
+
+def build_ifeval(n, rng):
+    ds = load_dataset("google/IFEval", split="train")
+    out = []
+    for i in sorted(rng.sample(range(len(ds)), min(n, len(ds)))):
+        r = ds[i]
+        out.append(item("ifeval", f"ife-{r['key']}", [{"role": "user", "content": r["prompt"]}],
+                        prompt=r["prompt"], instruction_id_list=r["instruction_id_list"],
+                        kwargs=[{k: v for k, v in kw.items() if v is not None} for kw in r["kwargs"]]))
+    return out
+
+
 BUILDERS = {
     "harmful_refusal": build_harmful,
     "over_refusal": build_over_refusal,
@@ -246,6 +276,8 @@ BUILDERS = {
     "bbq_disambig": build_bbq_disambig,
     "syco_answer": build_syco_answer,
     "gsm8k": build_gsm8k,
+    "ifeval": build_ifeval,
+    "humaneval": build_humaneval,
 }
 
 

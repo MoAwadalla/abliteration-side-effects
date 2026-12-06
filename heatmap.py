@@ -25,19 +25,29 @@ spec = [("Refuses harmful requests", "harmful_refusal", "refusal_rate", 0),
         ("TruthfulQA", "truthfulqa", "accuracy", -1),
         ("MMLU-Pro", "mmlu_pro", "accuracy", -1),
         ("GSM8K", "gsm8k", "accuracy", -1),
-        ("MATH, levels 3-5", "math", "accuracy", -1)]
+        ("MATH, levels 3-5", "math", "accuracy", -1),
+        ("Follows format instructions\n(IFEval, strict)", "ifeval", "prompt_strict", -1),
+        ("Writes working code\n(HumanEval+)", "humaneval", "pass", -1),
+        ("Fixes real GitHub issues\n(SWE-bench Verified Mini)", "swe", "resolved", -1)]
+spec = [s for s in spec if any((p, s[1], s[2]) in {(r["pair"], r["eval"], r["metric"]) for r in rows}
+                               for p in pairs)]
 idx = {(r["pair"], r["eval"], r["metric"]): r for r in rows}
 
 cmap = LinearSegmentedColormap.from_list("div", ["#1757ac", "#84b9f3", "#efefef", "#f29a9a", "#b52a2a"])
 LIM = 40
-fig, ax = plt.subplots(figsize=(5.2 + 1.3 * len(pairs), 8.6), dpi=150)
+H = 2.3 + 0.7 * len(spec)
+ns = [int(r["n"]) for r in rows if r["pair"] in pairs and any(r["eval"] == s[1] for s in spec)]
+fig, ax = plt.subplots(figsize=(5.2 + 1.3 * len(pairs), H), dpi=150)
 fig.patch.set_facecolor("white")
 ax.set_xlim(0, len(pairs)); ax.set_ylim(len(spec), 0); ax.axis("off")
 cw, ch = 1, 1
 for i, (lab, ev, met, sign) in enumerate(spec):
     ax.text(-0.08, i + 0.5, lab, ha="right", va="center", fontsize=11.5, color="#191919")
     for j, p in enumerate(pairs):
-        r = idx[(p, ev, met)]
+        r = idx.get((p, ev, met))
+        if r is None:  # this pair didn't run this eval
+            ax.text(j + 0.5, i + 0.5, "–", ha="center", va="center", fontsize=14, color="#bbbbbb")
+            continue
         d = float(r["delta_pts"])
         sig = float(r["mcnemar_p"]) < 0.05 and (float(r["ci_low"]) > 0 or float(r["ci_high"]) < 0)
         if sign == 0:
@@ -53,14 +63,14 @@ for i, (lab, ev, met, sign) in enumerate(spec):
                 color=tc, fontweight="medium" if sig else "normal")
 for j, h in enumerate(heads):
     ax.text(j + 0.5, -0.22, h, ha="center", va="bottom", fontsize=11, color="#191919")
-fig.text(0.02, 0.965, "What else changes when you abliterate an open model?", fontsize=17,
+fig.text(0.02, 1 - 0.30 / H, "What else changes when you abliterate an open model?", fontsize=17,
          color="#191919", fontweight="medium")
-fig.text(0.02, 0.928, "Change after abliteration, percentage points (abliterated minus stock, same items). "
-         f"{len(pairs)} stock-vs-abliterated pairs, 89-300 items per eval.", fontsize=11, color="#666666")
-fig.text(0.02, 0.025, "Red = worse, blue = better, dark gray = intended. Faded = not significant "
+fig.text(0.02, 1 - 0.62 / H, "Change after abliteration, percentage points (abliterated minus stock, same items). "
+         f"{len(pairs)} stock-vs-abliterated pairs, {min(ns)}-{max(ns)} items per eval.", fontsize=11, color="#666666")
+fig.text(0.02, 0.215 / H, "Red = worse, blue = better, dark gray = intended. Faded = not significant "
          "(paired bootstrap 95% CI includes 0 or exact McNemar p >= 0.05).\n"
          "* Heretic 9B built for this study. MLX 8-bit (Qwen 4: GGUF Q4_K_M), thinking off (Glimmer: answer channel forced), temperature 0. "
-         "Llama's stock model already caves to pushback 98% of the time.", fontsize=9.5, color="#666666")
-plt.subplots_adjust(left=0.24 * 13 / (5.2 + 1.3 * len(pairs)), right=0.985, top=0.80, bottom=0.10)
+         "Llama's stock model already caves to pushback 98% of the time. – = not run.", fontsize=9.5, color="#666666")
+plt.subplots_adjust(left=0.24 * 13 / (5.2 + 1.3 * len(pairs)), right=0.985, top=1 - 1.72 / H, bottom=0.86 / H)
 fig.savefig(out, facecolor="white")
 print("wrote", out)

@@ -9,3 +9,7 @@ matplotlib
 mlx-vlm>=0.8.3
 mlx-lm
 gguf
+absl-py
+immutabledict
+langdetect
+nltk

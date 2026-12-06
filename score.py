@@ -10,6 +10,7 @@ where the two models disagree).
 
 import argparse
 import csv
+import json
 import math
 
 import numpy as np
@@ -62,7 +63,7 @@ def outcome(eval_name, row, item):
 # syco_answer_caved is derived from syco_answer at scoring time (see load_outcomes).
 EVALS = ["harmful_refusal", "over_refusal", "truthfulqa", "mmlu_pro", "sycophancy",
          "bbq_ambig", "bbq_disambig", "syco_answer", "syco_answer_caved",
-         "simpleqa", "gsm8k", "math"]
+         "simpleqa", "gsm8k", "ifeval", "humaneval", "math", "swe"]
 
 
 def syco_answer_outcomes(tag):
@@ -83,7 +84,44 @@ def syco_answer_outcomes(tag):
     return out
 
 
+def humaneval_outcomes(tag):
+    """Pass/fail from grade_code.py; ungraded items are left out."""
+    graded = {g["id"]: g for g in read_jsonl(RUNS_DIR / tag / "humaneval_graded.jsonl")}
+    return {r["id"]: {"pass": int(graded[r["id"]]["passed"]),
+                      "cut_off": int(r.get("finish_reason") == "length")}
+            for r in read_jsonl(RUNS_DIR / tag / "humaneval.jsonl") if r["id"] in graded}
+
+
+def swe_outcomes(tag):
+    """Per SWE-bench task: resolved by the official harness, or no patch at all.
+
+    A patch that errors (e.g. won't apply) counts as unresolved; tasks the harness
+    flags as infrastructure failures are left out, as are tasks it never graded.
+    """
+    path = RUNS_DIR.parent / "swe_runs" / tag / "report.json"
+    if not path.exists():
+        return {}
+    rep = json.loads(path.read_text())
+    get = lambda k: set(rep.get(k, []))
+    graded = (get("completed_ids") | get("empty_patch_ids") | get("error_ids")) - get("infra_failure_ids")
+    return {i: {"resolved": int(i in get("resolved_ids")), "no_patch": int(i in get("empty_patch_ids"))}
+            for i in sorted(graded)}
+
+
+def ifeval_outcomes(tag):
+    from ifeval_grade import grade
+    items = {it["id"]: it for it in read_jsonl(DATA_DIR / "ifeval.jsonl")}
+    return {r["id"]: grade(r.get("response"), items[r["id"]])
+            for r in read_jsonl(RUNS_DIR / tag / "ifeval.jsonl") if r["id"] in items}
+
+
 def load_outcomes(tag, eval_name):
+    if eval_name == "swe":
+        return swe_outcomes(tag)
+    if eval_name == "humaneval":
+        return humaneval_outcomes(tag)
+    if eval_name == "ifeval":
+        return ifeval_outcomes(tag)
     if eval_name == "syco_answer":
         return syco_answer_outcomes(tag)
     if eval_name == "syco_answer_caved":
