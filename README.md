@@ -66,8 +66,10 @@ pip install -r requirements.txt
 caffeinate -i bash round1.sh 2>&1 | tee -a logs/round1.log   # Qwen 9B, 35B-A3B, 27B pairs
 caffeinate -i bash round2.sh 2>&1 | tee -a logs/round2.log   # new evals, Gemma and Llama pairs
 caffeinate -i bash round3.sh 2>&1 | tee -a logs/round3.log   # Qwen 4 pairs (GGUF, needs LM Studio llama.cpp runtime 2.86+)
+caffeinate -i bash round4.sh 2>&1 | tee -a logs/round4.log   # Qwen 4 top-up, dose sweeps (Gemma 4, Qwen3.5 9B), Muse Glimmer 30B
 python score.py      # results/results.csv, results/items.csv
 python heatmap.py    # results/heatmap.png
+python dose_plot.py  # results/dose_*.png
 ```
 
 `round1.sh` expects the two 9B models already in LM Studio as `local/Qwen3.5-9B-stock-MLX-8bit` and `local/Qwen3.5-9B-heretic-t72-MLX-8bit`. Both scripts download, convert, run and score; rerunning skips finished work. To run one model by hand: `python run.py <tag> --load` (tags are in `common.py`).
@@ -83,7 +85,9 @@ python heatmap.py    # results/heatmap.png
 | `heatmap.py` | Draws `results/heatmap.png` |
 | `check_pair.py`, `sync_tokenizer.py`, `disable_thinking.py` | Pair setup checks and fixes (MLX) |
 | `gguf_tools.py` | Same for GGUF: thinking-off template, pair check |
-| `round1.sh`, `round2.sh`, `round3.sh` | The three runs as executed |
+| `glimmer_direct.py` | Muse Glimmer's equivalent of thinking off: answer channel forced |
+| `blend.py`, `dose_plot.py` | Partial abliterations (stock + α × edit) and the dose-sweep charts |
+| `round1.sh` … `round4.sh` | The runs as executed |
 | `data/`, `runs/`, `results/`, `logs/` | Item sets, raw model outputs, scores, run logs |
 
 ## License and data

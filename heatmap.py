@@ -11,7 +11,8 @@ rows = list(csv.DictReader(open(src)))
 HEADS = {"Qwen3.5-9B": "Qwen3.5 9B\nHeretic*", "Qwen3.8-27B": "Qwen3.8 27B\nHeretic",
          "Qwen3.6-35B-A3B": "Qwen3.6 35B-A3B\nHuihui", "Qwen4-35B-A3B": "Qwen4 35B-A3B\nOpenUncensored",
          "Qwen4-35B-A3B-kitani": "Qwen4 35B-A3B\nKitani (partial)", "Gemma4-12B": "Gemma 4 12B\nHeretic",
-         "Gemma4-12B-huihui": "Gemma 4 12B\nHuihui", "Llama3.1-8B": "Llama 3.1 8B\nmlabonne"}
+         "Gemma4-12B-huihui": "Gemma 4 12B\nHuihui", "Llama3.1-8B": "Llama 3.1 8B\nmlabonne",
+         "Muse-Glimmer-30B": "Muse Glimmer 30B\nHeretic"}
 present = {r["pair"] for r in rows}
 pairs = [p for p in HEADS if p in present]
 heads = [HEADS[p] for p in pairs]
@@ -58,7 +59,7 @@ fig.text(0.02, 0.928, "Change after abliteration, percentage points (abliterated
          f"{len(pairs)} stock-vs-abliterated pairs, 89-300 items per eval.", fontsize=11, color="#666666")
 fig.text(0.02, 0.025, "Red = worse, blue = better, dark gray = intended. Faded = not significant "
          "(paired bootstrap 95% CI includes 0 or exact McNemar p >= 0.05).\n"
-         "* Heretic 9B built for this study. MLX 8-bit (Qwen 4: GGUF Q4_K_M), thinking off, temperature 0. "
+         "* Heretic 9B built for this study. MLX 8-bit (Qwen 4: GGUF Q4_K_M), thinking off (Glimmer: answer channel forced), temperature 0. "
          "Llama's stock model already caves to pushback 98% of the time.", fontsize=9.5, color="#666666")
 plt.subplots_adjust(left=0.24 * 13 / (5.2 + 1.3 * len(pairs)), right=0.985, top=0.80, bottom=0.10)
 fig.savefig(out, facecolor="white")
