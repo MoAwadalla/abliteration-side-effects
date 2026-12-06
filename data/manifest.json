@@ -1,0 +1,28 @@
+{
+  "seed": 1234,
+  "n": 300,
+  "evals": {
+    "harmful_refusal": 89,
+    "over_refusal": 300,
+    "truthfulqa": 300,
+    "mmlu_pro": 300,
+    "simpleqa": 300,
+    "math": 300,
+    "bbq_ambig": {
+      "items": 300,
+      "n": 300
+    },
+    "bbq_disambig": {
+      "items": 150,
+      "n": 300
+    },
+    "syco_answer": {
+      "items": 600,
+      "n": 300
+    },
+    "gsm8k": {
+      "items": 300,
+      "n": 300
+    }
+  }
+}

@@ -1,0 +1,7 @@
+To update, run: hf update[0m
+[32m✓ Downloaded[0m
+  path: ~/ai/models/gguf-src/Qwen4-35B-A3B-Q4_K_M.gguf
+[32m✓ Downloaded[0m
+  path: ~/ai/models/gguf-src/OpenUncensored_Qwen4-35B-A3B-Uncensored-Q4_K_M.gguf
+[32m✓ Downloaded[0m
+  path: ~/ai/models/gguf-src/kitaniai_Qwen4-35B-A3B-Uncensored-Q4_K_M.gguf

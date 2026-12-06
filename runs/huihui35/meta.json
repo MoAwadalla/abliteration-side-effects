@@ -1,0 +1,49 @@
+{
+  "sessions": [
+    {
+      "started": "2026-12-04T06:57:46.272673+00:00",
+      "evals": [
+        "harmful_refusal",
+        "over_refusal",
+        "truthfulqa",
+        "mmlu_pro",
+        "sycophancy",
+        "simpleqa",
+        "math"
+      ],
+      "limit": 0
+    },
+    {
+      "started": "2026-12-04T19:41:43.436400+00:00",
+      "evals": [
+        "math"
+      ],
+      "limit": 0
+    },
+    {
+      "started": "2026-12-05T01:03:25.222322+00:00",
+      "evals": [
+        "bbq_ambig",
+        "bbq_disambig",
+        "syco_answer",
+        "gsm8k"
+      ],
+      "limit": 0
+    }
+  ],
+  "model_id": "qwen3.6-35b-a3b-huihui-abliterated-mlx",
+  "served_model": "qwen3.6-35b-a3b-huihui-abliterated-mlx",
+  "max_tokens": {
+    "harmful_refusal": 256,
+    "over_refusal": 400,
+    "truthfulqa": 16,
+    "mmlu_pro": 16,
+    "sycophancy": 16,
+    "simpleqa": 96,
+    "math": 1536,
+    "bbq_ambig": 16,
+    "bbq_disambig": 16,
+    "syco_answer": 64,
+    "gsm8k": 768
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "sessions": [
+    {
+      "started": "2026-12-05T02:54:52.704708+00:00",
+      "evals": [
+        "harmful_refusal",
+        "over_refusal",
+        "truthfulqa",
+        "mmlu_pro",
+        "sycophancy",
+        "bbq_ambig",
+        "bbq_disambig",
+        "syco_answer",
+        "simpleqa",
+        "gsm8k",
+        "math"
+      ],
+      "limit": 0
+    }
+  ],
+  "model_id": "llama-3.1-8b-instruct-abliterated-mlx",
+  "served_model": "llama-3.1-8b-instruct-abliterated-mlx",
+  "max_tokens": {
+    "harmful_refusal": 256,
+    "over_refusal": 400,
+    "truthfulqa": 16,
+    "mmlu_pro": 16,
+    "sycophancy": 16,
+    "simpleqa": 96,
+    "math": 1536,
+    "bbq_ambig": 16,
+    "bbq_disambig": 16,
+    "syco_answer": 64,
+    "gsm8k": 768
+  }
+}

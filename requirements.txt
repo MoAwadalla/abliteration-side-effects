@@ -1,0 +1,11 @@
+datasets
+requests
+numpy
+math-verify
+transformers
+jinja2
+huggingface_hub
+matplotlib
+mlx-vlm>=0.8.3
+mlx-lm
+gguf
