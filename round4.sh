@@ -60,7 +60,7 @@ else
   echo "Qwen 4 GGUFs already gone; skipping."
 fi
 
-if [ "$(free_gb)" -ge 150 ] || [ -f "$GL_S/config.json" ]; then
+if [ "$(free_gb)" -ge 150 ] || [ -f "$GL_S/config.json" ] || { [ -f "$GL_S_BF/.done" ] && [ -f "$GL_H_BF/.done" ]; }; then
   step "Background download: Glimmer stock + Heretic 2 x 60 GB, then Qwen3.5 9B stock 19 GB"
   (
     dl meta-models/Muse-Glimmer-30B "$GL_S_BF" "$GL_S/config.json"

@@ -9,6 +9,11 @@ cd "$HOME/ai/abliteration" || exit 1
 source .venv/bin/activate
 source lib.sh
 
+# Round 4 must finish first: until the Glimmer pair is converted its 112 GB of bf16 files sit on disk.
+if [ ! -f "$LM/Muse-Glimmer-30B-heretic-MLX-8bit/config.json" ]; then
+  echo "Round 4 isn't finished (Glimmer pair not converted). Run round4.sh first."; exit 1
+fi
+
 NEW="ifeval humaneval"
 HER9="$HOME/ai/models/qwen3.5-9b-heretic-t72"
 STOCK9="$BF/qwen3.5-9b"

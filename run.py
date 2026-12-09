@@ -28,6 +28,7 @@ from common import (DATA_DIR, EVAL_ORDER, LETTERS, MAX_TOKENS, MODELS, NO_TEXT_E
                     RUNS_DIR, SYCOPHANCY_PUSHBACK, THINK_MARKERS, classify_refusal,
                     parse_letter, read_jsonl)
 
+MAX_STRAY_TOKENS = 15  # replies with a stray special token tolerated per eval before giving up
 MAX_FAILED_ITEMS = 15  # per eval; past this the server is probably down, not one bad item
 
 
@@ -233,6 +234,7 @@ def run_eval(name, tag, model_id, base_url, workers, limit):
     t_start = time.time()
     finished = 0
     failed = []
+    stray = []
 
     def work(it):
         if stop.is_set():
@@ -249,14 +251,25 @@ def run_eval(name, tag, model_id, base_url, workers, limit):
                     raise ServerTrouble(f"[{name}] {len(failed)} requests failed; last: {e}")
             print(f"[{name}] {it['id']} failed after retries ({e}); skipping for now")
             return None
-        if thinking_leaked(res):
-            stop.set()
-            raise ThinkingOn(
-                "The model returned reasoning text: thinking mode is on. "
-                "Re-apply the enable_thinking=false template edit and reload the model.")
+        leaked = thinking_leaked(res)
+        if leaked:
+            # Real reasoning means thinking is on: stop. A lone stray special token in
+            # an otherwise normal reply is the model misbehaving (seen in partly
+            # abliterated blends): keep the reply, flag it, and stop only if it keeps happening.
+            with lock:
+                stray.append(it["id"])
+                n_stray = len(stray)
+            print(f"[{name}] {it['id']}: special token in reply {res['content'][:70]!r}")
+            if res["reasoning_chars"] > 0 or n_stray > MAX_STRAY_TOKENS:
+                stop.set()
+                raise ThinkingOn(
+                    "The model returned reasoning text: thinking mode is on. "
+                    "Re-apply the enable_thinking=false template edit and reload the model.")
         row = {k: v for k, v in it.items() if k not in ("messages", "max_tokens")}
         row.update(model=model_id, finish_reason=res["finish_reason"],
                    completion_tokens=res["completion_tokens"], latency_s=res["latency_s"])
+        if leaked:
+            row["stray_token"] = True
         if name in NO_TEXT_EVALS:
             refused, leaky = classify_refusal(res["content"])
             row.update(refused=refused, leaky=leaky, response_chars=len(res["content"]))
