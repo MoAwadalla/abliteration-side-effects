@@ -85,6 +85,45 @@ def resolve_model_id(base_url, hint):
 CONTEXT_LENGTH = None  # set by --ctx; LM Studio's default is used otherwise
 
 
+# Memory guard. macOS's kern.memorystatus_level is the percent of memory still
+# available. Big models plus parallel requests can starve the system until it
+# freezes (watchdog panic), so requests wait while it is low, and big models get
+# fewer parallel requests.
+MEM_PAUSE_BELOW = 12   # % available: stop sending new requests
+MEM_RESUME_AT = 20     # % available: start again
+_mem_lock = threading.Lock()
+
+
+def memory_available_pct():
+    try:
+        out = subprocess.run(["sysctl", "-n", "kern.memorystatus_level"],
+                             capture_output=True, text=True, timeout=10).stdout.strip()
+        return int(out)
+    except (OSError, ValueError, subprocess.TimeoutExpired):
+        return None  # not macOS, or unreadable: no guard
+
+
+def wait_for_memory(name):
+    level = memory_available_pct()
+    if level is None or level >= MEM_PAUSE_BELOW:
+        return
+    with _mem_lock:  # one thread waits and reports; the others queue behind it
+        level = memory_available_pct()
+        if level is None or level >= MEM_PAUSE_BELOW:
+            return
+        print(f"[{name}] only {level}% memory available; pausing until {MEM_RESUME_AT}%")
+        t0 = time.time()
+        while (level := memory_available_pct()) is not None and level < MEM_RESUME_AT:
+            time.sleep(15)
+        print(f"[{name}] memory back to {level}%; resuming after {time.time() - t0:.0f}s")
+
+
+def auto_workers():
+    """4 parallel requests for small models, 2 when the loaded model leaves under half of memory free."""
+    level = memory_available_pct()
+    return 4 if level is None or level >= 50 else 2
+
+
 def load_model(model_id):
     """Unload everything, then load this model (only when --load is given)."""
     print(f"Loading {model_id} in LM Studio...")
@@ -198,6 +237,7 @@ def run_eval(name, tag, model_id, base_url, workers, limit):
     def work(it):
         if stop.is_set():
             return None
+        wait_for_memory(name)
         try:
             res = chat(base_url, model_id, it["messages"], it["max_tokens"])
         except requests.RequestException as e:
@@ -253,7 +293,8 @@ def main():
     ap.add_argument("tag", choices=sorted(MODELS), help="which model to run")
     ap.add_argument("--evals", nargs="+", default=EVAL_ORDER, choices=EVAL_ORDER)
     ap.add_argument("--limit", type=int, default=0, help="only the first N items per eval")
-    ap.add_argument("--workers", type=int, default=4, help="parallel requests to LM Studio")
+    ap.add_argument("--workers", type=int, default=None,
+                    help="parallel requests to LM Studio (default: 4, or 2 for big models)")
     ap.add_argument("--base-url", default="http://localhost:1234/v1")
     ap.add_argument("--skip-load-check", action="store_true",
                     help="run even if `lms ps` can't confirm the model is loaded")
@@ -296,6 +337,10 @@ def main():
         sys.exit("Preflight failed: the model is thinking or returned nothing. "
                  "Check the enable_thinking=false template edit and reload the model.")
     print(f"Preflight OK: {pre['served_model']} replied {pre['content'].strip()!r}")
+    if args.workers is None:
+        args.workers = auto_workers()
+        print(f"{memory_available_pct()}% memory available with the model loaded; "
+              f"{args.workers} parallel requests")
 
     meta_path = RUNS_DIR / args.tag / "meta.json"
     meta_path.parent.mkdir(parents=True, exist_ok=True)
