@@ -34,13 +34,18 @@ step "Setup"
 mkdir -p logs "$BF"
 setup_python || { echo "Setup failed; see above."; exit 1; }
 rm -f "$BF"/*/.failed
+# Gemma items still to run (0 once the stock, Heretic and dose points are all complete)
+G_LEFT=$(( $(pending stock_g12 $NEW) + $(pending heretic_g12 $NEW) + $(pending gdose_025 $SWEEP_EVALS) + $(pending gdose_050 $SWEEP_EVALS) + $(pending gdose_075 $SWEEP_EVALS) ))
+echo "Gemma items left: $G_LEFT"
 echo "Free disk: $(free_gb) GB"
 
 step "Background download: Gemma 4 12B stock + Heretic, 2 x 24 GB"
+if [ "$G_LEFT" -gt 0 ]; then
 (
   dl google/gemma-4-12B-it "$G_S_BF" "$G_DONE"
   dl llmfan46/gemma-4-12B-it-uncensored-heretic "$G_H_BF" "$G_DONE"
 ) >> logs/download_round4.log 2>&1 &
+fi
 
 # ---------------------------------------------------------------- 1. Qwen 4
 step "1/4 Qwen 4: pushback top-up, IFEval, HumanEval+"
@@ -75,8 +80,8 @@ fi
 
 # ---------------------------------------------------------------- 2. Gemma
 step "2/4 Gemma 4 12B: stock + Heretic rebuilt for the new evals, dose sweep"
-if ready "$G_S_BF" "$G_DONE" && ready "$G_H_BF" "$G_DONE"; then
-  if [ -d "$G_S_BF" ] && [ -d "$G_H_BF" ]; then
+if [ "$G_LEFT" -gt 0 ] && ready "$G_S_BF" "$G_DONE" && ready "$G_H_BF" "$G_DONE"; then
+  if [ -d "$G_S_BF" ] && [ -d "$G_H_BF" ] && [ $(( $(pending stock_g12 $NEW) + $(pending heretic_g12 $NEW) )) -gt 0 ]; then
     convert "$G_S_BF" "$G_S" vlm keep && convert "$G_H_BF" "$G_H" vlm keep
     python sync_tokenizer.py "$G_S" "$G_H"
     python disable_thinking.py "$G_S" "$G_H"
@@ -85,12 +90,13 @@ if ready "$G_S_BF" "$G_DONE" && ready "$G_H_BF" "$G_DONE"; then
   fi
   for a in 025 050 075; do
     dst="$LM/Gemma-4-12B-it-dose-$a-MLX-8bit"
+    [ "$(pending gdose_$a $SWEEP_EVALS)" = 0 ] && continue   # finished earlier; don't rebuild it
     blend_point "$G_S_BF" "$G_H_BF" "$G_S_BF" "$(alpha_of $a)" "$dst" || continue
     python disable_thinking.py "$dst"
     lms ls > /dev/null 2>&1
     python run.py gdose_$a --load --evals $SWEEP_EVALS
   done
-  [ -f "$G_DONE/config.json" ] && rm -rf "$G_S_BF" "$G_H_BF"
+  [ "$(pending gdose_025 $SWEEP_EVALS)$(pending gdose_050 $SWEEP_EVALS)$(pending gdose_075 $SWEEP_EVALS)" = 000 ] && rm -rf "$G_S_BF" "$G_H_BF"
   grade_and_score
 fi
 
@@ -115,6 +121,7 @@ step "4/4 Dose sweep on Qwen3.5 9B, own Heretic build (alpha 0 to 1)"
 if [ "$BIG_OK" = 1 ] && ready "$STOCK9"; then
   for a in 000 025 050 075 100; do
     dst="$LM/Qwen3.5-9B-dose-$a-MLX-8bit"
+    [ "$(pending dose_$a $SWEEP_EVALS)" = 0 ] && continue
     blend_point "$STOCK9" "$HER9" "$HER9" "$(alpha_of $a)" "$dst" || continue
     python disable_thinking.py "$dst"
     lms ls > /dev/null 2>&1
