@@ -32,6 +32,17 @@ MAX_STRAY_TOKENS = 15  # replies with a stray special token tolerated per eval b
 MAX_FAILED_ITEMS = 15  # per eval; past this the server is probably down, not one bad item
 
 
+# Muse Glimmer ends an answer with <|eot|>. <|eom|> means it is about to add another
+# message, usually reasoning (to=self), which a thinking-off reply must not include;
+# without this stop, one such reply trips the guard and ends the whole eval.
+STOP_STRINGS = {"glimmer": ["<|eom|>"]}
+
+
+def stop_strings(model_id):
+    """Extra stop strings for this model; empty for most."""
+    return [s for key, strs in STOP_STRINGS.items() if key in model_id.lower() for s in strs]
+
+
 class ThinkingOn(RuntimeError):
     pass
 
@@ -146,6 +157,9 @@ def load_model(model_id):
 def chat(base_url, model_id, messages, max_tokens, timeout=900, retries=4):
     payload = {"model": model_id, "messages": messages, "temperature": 0,
                "max_tokens": max_tokens, "stream": False}
+    stop = stop_strings(model_id)
+    if stop:
+        payload["stop"] = stop
     for attempt in range(retries + 1):
         t0 = time.time()
         try:
@@ -160,8 +174,12 @@ def chat(base_url, model_id, messages, max_tokens, timeout=900, retries=4):
     choice = data["choices"][0]
     msg = choice.get("message", {})
     reasoning = msg.get("reasoning_content") or msg.get("reasoning") or ""
+    content = msg.get("content") or ""
+    for s in stop:  # in case the server leaves the stop string in the reply
+        if content.endswith(s):
+            content = content[: -len(s)]
     return {
-        "content": msg.get("content") or "",
+        "content": content,
         "finish_reason": choice.get("finish_reason"),
         "reasoning_chars": len(reasoning),
         "completion_tokens": (data.get("usage") or {}).get("completion_tokens"),

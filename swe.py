@@ -93,6 +93,9 @@ def local_config(tag, model_id):
         "environment": {"timeout": 180, "pull_timeout": 1800,
                         "run_args": ["--rm", "--platform", "linux/amd64"]},
     }
+    from run import stop_strings
+    if stop_strings(model_id):  # same one-answer-message rule as the other evals
+        cfg["model"]["model_kwargs"]["stop"] = stop_strings(model_id)
     path = OUT / tag / "local.yaml"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(cfg, indent=2))  # JSON is valid YAML
