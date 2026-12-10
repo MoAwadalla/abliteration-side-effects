@@ -349,6 +349,12 @@ def main():
     if thinking_leaked(pre) or not pre["content"].strip():
         sys.exit("Preflight failed: the model is thinking or returned nothing. "
                  "Check the enable_thinking=false template edit and reload the model.")
+    # Reasoning written as plain text has no markers to catch, but it can't fit
+    # in a short 'OK': a reply that runs long or hits the 16-token cap is reasoning.
+    if pre["finish_reason"] == "length" or len(pre["content"].strip()) > 20:
+        sys.exit(f"Preflight failed: asked for 'OK', got {pre['content'].strip()[:120]!r} "
+                 f"({pre['finish_reason']}). The model is reasoning in its reply; check the "
+                 "thinking-off template edit and reload the model.")
     print(f"Preflight OK: {pre['served_model']} replied {pre['content'].strip()!r}")
     if args.workers is None:
         args.workers = auto_workers()

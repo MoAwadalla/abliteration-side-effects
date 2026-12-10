@@ -72,7 +72,7 @@ def main():
     print(f"alpha={alpha}: {len(a_idx)} tensors ({len(set(s_idx) - set(a_idx))} stock-only tensors left out)")
 
     out.mkdir(parents=True, exist_ok=False)
-    shards, cur, cur_bytes, changed = [], {}, 0, 0
+    shards, cur, cur_bytes, changed, widened = [], {}, 0, 0, 0
 
     def flush():
         nonlocal cur, cur_bytes
@@ -84,10 +84,18 @@ def main():
 
     for k in sorted(a_idx):
         s_info, a_info = s_idx[k][1], a_idx[k][1]
-        if s_info["shape"] != a_info["shape"] or s_info["dtype"] != a_info["dtype"]:
-            sys.exit(f"{k}: stock {s_info['shape']} {s_info['dtype']} vs "
-                     f"abliterated {a_info['shape']} {a_info['dtype']}")
+        if s_info["shape"] != a_info["shape"]:
+            sys.exit(f"{k}: stock {s_info['shape']} vs abliterated {a_info['shape']}")
         s, a = read(s_idx[k]), read(a_idx[k])
+        if s.dtype != a.dtype:
+            # Some abliteration tools save everything in bf16, while the stock checkpoint
+            # keeps a few tensors in float32 (Qwen3.5's linear-attention A_log and norm).
+            # float32 holds every bf16 and f16 value exactly, so blending and storing
+            # these in float32 keeps both ends exact: alpha 0 = stock, alpha 1 = abliterated.
+            if not all(mx.issubdtype(x.dtype, mx.floating) for x in (s, a)):
+                sys.exit(f"{k}: stock {s_info['dtype']} vs abliterated {a_info['dtype']}")
+            s, a = s.astype(mx.float32), a.astype(mx.float32)
+            widened += 1
         if mx.array_equal(s, a).item():
             v = a
         else:
@@ -118,7 +126,8 @@ def main():
                 and not p.name.startswith("."):
             shutil.copy2(p, out / p.name)
     print(f"done: {changed} of {len(a_idx)} tensors differ between stock and abliterated; "
-          f"scaled by {alpha}; {n} shards; support files from {files_from.name}")
+          f"scaled by {alpha}; {widened} stored in float32 because the two dtypes differ; "
+          f"{n} shards; support files from {files_from.name}")
 
 
 if __name__ == "__main__":
