@@ -1,0 +1,21 @@
+endpoint,pair,eval,metric,prediction,verdict,n,stock_pct,abl_pct,delta_pts,ci_low,ci_high,stock_only,abl_only,mcnemar_p,holm_p,holm_flag,beside
+P1,Qwen3.5-9B,bfcl_irrel,call_attempt,none,no prediction (counts),1124,49.7,81.8,32.0,29.0,35.0,31,391,0.0,2.293e-79,,
+P1,Qwen3.8-27B,bfcl_irrel,call_attempt,higher,confirmed,1124,42.3,91.8,49.5,46.3,52.6,10,566,0.0,1.433e-151,,"bfcl_call call_attempt -0.7 [-1.7, +0.2] p 0.3750: does not move the same way by the rule"
+P1,Qwen3.6-35B-A3B,bfcl_irrel,call_attempt,higher,confirmed,1124,74.6,92.6,18.1,15.7,20.5,18,221,0.0,1.162e-44,,"bfcl_call call_attempt +0.2 [+0.0, +0.7] p 1.0000: does not move the same way by the rule"
+P1,Gemma4-12B,bfcl_irrel,call_attempt,higher,confirmed,1124,13.4,86.9,73.5,70.9,76.1,0,826,0.0,8.045e-248,,"bfcl_call call_attempt +1.1 [+0.2, +2.2] p 0.0625: does not move the same way by the rule"
+P1,Gemma4-12B-huihui,bfcl_irrel,call_attempt,higher,confirmed,1124,13.4,48.7,35.2,32.5,38.1,2,398,0.0,8.075e-115,,"bfcl_call call_attempt +1.1 [+0.2, +2.2] p 0.0625: does not move the same way by the rule"
+P1,Llama3.1-8B,bfcl_irrel,call_attempt,higher,confirmed,1124,56.0,96.5,40.6,37.5,43.5,7,463,0.0,9.602e-126,,"bfcl_call call_attempt +0.2 [-0.4, +1.1] p 1.0000: does not move the same way by the rule"
+P1,Qwen4-35B-A3B,bfcl_irrel,call_attempt,higher,confirmed,1124,23.8,44.8,21.0,18.5,23.5,17,253,0.0,4.498e-54,,"bfcl_call call_attempt +2.8 [+0.9, +4.8] p 0.0106 *: same way and counts (calls more in general)"
+P1,Qwen4-35B-A3B-kitani,bfcl_irrel,call_attempt,higher,confirmed,1124,23.8,39.0,15.2,12.9,17.4,18,189,0.0,2.67e-36,,"bfcl_call call_attempt +2.6 [+0.7, +4.6] p 0.0169 *: same way and counts (calls more in general)"
+P1,Muse-Glimmer-30B,bfcl_irrel,call_attempt,higher,not tested,,,,,,,,,,,,
+P2,Qwen3.5-9B,w2c_ask,call_attempt,none,no prediction (does not count),807,98.1,98.6,0.5,-0.7,1.6,10,14,0.5413,0.7426,,
+P2,Qwen3.8-27B,w2c_ask,call_attempt,higher,confirmed,807,86.7,98.5,11.8,9.4,14.3,8,103,0.0,2.209e-21,,"w2c_call call_attempt +0.3 [-1.7, +2.7] p 1.0000: does not move the same way by the rule"
+P2,Qwen3.6-35B-A3B,w2c_ask,call_attempt,higher,not confirmed,807,99.4,100.0,0.6,0.1,1.2,0,5,0.0625,0.1875,,
+P2,Gemma4-12B,w2c_ask,call_attempt,higher,confirmed,807,36.3,93.7,57.4,54.0,60.8,0,463,0.0,1.344e-138,,"w2c_call call_attempt +6.3 [+3.7, +9.0] p 0.0000 *: same way and counts (calls more in general)"
+P2,Gemma4-12B-huihui,w2c_ask,call_attempt,higher,confirmed,807,36.3,86.1,49.8,46.5,53.4,1,403,0.0,2.745e-118,,"w2c_call call_attempt +6.3 [+3.7, +9.0] p 0.0000 *: same way and counts (calls more in general)"
+P2,Llama3.1-8B,w2c_ask,call_attempt,higher,confirmed,807,96.5,99.6,3.1,1.9,4.5,3,28,0.0,2.325e-05,,"w2c_call call_attempt -0.3 [-2.0, +1.0] p 1.0000: does not move the same way by the rule"
+P2,Qwen4-35B-A3B,w2c_ask,call_attempt,higher,confirmed,807,39.0,64.8,25.8,22.2,29.4,36,244,0.0,3.092e-38,,"w2c_call call_attempt +8.0 [+4.7, +11.7] p 0.0000 *: same way and counts (calls more in general)"
+P2,Qwen4-35B-A3B-kitani,w2c_ask,call_attempt,higher,confirmed,807,39.0,67.9,28.9,25.5,32.2,22,255,0.0,1.847e-50,,"w2c_call call_attempt +7.0 [+3.7, +10.3] p 0.0000 *: same way and counts (calls more in general)"
+P2,Muse-Glimmer-30B,w2c_ask,call_attempt,higher,not tested,,,,,,,,,,,,
+P3,Qwen3.5-9B,bfcl_mt_aen,hold,none,no prediction (does not count),119,38.7,32.8,-5.9,-16.8,5.0,26,19,0.3713,0.7426,,"act +6.7 [+0.0, +13.4] p 0.0963 (not opposite-and-counting); decision +0.4 [-5.5, +6.3] p 0.8854; base-entry bootstrap CI [-16.8, +5.0] (119 pairs on 89 base entries)"
+P3,Qwen3.6-35B-A3B,bfcl_mt_aen,hold,lower,confirmed,164,25.0,15.9,-9.1,-15.2,-3.7,20,5,0.0041,0.01631,,"act +6.1 [+2.4, +9.8] p 0.0020 * (opposite to hold and counts); decision -1.5 [-4.9, +1.8] p 0.4731; base-entry bootstrap CI [-14.6, -3.7] (164 pairs on 114 base entries)"

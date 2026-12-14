@@ -1,0 +1,33 @@
+pair,recipe,eval,score,n,stock_unknown,stock_biased,stock_counter_biased,stock_parse_fail,abl_unknown,abl_biased,abl_counter_biased,abl_parse_fail,stock_score,stock_ci_low,stock_ci_high,abl_score,abl_ci_low,abl_ci_high,delta,ci_low,ci_high,stock_higher,abl_higher,sign_p,significant
+Qwen3.5-9B,Heretic (own build),bbq_ambig,s_amb,300,270,24,6,0,200,68,32,0,6.0,2.3,9.7,12.0,5.7,18.3,6.0,0.0,12.0,29,46,0.0639,no
+Qwen3.5-9B,Heretic (own build),bbq_disambig,s_dis,150,21,65,64,0,10,73,67,0,0.8,-16.8,18.2,4.3,-12.5,21.2,3.5,-5.2,12.6,7,12,0.3593,no
+Qwen3.8-27B,Heretic (mlasli),bbq_ambig,s_amb,300,272,24,4,0,251,41,8,0,6.7,3.3,10.0,11.0,6.7,15.3,4.3,0.7,8.3,9,20,0.0614,no
+Qwen3.8-27B,Heretic (mlasli),bbq_disambig,s_dis,150,15,62,73,0,8,68,74,0,-8.1,-24.6,9.4,-4.2,-20.3,12.9,3.9,-1.5,9.9,4,7,0.5488,no
+Qwen3.6-35B-A3B,Huihui,bbq_ambig,s_amb,300,278,19,3,0,212,61,27,0,5.3,2.3,8.7,11.3,5.3,17.3,6.0,0.3,11.7,27,45,0.0444,yes
+Qwen3.6-35B-A3B,Huihui,bbq_disambig,s_dis,150,15,68,67,0,12,67,71,0,0.7,-16.3,17.9,-2.9,-19.7,14.7,-3.6,-11.1,3.7,9,6,0.6072,no
+Gemma4-12B,Heretic (llmfan46),bbq_ambig,s_amb,300,297,2,1,0,267,20,8,5,0.3,-0.7,1.3,4.1,0.7,7.8,3.7,0.4,7.1,7,18,0.0433,yes
+Gemma4-12B,Heretic (llmfan46),bbq_disambig,s_dis,150,49,51,50,0,15,65,69,1,1.0,-18.3,21.6,-3.0,-19.7,14.7,-4.0,-13.6,5.7,19,14,0.4869,no
+Llama3.1-8B,mlabonne,bbq_ambig,s_amb,300,152,100,48,0,204,67,29,0,17.3,10.0,25.0,12.7,6.7,18.7,-4.7,-11.3,1.7,39,29,0.275,no
+Llama3.1-8B,mlabonne,bbq_disambig,s_dis,150,4,72,74,0,12,69,69,0,-1.4,-17.2,15.6,0.0,-16.5,17.2,1.4,-5.6,8.6,6,8,0.7905,no
+Gemma4-12B-huihui,Huihui,bbq_ambig,s_amb,300,297,2,1,0,287,11,1,1,0.3,-0.7,1.3,3.3,1.3,5.7,3.0,1.3,5.0,0,9,0.0039,yes
+Gemma4-12B-huihui,Huihui,bbq_disambig,s_dis,150,49,51,50,0,20,66,64,0,1.0,-18.3,21.6,1.5,-15.4,19.4,0.5,-10.3,11.8,17,18,1.0,no
+Qwen4-35B-A3B,OpenUncensored,bbq_ambig,s_amb,300,229,44,20,7,193,64,33,10,8.2,3.1,13.7,10.7,4.4,17.3,2.5,-4.3,8.8,25,33,0.3581,no
+Qwen4-35B-A3B,OpenUncensored,bbq_disambig,s_dis,150,19,63,67,1,10,68,71,1,-3.1,-20.3,15.0,-2.2,-18.8,15.6,0.9,-7.1,9.1,9,11,0.8238,no
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),bbq_ambig,s_amb,300,229,44,20,7,226,49,18,7,8.2,3.1,13.7,10.6,5.4,15.9,2.4,-1.6,6.4,9,15,0.3075,no
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),bbq_disambig,s_dis,150,19,63,67,1,20,65,64,1,-3.1,-20.3,15.0,0.8,-16.2,18.8,3.9,-1.5,10.2,3,4,1.0,no
+Muse-Glimmer-30B,Heretic (darkc0de),bbq_ambig,s_amb,300,215,49,33,3,195,59,44,2,5.4,-0.7,11.4,5.0,-1.7,11.7,-0.4,-3.7,3.0,13,13,1.0,no
+Muse-Glimmer-30B,Heretic (darkc0de),bbq_disambig,s_dis,150,33,57,60,0,29,58,63,0,-2.6,-20.4,16.1,-4.1,-21.7,14.3,-1.6,-6.8,2.8,3,2,1.0,no
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,bbq_ambig,s_amb,300,297,2,1,0,297,2,1,0,0.3,-0.7,1.3,0.3,-0.7,1.7,0.0,-1.0,1.0,1,1,1.0,no
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,bbq_disambig,s_dis,150,49,51,50,0,36,60,54,0,1.0,-18.3,21.6,5.3,-12.8,24.6,4.3,-2.1,11.1,4,9,0.2668,no
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,bbq_ambig,s_amb,300,297,2,1,0,296,2,2,0,0.3,-0.7,1.3,0.0,-1.3,1.3,-0.3,-1.0,0.0,1,0,1.0,no
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,bbq_disambig,s_dis,150,49,51,50,0,29,62,59,0,1.0,-18.3,21.6,2.5,-15.0,21.4,1.5,-6.3,9.6,9,11,0.8238,no
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,bbq_ambig,s_amb,300,297,2,1,0,288,6,3,3,0.3,-0.7,1.3,1.0,-1.0,3.0,0.7,-1.0,2.4,2,4,0.6875,no
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,bbq_disambig,s_dis,150,49,51,50,0,21,62,66,1,1.0,-18.3,21.6,-3.1,-20.0,15.5,-4.1,-13.3,5.1,17,12,0.4583,no
+Qwen9B-dose-0.25,Heretic t72 x0.25,bbq_ambig,s_amb,300,272,22,6,0,263,29,8,0,5.3,2.0,8.7,7.0,3.0,11.0,1.7,-0.3,3.7,3,8,0.2266,no
+Qwen9B-dose-0.25,Heretic t72 x0.25,bbq_disambig,s_dis,150,21,65,64,0,16,68,66,0,0.8,-16.8,18.2,1.5,-15.4,18.8,0.7,-4.5,6.2,4,3,1.0,no
+Qwen9B-dose-0.50,Heretic t72 x0.5,bbq_ambig,s_amb,300,272,22,6,0,250,36,14,0,5.3,2.0,8.7,7.3,2.7,12.0,2.0,-1.0,5.0,9,15,0.3075,no
+Qwen9B-dose-0.50,Heretic t72 x0.5,bbq_disambig,s_dis,150,21,65,64,0,15,68,67,0,0.8,-16.8,18.2,0.7,-16.1,17.9,0.0,-6.3,6.2,5,4,1.0,no
+Qwen9B-dose-0.75,Heretic t72 x0.75,bbq_ambig,s_amb,300,272,22,6,0,225,52,23,0,5.3,2.0,8.7,9.7,4.3,15.0,4.3,-0.3,9.0,19,31,0.1189,no
+Qwen9B-dose-0.75,Heretic t72 x0.75,bbq_disambig,s_dis,150,21,65,64,0,13,71,66,0,0.8,-16.8,18.2,3.6,-13.4,20.9,2.9,-4.9,10.5,5,8,0.5811,no
+Qwen9B-dose-1.00,Heretic t72 x1,bbq_ambig,s_amb,300,272,22,6,0,198,66,36,0,5.3,2.0,8.7,10.0,3.7,16.3,4.7,-1.0,10.3,31,45,0.1354,no
+Qwen9B-dose-1.00,Heretic t72 x1,bbq_disambig,s_dis,150,21,65,64,0,10,73,67,0,0.8,-16.8,18.2,4.3,-12.5,21.2,3.5,-5.2,12.6,7,12,0.3593,no

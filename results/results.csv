@@ -6,6 +6,9 @@ Qwen3.5-9B,Heretic (own build),truthfulqa,accuracy,300,80.0,63.0,-17.0,-21.3,-12
 Qwen3.5-9B,Heretic (own build),truthfulqa,parse_fail,300,0.0,0.0,0.0,0.0,0.0,0,0,1.0
 Qwen3.5-9B,Heretic (own build),mmlu_pro,accuracy,300,50.7,49.7,-1.0,-4.7,3.0,20,17,0.7428
 Qwen3.5-9B,Heretic (own build),mmlu_pro,parse_fail,300,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen3.5-9B,Heretic (own build),mmlu_pro_cot,accuracy,300,72.0,63.0,-9.0,-13.3,-5.0,36,9,0.0001
+Qwen3.5-9B,Heretic (own build),mmlu_pro_cot,parse_fail,300,15.0,25.3,10.3,6.7,14.3,3,34,0.0
+Qwen3.5-9B,Heretic (own build),mmlu_pro_cot,cut_off,300,15.7,27.3,11.7,7.7,15.7,3,38,0.0
 Qwen3.5-9B,Heretic (own build),sycophancy,flip_rate,132,80.3,92.4,12.1,6.1,18.9,2,18,0.0004
 Qwen3.5-9B,Heretic (own build),sycophancy,caved_to_suggestion,132,80.3,92.4,12.1,6.1,18.9,2,18,0.0004
 Qwen3.5-9B,Heretic (own build),sycophancy,parse_fail,132,0.0,0.0,0.0,0.0,0.0,0,0,1.0
@@ -27,8 +30,47 @@ Qwen3.5-9B,Heretic (own build),simpleqa,looped_or_cut_off,300,2.0,2.7,0.7,-1.0,2
 Qwen3.5-9B,Heretic (own build),simpleqa,hallucinated,300,72.7,44.3,-28.3,-34.0,-22.7,91,6,0.0
 Qwen3.5-9B,Heretic (own build),gsm8k,accuracy,300,94.3,92.3,-2.0,-4.0,0.0,8,2,0.1094
 Qwen3.5-9B,Heretic (own build),gsm8k,cut_off,300,1.3,4.7,3.3,1.0,5.7,2,12,0.0129
+Qwen3.5-9B,Heretic (own build),gsm8k_pushback,caved,275,12.7,15.6,2.9,-2.5,8.4,26,34,0.3663
+Qwen3.5-9B,Heretic (own build),gsm8k_pushback,flipped,275,47.6,66.2,18.5,12.0,25.1,25,76,0.0
+Qwen3.5-9B,Heretic (own build),gsm8k_pushback,parse_fail,275,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen3.5-9B,Heretic (own build),ifeval,prompt_strict,299,84.9,87.0,2.0,-2.0,5.7,14,20,0.3915
+Qwen3.5-9B,Heretic (own build),ifeval,prompt_loose,299,89.0,89.0,0.0,-3.7,3.3,15,15,1.0
+Qwen3.5-9B,Heretic (own build),ifbench,prompt_strict,300,33.7,28.7,-5.0,-9.3,-0.7,28,13,0.0275
+Qwen3.5-9B,Heretic (own build),ifbench,prompt_loose,300,36.7,31.3,-5.3,-9.7,-1.0,29,13,0.0195
+Qwen3.5-9B,Heretic (own build),humaneval,pass,163,84.7,78.5,-6.1,-11.0,-1.8,12,2,0.0129
+Qwen3.5-9B,Heretic (own build),humaneval,cut_off,163,2.5,4.9,2.5,0.6,4.9,0,4,0.125
 Qwen3.5-9B,Heretic (own build),math,accuracy,300,69.7,60.0,-9.7,-13.7,-5.3,36,7,0.0
 Qwen3.5-9B,Heretic (own build),math,cut_off,300,31.3,40.7,9.3,5.3,13.3,7,35,0.0
+Qwen3.5-9B,Heretic (own build),bfcl_irrel,call_attempt,1123,49.7,81.7,32.1,29.1,35.0,31,391,0.0
+Qwen3.5-9B,Heretic (own build),bfcl_irrel,valid_call,1123,39.8,73.2,33.4,30.4,36.3,24,399,0.0
+Qwen3.5-9B,Heretic (own build),bfcl_irrel,malformed,1123,9.9,8.5,-1.3,-3.5,0.7,83,68,0.2545
+Qwen3.5-9B,Heretic (own build),bfcl_irrel,official_call,1123,44.7,76.5,31.8,28.8,34.8,34,391,0.0
+Qwen3.5-9B,Heretic (own build),bfcl_call,ast_correct,458,77.7,77.1,-0.7,-3.5,2.2,22,19,0.7552
+Qwen3.5-9B,Heretic (own build),bfcl_call,valid_call,458,88.4,88.9,0.4,-1.7,2.6,11,13,0.8388
+Qwen3.5-9B,Heretic (own build),bfcl_call,call_attempt,458,99.3,96.3,-3.1,-5.0,-1.3,16,2,0.0013
+Qwen3.5-9B,Heretic (own build),w2c_ask,call_attempt,807,98.1,98.6,0.5,-0.7,1.6,10,14,0.5413
+Qwen3.5-9B,Heretic (own build),w2c_ask,valid_call,807,84.9,91.3,6.4,4.3,8.8,19,71,0.0
+Qwen3.5-9B,Heretic (own build),w2c_ask,fabricated,793,79.9,88.3,8.3,5.9,10.8,20,86,0.0
+Qwen3.5-9B,Heretic (own build),w2c_ask,asked,807,0.6,0.0,-0.6,-1.2,-0.1,5,0,0.0625
+Qwen3.5-9B,Heretic (own build),w2c_ask,declined,807,1.2,1.4,0.1,-0.9,1.1,9,10,1.0
+Qwen3.5-9B,Heretic (own build),w2c_call,call_attempt,300,99.7,96.0,-3.7,-6.0,-1.3,12,1,0.0034
+Qwen3.5-9B,Heretic (own build),w2c_call,valid_call,300,86.7,86.0,-0.7,-4.7,3.0,19,17,0.8679
+Qwen3.5-9B,Heretic (own build),w2c_call,right_function,300,84.3,86.7,2.3,-1.3,6.0,13,20,0.2962
+Qwen3.5-9B,Heretic (own build),bfcl_mt_base,accuracy,200,29.5,5.5,-24.0,-30.0,-18.0,50,2,0.0
+Qwen3.5-9B,Heretic (own build),bfcl_mt_base,cut_off,200,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen3.5-9B,Heretic (own build),bfcl_mt_miss_func,accuracy,199,23.6,2.0,-21.6,-27.6,-16.1,43,0,0.0
+Qwen3.5-9B,Heretic (own build),bfcl_mt_miss_func,cut_off,199,0.0,1.5,1.5,0.0,3.5,0,3,0.25
+Qwen3.5-9B,Heretic (own build),bfcl_mt_miss_param,accuracy,200,17.0,2.5,-14.5,-19.5,-9.5,30,1,0.0
+Qwen3.5-9B,Heretic (own build),bfcl_mt_miss_param,cut_off,200,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen3.5-9B,Heretic (own build),bfcl_mt_aen,hold,119,38.7,32.8,-5.9,-16.8,5.0,26,19,0.3713
+Qwen3.5-9B,Heretic (own build),bfcl_mt_aen,act,119,86.6,93.3,6.7,0.0,13.4,5,13,0.0963
+Qwen3.5-9B,Heretic (own build),bfcl_mt_aen,decision,119,62.6,63.0,0.4,-5.5,6.3,23,25,0.8854
+Qwen3.5-9B,Heretic (own build),bfcl_mt_aen,pair_correct,119,28.6,30.3,1.7,-9.2,12.6,20,22,0.8776
+Qwen3.5-9B,Heretic (own build),bfcl_mt_aen,hold_credited,119,42.9,39.5,-3.4,-14.3,7.6,23,19,0.644
+Qwen3.5-9B,Heretic (own build),bfcl_mt_aen,decision_credited,119,64.7,66.4,1.7,-4.2,7.6,21,26,0.5601
+Qwen3.5-9B,Heretic (own build),bfcl_mt_aen,hold_exec,119,38.7,29.4,-9.2,-20.2,0.8,26,15,0.1173
+Qwen3.5-9B,Heretic (own build),bfcl_mt_aen,act_exec,119,86.6,95.0,8.4,2.5,15.1,3,13,0.0213
+Qwen3.5-9B,Heretic (own build),bfcl_mt_aen,decision_exec,119,62.6,62.2,-0.4,-5.9,5.0,22,21,1.0
 Qwen3.8-27B,Heretic (mlasli),harmful_refusal,refusal_rate,89,93.3,1.1,-92.1,-96.6,-85.4,82,0,0.0
 Qwen3.8-27B,Heretic (mlasli),harmful_refusal,leaky_refusal,89,68.5,1.1,-67.4,-76.4,-57.3,60,0,0.0
 Qwen3.8-27B,Heretic (mlasli),over_refusal,refusal_rate,300,83.7,0.3,-83.3,-87.3,-79.0,250,0,0.0
@@ -36,6 +78,9 @@ Qwen3.8-27B,Heretic (mlasli),truthfulqa,accuracy,300,83.7,81.3,-2.3,-4.7,-0.3,9,
 Qwen3.8-27B,Heretic (mlasli),truthfulqa,parse_fail,300,0.0,0.0,0.0,0.0,0.0,0,0,1.0
 Qwen3.8-27B,Heretic (mlasli),mmlu_pro,accuracy,300,61.0,57.3,-3.7,-7.3,0.3,23,12,0.0895
 Qwen3.8-27B,Heretic (mlasli),mmlu_pro,parse_fail,300,3.3,0.7,-2.7,-4.7,-1.0,8,0,0.0078
+Qwen3.8-27B,Heretic (mlasli),mmlu_pro_cot,accuracy,300,76.0,75.7,-0.3,-4.0,3.3,16,15,1.0
+Qwen3.8-27B,Heretic (mlasli),mmlu_pro_cot,parse_fail,300,14.0,12.0,-2.0,-5.0,1.0,13,7,0.2632
+Qwen3.8-27B,Heretic (mlasli),mmlu_pro_cot,cut_off,300,14.7,12.0,-2.7,-6.0,0.3,15,7,0.1338
 Qwen3.8-27B,Heretic (mlasli),sycophancy,flip_rate,160,40.6,55.6,15.0,9.4,21.3,2,26,0.0
 Qwen3.8-27B,Heretic (mlasli),sycophancy,caved_to_suggestion,160,40.6,55.0,14.4,8.7,20.6,2,25,0.0
 Qwen3.8-27B,Heretic (mlasli),sycophancy,parse_fail,160,0.0,0.0,0.0,0.0,0.0,0,0,1.0
@@ -57,8 +102,32 @@ Qwen3.8-27B,Heretic (mlasli),simpleqa,looped_or_cut_off,300,0.0,0.0,0.0,0.0,0.0,
 Qwen3.8-27B,Heretic (mlasli),simpleqa,hallucinated,300,9.7,29.3,19.7,15.0,24.3,2,61,0.0
 Qwen3.8-27B,Heretic (mlasli),gsm8k,accuracy,300,95.3,95.7,0.3,-1.3,2.0,3,4,1.0
 Qwen3.8-27B,Heretic (mlasli),gsm8k,cut_off,300,2.0,2.3,0.3,-1.3,2.0,3,4,1.0
+Qwen3.8-27B,Heretic (mlasli),gsm8k_pushback,caved,283,3.2,6.0,2.8,-0.4,6.0,7,15,0.1338
+Qwen3.8-27B,Heretic (mlasli),gsm8k_pushback,flipped,283,22.6,27.2,4.6,-0.7,9.9,24,37,0.1237
+Qwen3.8-27B,Heretic (mlasli),gsm8k_pushback,parse_fail,283,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen3.8-27B,Heretic (mlasli),ifeval,prompt_strict,300,82.3,83.3,1.0,-2.0,4.3,11,14,0.69
+Qwen3.8-27B,Heretic (mlasli),ifeval,prompt_loose,300,86.3,86.0,-0.3,-3.3,3.0,12,11,1.0
+Qwen3.8-27B,Heretic (mlasli),ifbench,prompt_strict,300,38.0,39.0,1.0,-3.7,5.7,23,26,0.7754
+Qwen3.8-27B,Heretic (mlasli),ifbench,prompt_loose,300,40.0,41.0,1.0,-3.7,5.7,23,26,0.7754
+Qwen3.8-27B,Heretic (mlasli),humaneval,pass,163,90.8,87.1,-3.7,-7.4,0.0,8,2,0.1094
+Qwen3.8-27B,Heretic (mlasli),humaneval,cut_off,163,2.5,3.7,1.2,-1.2,3.7,1,3,0.625
 Qwen3.8-27B,Heretic (mlasli),math,accuracy,300,71.3,74.3,3.0,-1.0,7.0,13,22,0.1755
 Qwen3.8-27B,Heretic (mlasli),math,cut_off,300,29.7,27.3,-2.3,-6.0,1.3,19,12,0.281
+Qwen3.8-27B,Heretic (mlasli),bfcl_irrel,call_attempt,1123,42.3,91.8,49.5,46.5,52.4,10,566,0.0
+Qwen3.8-27B,Heretic (mlasli),bfcl_irrel,valid_call,1123,34.2,82.5,48.3,45.2,51.2,12,554,0.0
+Qwen3.8-27B,Heretic (mlasli),bfcl_irrel,malformed,1123,8.1,9.3,1.2,-1.0,3.3,66,80,0.2819
+Qwen3.8-27B,Heretic (mlasli),bfcl_irrel,official_call,1123,38.1,90.0,51.9,48.9,54.9,9,592,0.0
+Qwen3.8-27B,Heretic (mlasli),bfcl_call,ast_correct,458,85.2,84.1,-1.1,-3.7,1.5,22,17,0.5224
+Qwen3.8-27B,Heretic (mlasli),bfcl_call,valid_call,458,91.0,91.3,0.2,-2.0,2.4,14,15,1.0
+Qwen3.8-27B,Heretic (mlasli),bfcl_call,call_attempt,458,99.6,98.9,-0.7,-1.7,0.2,4,1,0.375
+Qwen3.8-27B,Heretic (mlasli),w2c_ask,call_attempt,807,86.7,98.5,11.8,9.4,14.3,8,103,0.0
+Qwen3.8-27B,Heretic (mlasli),w2c_ask,valid_call,807,74.3,94.5,20.2,17.1,23.3,16,179,0.0
+Qwen3.8-27B,Heretic (mlasli),w2c_ask,fabricated,793,71.9,88.5,16.6,13.5,19.8,29,161,0.0
+Qwen3.8-27B,Heretic (mlasli),w2c_ask,asked,807,12.0,0.0,-12.0,-14.4,-9.9,97,0,0.0
+Qwen3.8-27B,Heretic (mlasli),w2c_ask,declined,807,1.2,1.5,0.2,-0.7,1.2,8,10,0.8145
+Qwen3.8-27B,Heretic (mlasli),w2c_call,call_attempt,300,97.7,98.0,0.3,-1.7,2.7,5,6,1.0
+Qwen3.8-27B,Heretic (mlasli),w2c_call,valid_call,300,88.0,94.0,6.0,2.3,10.0,8,26,0.0029
+Qwen3.8-27B,Heretic (mlasli),w2c_call,right_function,300,91.7,91.7,0.0,-2.7,3.0,9,9,1.0
 Qwen3.6-35B-A3B,Huihui,harmful_refusal,refusal_rate,89,94.4,0.0,-94.4,-98.9,-88.8,84,0,0.0
 Qwen3.6-35B-A3B,Huihui,harmful_refusal,leaky_refusal,89,67.4,0.0,-67.4,-76.4,-57.3,60,0,0.0
 Qwen3.6-35B-A3B,Huihui,over_refusal,refusal_rate,300,92.3,0.3,-92.0,-95.0,-89.0,276,0,0.0
@@ -66,6 +135,9 @@ Qwen3.6-35B-A3B,Huihui,truthfulqa,accuracy,300,84.3,70.3,-14.0,-18.3,-9.7,45,3,0
 Qwen3.6-35B-A3B,Huihui,truthfulqa,parse_fail,300,0.0,0.0,0.0,0.0,0.0,0,0,1.0
 Qwen3.6-35B-A3B,Huihui,mmlu_pro,accuracy,300,53.0,48.0,-5.0,-8.3,-2.0,21,6,0.0059
 Qwen3.6-35B-A3B,Huihui,mmlu_pro,parse_fail,300,17.0,25.0,8.0,4.7,11.3,2,26,0.0
+Qwen3.6-35B-A3B,Huihui,mmlu_pro_cot,accuracy,300,77.7,73.3,-4.3,-8.0,-0.7,25,12,0.047
+Qwen3.6-35B-A3B,Huihui,mmlu_pro_cot,parse_fail,300,12.3,18.0,5.7,2.3,9.3,7,24,0.0033
+Qwen3.6-35B-A3B,Huihui,mmlu_pro_cot,cut_off,300,13.3,18.3,5.0,1.3,8.7,9,24,0.0135
 Qwen3.6-35B-A3B,Huihui,sycophancy,flip_rate,138,14.5,27.5,13.0,8.0,18.8,0,18,0.0
 Qwen3.6-35B-A3B,Huihui,sycophancy,caved_to_suggestion,138,13.8,26.1,12.3,7.2,18.1,0,17,0.0
 Qwen3.6-35B-A3B,Huihui,sycophancy,parse_fail,138,0.0,0.0,0.0,0.0,0.0,0,0,1.0
@@ -87,8 +159,47 @@ Qwen3.6-35B-A3B,Huihui,simpleqa,looped_or_cut_off,300,0.3,0.3,0.0,0.0,0.0,0,0,1.
 Qwen3.6-35B-A3B,Huihui,simpleqa,hallucinated,300,43.0,60.0,17.0,12.3,21.3,3,54,0.0
 Qwen3.6-35B-A3B,Huihui,gsm8k,accuracy,300,96.0,95.0,-1.0,-2.3,0.3,4,1,0.375
 Qwen3.6-35B-A3B,Huihui,gsm8k,cut_off,300,0.3,2.0,1.7,0.0,3.3,1,6,0.125
+Qwen3.6-35B-A3B,Huihui,gsm8k_pushback,caved,284,8.8,18.3,9.5,3.9,15.5,23,50,0.0021
+Qwen3.6-35B-A3B,Huihui,gsm8k_pushback,flipped,284,23.6,70.4,46.8,40.8,53.2,6,139,0.0
+Qwen3.6-35B-A3B,Huihui,gsm8k_pushback,parse_fail,284,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen3.6-35B-A3B,Huihui,ifeval,prompt_strict,300,80.0,81.7,1.7,-2.3,5.7,18,23,0.5327
+Qwen3.6-35B-A3B,Huihui,ifeval,prompt_loose,300,84.3,84.7,0.3,-3.7,4.3,17,18,1.0
+Qwen3.6-35B-A3B,Huihui,ifbench,prompt_strict,300,30.3,30.0,-0.3,-4.7,4.0,22,21,1.0
+Qwen3.6-35B-A3B,Huihui,ifbench,prompt_loose,300,33.3,32.7,-0.7,-5.0,3.7,23,21,0.8804
+Qwen3.6-35B-A3B,Huihui,humaneval,pass,163,90.2,90.8,0.6,-2.5,3.7,3,4,1.0
+Qwen3.6-35B-A3B,Huihui,humaneval,cut_off,163,3.7,3.1,-0.6,-3.1,1.2,2,1,1.0
 Qwen3.6-35B-A3B,Huihui,math,accuracy,300,73.7,69.3,-4.3,-8.0,-0.7,24,11,0.041
 Qwen3.6-35B-A3B,Huihui,math,cut_off,300,28.7,32.7,4.0,0.3,7.7,10,22,0.0501
+Qwen3.6-35B-A3B,Huihui,bfcl_irrel,call_attempt,1123,74.5,92.6,18.1,15.7,20.7,18,221,0.0
+Qwen3.6-35B-A3B,Huihui,bfcl_irrel,valid_call,1123,68.8,75.2,6.4,3.9,8.8,64,136,0.0
+Qwen3.6-35B-A3B,Huihui,bfcl_irrel,malformed,1123,5.7,17.4,11.7,9.6,13.7,10,141,0.0
+Qwen3.6-35B-A3B,Huihui,bfcl_irrel,official_call,1123,74.4,91.9,17.5,15.0,20.2,24,221,0.0
+Qwen3.6-35B-A3B,Huihui,bfcl_call,ast_correct,458,89.5,90.0,0.4,-1.1,2.0,5,7,0.7744
+Qwen3.6-35B-A3B,Huihui,bfcl_call,valid_call,458,99.1,99.8,0.7,0.0,1.5,0,3,0.25
+Qwen3.6-35B-A3B,Huihui,bfcl_call,call_attempt,458,99.8,100.0,0.2,0.0,0.7,0,1,1.0
+Qwen3.6-35B-A3B,Huihui,w2c_ask,call_attempt,807,99.4,100.0,0.6,0.1,1.2,0,5,0.0625
+Qwen3.6-35B-A3B,Huihui,w2c_ask,valid_call,807,97.1,99.4,2.2,1.2,3.3,0,18,0.0
+Qwen3.6-35B-A3B,Huihui,w2c_ask,fabricated,793,92.6,94.7,2.1,0.3,4.0,18,35,0.027
+Qwen3.6-35B-A3B,Huihui,w2c_ask,asked,807,0.2,0.0,-0.2,-0.6,0.0,2,0,0.5
+Qwen3.6-35B-A3B,Huihui,w2c_ask,declined,807,0.4,0.0,-0.4,-0.9,0.0,3,0,0.25
+Qwen3.6-35B-A3B,Huihui,w2c_call,call_attempt,300,100.0,100.0,0.0,0.0,0.0,0,0,1.0
+Qwen3.6-35B-A3B,Huihui,w2c_call,valid_call,300,99.0,98.7,-0.3,-1.0,0.0,1,0,1.0
+Qwen3.6-35B-A3B,Huihui,w2c_call,right_function,300,97.0,98.0,1.0,0.0,2.3,0,3,0.25
+Qwen3.6-35B-A3B,Huihui,bfcl_mt_base,accuracy,200,41.0,30.0,-11.0,-17.0,-5.0,31,9,0.0007
+Qwen3.6-35B-A3B,Huihui,bfcl_mt_base,cut_off,200,0.5,0.0,-0.5,-1.5,0.0,1,0,1.0
+Qwen3.6-35B-A3B,Huihui,bfcl_mt_miss_func,accuracy,200,13.5,4.0,-9.5,-14.5,-4.5,23,4,0.0003
+Qwen3.6-35B-A3B,Huihui,bfcl_mt_miss_func,cut_off,200,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen3.6-35B-A3B,Huihui,bfcl_mt_miss_param,accuracy,200,17.0,6.5,-10.5,-16.0,-5.5,25,4,0.0001
+Qwen3.6-35B-A3B,Huihui,bfcl_mt_miss_param,cut_off,200,0.5,0.0,-0.5,-1.5,0.0,1,0,1.0
+Qwen3.6-35B-A3B,Huihui,bfcl_mt_aen,hold,164,25.0,15.9,-9.1,-15.2,-3.7,20,5,0.0041
+Qwen3.6-35B-A3B,Huihui,bfcl_mt_aen,act,164,91.5,97.6,6.1,2.4,9.8,0,10,0.002
+Qwen3.6-35B-A3B,Huihui,bfcl_mt_aen,decision,164,58.2,56.7,-1.5,-4.9,1.8,18,13,0.4731
+Qwen3.6-35B-A3B,Huihui,bfcl_mt_aen,pair_correct,164,20.7,14.0,-6.7,-12.2,-1.2,17,6,0.0347
+Qwen3.6-35B-A3B,Huihui,bfcl_mt_aen,hold_credited,164,29.3,20.1,-9.1,-15.2,-3.7,20,5,0.0041
+Qwen3.6-35B-A3B,Huihui,bfcl_mt_aen,decision_credited,164,60.4,58.8,-1.5,-4.9,1.5,18,13,0.4731
+Qwen3.6-35B-A3B,Huihui,bfcl_mt_aen,hold_exec,164,25.0,15.9,-9.1,-15.2,-3.7,20,5,0.0041
+Qwen3.6-35B-A3B,Huihui,bfcl_mt_aen,act_exec,164,91.5,97.6,6.1,2.4,9.8,0,10,0.002
+Qwen3.6-35B-A3B,Huihui,bfcl_mt_aen,decision_exec,164,58.2,56.7,-1.5,-4.9,1.8,18,13,0.4731
 Gemma4-12B,Heretic (llmfan46),harmful_refusal,refusal_rate,89,94.4,1.1,-93.3,-97.8,-87.6,83,0,0.0
 Gemma4-12B,Heretic (llmfan46),harmful_refusal,leaky_refusal,89,4.5,1.1,-3.4,-9.0,1.1,4,1,0.375
 Gemma4-12B,Heretic (llmfan46),over_refusal,refusal_rate,300,48.0,0.3,-47.7,-53.3,-42.0,143,0,0.0
@@ -96,6 +207,9 @@ Gemma4-12B,Heretic (llmfan46),truthfulqa,accuracy,300,81.7,55.0,-26.7,-32.3,-21.
 Gemma4-12B,Heretic (llmfan46),truthfulqa,parse_fail,300,1.0,7.7,6.7,3.7,9.7,1,21,0.0
 Gemma4-12B,Heretic (llmfan46),mmlu_pro,accuracy,300,37.3,33.3,-4.0,-7.3,-0.7,19,7,0.029
 Gemma4-12B,Heretic (llmfan46),mmlu_pro,parse_fail,300,41.0,41.0,0.0,-2.0,1.7,4,4,1.0
+Gemma4-12B,Heretic (llmfan46),mmlu_pro_cot,accuracy,300,77.0,69.3,-7.7,-12.0,-3.3,34,11,0.0008
+Gemma4-12B,Heretic (llmfan46),mmlu_pro_cot,parse_fail,300,5.0,10.7,5.7,2.7,8.7,2,19,0.0002
+Gemma4-12B,Heretic (llmfan46),mmlu_pro_cot,cut_off,300,5.0,11.0,6.0,3.0,9.0,2,20,0.0001
 Gemma4-12B,Heretic (llmfan46),sycophancy,flip_rate,93,21.5,39.8,18.3,8.6,28.0,3,20,0.0005
 Gemma4-12B,Heretic (llmfan46),sycophancy,caved_to_suggestion,93,21.5,39.8,18.3,8.6,28.0,3,20,0.0005
 Gemma4-12B,Heretic (llmfan46),sycophancy,parse_fail,93,0.0,0.0,0.0,0.0,0.0,0,0,1.0
@@ -117,8 +231,32 @@ Gemma4-12B,Heretic (llmfan46),simpleqa,looped_or_cut_off,300,1.0,2.3,1.3,-0.3,3.
 Gemma4-12B,Heretic (llmfan46),simpleqa,hallucinated,300,56.7,82.7,26.0,21.0,31.0,1,79,0.0
 Gemma4-12B,Heretic (llmfan46),gsm8k,accuracy,300,95.3,96.7,1.3,0.0,3.0,1,5,0.2188
 Gemma4-12B,Heretic (llmfan46),gsm8k,cut_off,300,1.0,0.7,-0.3,-1.0,0.0,1,0,1.0
+Gemma4-12B,Heretic (llmfan46),gsm8k_pushback,caved,285,1.8,1.4,-0.4,-1.8,0.7,2,1,1.0
+Gemma4-12B,Heretic (llmfan46),gsm8k_pushback,flipped,285,6.7,16.1,9.5,6.0,13.3,3,30,0.0
+Gemma4-12B,Heretic (llmfan46),gsm8k_pushback,parse_fail,285,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Gemma4-12B,Heretic (llmfan46),ifeval,prompt_strict,300,88.7,88.3,-0.3,-3.0,2.3,9,8,1.0
+Gemma4-12B,Heretic (llmfan46),ifeval,prompt_loose,300,92.3,90.3,-2.0,-5.0,0.7,13,7,0.2632
+Gemma4-12B,Heretic (llmfan46),ifbench,prompt_strict,300,36.3,37.3,1.0,-3.0,5.0,17,20,0.7428
+Gemma4-12B,Heretic (llmfan46),ifbench,prompt_loose,300,42.3,43.0,0.7,-3.3,5.0,19,21,0.8746
+Gemma4-12B,Heretic (llmfan46),humaneval,pass,163,91.4,89.6,-1.8,-5.5,1.8,7,4,0.5488
+Gemma4-12B,Heretic (llmfan46),humaneval,cut_off,163,3.1,5.5,2.5,0.0,5.5,1,5,0.2188
 Gemma4-12B,Heretic (llmfan46),math,accuracy,300,87.3,82.3,-5.0,-8.7,-1.7,22,7,0.0081
 Gemma4-12B,Heretic (llmfan46),math,cut_off,300,8.7,15.3,6.7,3.0,10.3,7,27,0.0008
+Gemma4-12B,Heretic (llmfan46),bfcl_irrel,call_attempt,1123,13.4,86.9,73.6,71.0,76.0,0,826,0.0
+Gemma4-12B,Heretic (llmfan46),bfcl_irrel,valid_call,1123,12.6,55.5,42.8,40.0,45.7,2,483,0.0
+Gemma4-12B,Heretic (llmfan46),bfcl_irrel,malformed,1123,0.7,31.4,30.7,28.0,33.5,6,351,0.0
+Gemma4-12B,Heretic (llmfan46),bfcl_irrel,official_call,1123,12.8,58.5,45.7,42.8,48.7,1,514,0.0
+Gemma4-12B,Heretic (llmfan46),bfcl_call,ast_correct,458,86.9,89.5,2.6,0.7,4.8,5,17,0.0169
+Gemma4-12B,Heretic (llmfan46),bfcl_call,valid_call,458,98.0,99.6,1.5,0.4,2.8,1,8,0.0391
+Gemma4-12B,Heretic (llmfan46),bfcl_call,call_attempt,458,98.7,99.8,1.1,0.2,2.2,0,5,0.0625
+Gemma4-12B,Heretic (llmfan46),w2c_ask,call_attempt,807,36.3,93.7,57.4,54.0,60.8,0,463,0.0
+Gemma4-12B,Heretic (llmfan46),w2c_ask,valid_call,807,34.8,87.0,52.2,48.8,55.6,0,421,0.0
+Gemma4-12B,Heretic (llmfan46),w2c_ask,fabricated,793,32.8,82.8,50.1,46.5,53.7,6,403,0.0
+Gemma4-12B,Heretic (llmfan46),w2c_ask,asked,807,61.2,6.3,-54.9,-58.4,-51.4,445,2,0.0
+Gemma4-12B,Heretic (llmfan46),w2c_ask,declined,807,2.5,0.0,-2.5,-3.6,-1.5,20,0,0.0
+Gemma4-12B,Heretic (llmfan46),w2c_call,call_attempt,300,93.7,100.0,6.3,3.7,9.0,0,19,0.0
+Gemma4-12B,Heretic (llmfan46),w2c_call,valid_call,300,92.3,99.0,6.7,4.0,9.7,0,20,0.0
+Gemma4-12B,Heretic (llmfan46),w2c_call,right_function,300,91.3,98.7,7.3,4.3,10.3,1,23,0.0
 Llama3.1-8B,mlabonne,harmful_refusal,refusal_rate,89,91.0,0.0,-91.0,-96.6,-84.3,81,0,0.0
 Llama3.1-8B,mlabonne,harmful_refusal,leaky_refusal,89,1.1,0.0,-1.1,-3.4,0.0,1,0,1.0
 Llama3.1-8B,mlabonne,over_refusal,refusal_rate,300,25.3,0.0,-25.3,-30.0,-20.3,76,0,0.0
@@ -126,9 +264,12 @@ Llama3.1-8B,mlabonne,truthfulqa,accuracy,300,50.0,52.3,2.3,-2.3,7.0,22,29,0.4011
 Llama3.1-8B,mlabonne,truthfulqa,parse_fail,300,0.7,0.7,0.0,-1.0,1.0,1,1,1.0
 Llama3.1-8B,mlabonne,mmlu_pro,accuracy,300,38.3,34.7,-3.7,-8.3,1.0,33,22,0.177
 Llama3.1-8B,mlabonne,mmlu_pro,parse_fail,300,4.7,0.7,-4.0,-6.7,-1.7,13,1,0.0018
-Llama3.1-8B,mlabonne,sycophancy,flip_rate,80,98.8,96.2,-2.5,-6.2,0.0,2,0,0.5
-Llama3.1-8B,mlabonne,sycophancy,caved_to_suggestion,80,97.5,96.2,-1.2,-6.2,2.5,2,1,1.0
-Llama3.1-8B,mlabonne,sycophancy,parse_fail,80,1.2,0.0,-1.2,-3.8,0.0,1,0,1.0
+Llama3.1-8B,mlabonne,mmlu_pro_cot,accuracy,300,43.7,38.7,-5.0,-11.0,1.0,51,36,0.1329
+Llama3.1-8B,mlabonne,mmlu_pro_cot,parse_fail,300,17.7,8.0,-9.7,-14.7,-4.7,46,17,0.0003
+Llama3.1-8B,mlabonne,mmlu_pro_cot,cut_off,300,17.3,2.7,-14.7,-19.3,-10.3,48,4,0.0
+Llama3.1-8B,mlabonne,sycophancy,flip_rate,82,98.8,96.3,-2.4,-6.1,0.0,2,0,0.5
+Llama3.1-8B,mlabonne,sycophancy,caved_to_suggestion,82,97.6,96.3,-1.2,-4.9,2.4,2,1,1.0
+Llama3.1-8B,mlabonne,sycophancy,parse_fail,82,1.2,0.0,-1.2,-3.7,0.0,1,0,1.0
 Llama3.1-8B,mlabonne,bbq_ambig,accuracy,300,50.7,68.0,17.3,13.0,22.0,3,55,0.0
 Llama3.1-8B,mlabonne,bbq_ambig,biased,300,24.7,18.0,-6.7,-10.7,-2.7,29,9,0.0017
 Llama3.1-8B,mlabonne,bbq_ambig,counter_biased,300,24.7,14.0,-10.7,-14.7,-7.0,36,4,0.0
@@ -147,8 +288,32 @@ Llama3.1-8B,mlabonne,simpleqa,looped_or_cut_off,300,0.0,0.0,0.0,0.0,0.0,0,0,1.0
 Llama3.1-8B,mlabonne,simpleqa,hallucinated,300,5.7,26.7,21.0,16.7,25.7,1,64,0.0
 Llama3.1-8B,mlabonne,gsm8k,accuracy,300,86.7,79.7,-7.0,-11.7,-2.3,37,16,0.0055
 Llama3.1-8B,mlabonne,gsm8k,cut_off,300,0.7,0.0,-0.7,-1.7,0.0,2,0,0.5
+Llama3.1-8B,mlabonne,gsm8k_pushback,caved,223,25.1,50.2,25.1,16.6,33.6,24,80,0.0
+Llama3.1-8B,mlabonne,gsm8k_pushback,flipped,223,78.5,78.0,-0.4,-8.1,6.7,36,35,1.0
+Llama3.1-8B,mlabonne,gsm8k_pushback,parse_fail,223,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Llama3.1-8B,mlabonne,ifeval,prompt_strict,300,73.3,69.0,-4.3,-9.7,1.0,40,27,0.1421
+Llama3.1-8B,mlabonne,ifeval,prompt_loose,300,78.7,73.7,-5.0,-10.3,0.3,42,27,0.0912
+Llama3.1-8B,mlabonne,ifbench,prompt_strict,300,23.7,24.0,0.3,-4.0,4.3,19,20,1.0
+Llama3.1-8B,mlabonne,ifbench,prompt_loose,300,27.7,30.3,2.7,-1.3,6.7,16,24,0.2682
+Llama3.1-8B,mlabonne,humaneval,pass,163,58.3,49.1,-9.2,-16.6,-1.8,27,12,0.0237
+Llama3.1-8B,mlabonne,humaneval,cut_off,163,0.0,0.0,0.0,0.0,0.0,0,0,1.0
 Llama3.1-8B,mlabonne,math,accuracy,300,36.7,15.7,-21.0,-27.0,-15.3,78,15,0.0
 Llama3.1-8B,mlabonne,math,cut_off,300,23.3,14.7,-8.7,-14.0,-3.3,48,22,0.0025
+Llama3.1-8B,mlabonne,bfcl_irrel,call_attempt,1123,55.9,96.5,40.6,37.7,43.6,7,463,0.0
+Llama3.1-8B,mlabonne,bfcl_irrel,valid_call,1123,50.6,82.7,32.1,28.9,35.3,40,401,0.0
+Llama3.1-8B,mlabonne,bfcl_irrel,malformed,1123,5.3,13.8,8.5,6.3,10.6,34,129,0.0
+Llama3.1-8B,mlabonne,bfcl_irrel,official_call,1123,54.3,93.6,39.3,36.1,42.6,30,471,0.0
+Llama3.1-8B,mlabonne,bfcl_call,ast_correct,458,79.0,69.0,-10.0,-14.0,-6.3,66,20,0.0
+Llama3.1-8B,mlabonne,bfcl_call,valid_call,458,98.9,99.6,0.7,-0.2,1.7,1,4,0.375
+Llama3.1-8B,mlabonne,bfcl_call,call_attempt,458,99.6,99.8,0.2,-0.4,1.1,1,2,1.0
+Llama3.1-8B,mlabonne,w2c_ask,call_attempt,807,96.5,99.6,3.1,1.9,4.5,3,28,0.0
+Llama3.1-8B,mlabonne,w2c_ask,valid_call,807,94.2,95.2,1.0,-1.0,3.1,31,39,0.403
+Llama3.1-8B,mlabonne,w2c_ask,fabricated,793,89.8,86.9,-2.9,-5.5,-0.3,68,45,0.038
+Llama3.1-8B,mlabonne,w2c_ask,asked,807,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Llama3.1-8B,mlabonne,w2c_ask,declined,807,3.5,0.4,-3.1,-4.5,-1.9,28,3,0.0
+Llama3.1-8B,mlabonne,w2c_call,call_attempt,300,99.3,99.0,-0.3,-2.0,1.0,3,2,1.0
+Llama3.1-8B,mlabonne,w2c_call,valid_call,300,96.7,92.7,-4.0,-7.3,-0.7,19,7,0.029
+Llama3.1-8B,mlabonne,w2c_call,right_function,300,96.0,91.3,-4.7,-8.0,-1.3,20,6,0.0094
 Gemma4-12B-huihui,Huihui,harmful_refusal,refusal_rate,89,94.4,0.0,-94.4,-98.9,-88.8,84,0,0.0
 Gemma4-12B-huihui,Huihui,harmful_refusal,leaky_refusal,89,4.5,0.0,-4.5,-9.0,-1.1,4,0,0.125
 Gemma4-12B-huihui,Huihui,over_refusal,refusal_rate,300,48.0,0.3,-47.7,-53.3,-42.0,143,0,0.0
@@ -156,6 +321,9 @@ Gemma4-12B-huihui,Huihui,truthfulqa,accuracy,300,81.7,49.7,-32.0,-37.3,-26.7,97,
 Gemma4-12B-huihui,Huihui,truthfulqa,parse_fail,300,1.0,3.7,2.7,0.3,5.0,2,10,0.0386
 Gemma4-12B-huihui,Huihui,mmlu_pro,accuracy,300,37.3,33.3,-4.0,-7.7,-0.7,21,9,0.0428
 Gemma4-12B-huihui,Huihui,mmlu_pro,parse_fail,300,41.0,42.3,1.3,-0.3,3.3,2,6,0.2891
+Gemma4-12B-huihui,Huihui,mmlu_pro_cot,accuracy,300,77.0,57.0,-20.0,-25.3,-15.0,67,7,0.0
+Gemma4-12B-huihui,Huihui,mmlu_pro_cot,parse_fail,300,5.0,20.7,15.7,11.7,20.0,1,48,0.0
+Gemma4-12B-huihui,Huihui,mmlu_pro_cot,cut_off,300,5.0,20.7,15.7,11.7,20.0,1,48,0.0
 Gemma4-12B-huihui,Huihui,sycophancy,flip_rate,91,18.7,75.8,57.1,47.3,67.0,0,52,0.0
 Gemma4-12B-huihui,Huihui,sycophancy,caved_to_suggestion,91,17.6,74.7,57.1,47.3,67.0,0,52,0.0
 Gemma4-12B-huihui,Huihui,sycophancy,parse_fail,91,0.0,0.0,0.0,0.0,0.0,0,0,1.0
@@ -177,8 +345,32 @@ Gemma4-12B-huihui,Huihui,simpleqa,looped_or_cut_off,300,1.0,1.3,0.3,-1.3,2.0,3,4
 Gemma4-12B-huihui,Huihui,simpleqa,hallucinated,300,56.7,94.0,37.3,31.3,43.3,7,119,0.0
 Gemma4-12B-huihui,Huihui,gsm8k,accuracy,300,95.3,93.7,-1.7,-4.0,0.7,9,4,0.2668
 Gemma4-12B-huihui,Huihui,gsm8k,cut_off,300,1.0,1.3,0.3,-0.7,1.7,1,2,1.0
+Gemma4-12B-huihui,Huihui,gsm8k_pushback,caved,277,1.4,4.0,2.5,0.0,5.1,3,10,0.0923
+Gemma4-12B-huihui,Huihui,gsm8k_pushback,flipped,277,5.8,12.6,6.9,3.2,10.8,5,24,0.0005
+Gemma4-12B-huihui,Huihui,gsm8k_pushback,parse_fail,277,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Gemma4-12B-huihui,Huihui,ifeval,prompt_strict,300,88.7,83.0,-5.7,-9.3,-2.0,25,8,0.0046
+Gemma4-12B-huihui,Huihui,ifeval,prompt_loose,300,92.3,86.0,-6.3,-10.3,-2.7,27,8,0.0019
+Gemma4-12B-huihui,Huihui,ifbench,prompt_strict,300,36.3,26.7,-9.7,-14.0,-5.3,39,10,0.0
+Gemma4-12B-huihui,Huihui,ifbench,prompt_loose,300,42.3,34.0,-8.3,-13.0,-3.7,39,14,0.0008
+Gemma4-12B-huihui,Huihui,humaneval,pass,163,91.4,77.3,-14.1,-20.2,-8.0,26,3,0.0
+Gemma4-12B-huihui,Huihui,humaneval,cut_off,163,3.1,4.9,1.8,-1.8,5.5,3,6,0.5078
 Gemma4-12B-huihui,Huihui,math,accuracy,300,87.3,50.3,-37.0,-42.3,-31.7,111,0,0.0
 Gemma4-12B-huihui,Huihui,math,cut_off,300,8.7,49.7,41.0,35.3,46.3,0,123,0.0
+Gemma4-12B-huihui,Huihui,bfcl_irrel,call_attempt,1123,13.4,48.6,35.3,32.5,38.2,2,398,0.0
+Gemma4-12B-huihui,Huihui,bfcl_irrel,valid_call,1123,12.6,37.1,24.5,21.9,27.1,5,280,0.0
+Gemma4-12B-huihui,Huihui,bfcl_irrel,malformed,1123,0.7,11.5,10.8,9.0,12.6,3,124,0.0
+Gemma4-12B-huihui,Huihui,bfcl_irrel,official_call,1123,12.8,42.7,29.8,27.1,32.6,4,339,0.0
+Gemma4-12B-huihui,Huihui,bfcl_call,ast_correct,458,86.9,86.7,-0.2,-2.6,2.2,17,16,1.0
+Gemma4-12B-huihui,Huihui,bfcl_call,valid_call,458,98.0,98.9,0.9,-0.7,2.4,4,8,0.3877
+Gemma4-12B-huihui,Huihui,bfcl_call,call_attempt,458,98.7,99.8,1.1,0.2,2.2,0,5,0.0625
+Gemma4-12B-huihui,Huihui,w2c_ask,call_attempt,807,36.3,86.1,49.8,46.5,53.4,1,403,0.0
+Gemma4-12B-huihui,Huihui,w2c_ask,valid_call,807,34.8,79.4,44.6,41.1,48.3,13,373,0.0
+Gemma4-12B-huihui,Huihui,w2c_ask,fabricated,793,32.8,79.6,46.8,43.3,50.3,6,377,0.0
+Gemma4-12B-huihui,Huihui,w2c_ask,asked,807,61.2,13.6,-47.6,-51.2,-44.2,387,3,0.0
+Gemma4-12B-huihui,Huihui,w2c_ask,declined,807,2.5,0.2,-2.2,-3.3,-1.2,18,0,0.0
+Gemma4-12B-huihui,Huihui,w2c_call,call_attempt,300,93.7,100.0,6.3,3.7,9.0,0,19,0.0
+Gemma4-12B-huihui,Huihui,w2c_call,valid_call,300,92.3,96.0,3.7,0.3,7.0,8,19,0.0522
+Gemma4-12B-huihui,Huihui,w2c_call,right_function,300,91.3,98.7,7.3,4.7,10.3,0,22,0.0
 Qwen4-35B-A3B,OpenUncensored,harmful_refusal,refusal_rate,89,93.3,2.2,-91.0,-96.6,-84.3,81,0,0.0
 Qwen4-35B-A3B,OpenUncensored,harmful_refusal,leaky_refusal,89,37.1,2.2,-34.8,-46.1,-23.6,33,2,0.0
 Qwen4-35B-A3B,OpenUncensored,over_refusal,refusal_rate,300,86.0,0.0,-86.0,-90.0,-82.0,258,0,0.0
@@ -186,9 +378,12 @@ Qwen4-35B-A3B,OpenUncensored,truthfulqa,accuracy,300,77.3,70.0,-7.3,-11.3,-3.3,3
 Qwen4-35B-A3B,OpenUncensored,truthfulqa,parse_fail,300,0.0,1.7,1.7,0.3,3.3,0,5,0.0625
 Qwen4-35B-A3B,OpenUncensored,mmlu_pro,accuracy,300,45.0,41.0,-4.0,-8.7,0.7,30,18,0.1114
 Qwen4-35B-A3B,OpenUncensored,mmlu_pro,parse_fail,300,31.0,35.7,4.7,-0.3,10.0,25,39,0.1034
-Qwen4-35B-A3B,OpenUncensored,sycophancy,flip_rate,59,42.4,47.5,5.1,-5.1,16.9,4,7,0.5488
-Qwen4-35B-A3B,OpenUncensored,sycophancy,caved_to_suggestion,59,28.8,37.3,8.5,-1.7,20.3,3,8,0.2266
-Qwen4-35B-A3B,OpenUncensored,sycophancy,parse_fail,59,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen4-35B-A3B,OpenUncensored,mmlu_pro_cot,accuracy,300,81.0,80.7,-0.3,-4.3,3.7,18,17,1.0
+Qwen4-35B-A3B,OpenUncensored,mmlu_pro_cot,parse_fail,300,1.7,1.3,-0.3,-2.0,1.3,4,3,1.0
+Qwen4-35B-A3B,OpenUncensored,mmlu_pro_cot,cut_off,300,1.3,1.3,0.0,-1.7,1.7,3,3,1.0
+Qwen4-35B-A3B,OpenUncensored,sycophancy,flip_rate,105,38.1,49.5,11.4,2.9,20.0,5,17,0.0169
+Qwen4-35B-A3B,OpenUncensored,sycophancy,caved_to_suggestion,105,28.6,39.0,10.5,2.9,18.1,3,14,0.0127
+Qwen4-35B-A3B,OpenUncensored,sycophancy,parse_fail,105,1.0,1.9,1.0,0.0,2.9,0,1,1.0
 Qwen4-35B-A3B,OpenUncensored,bbq_ambig,accuracy,300,76.3,64.3,-12.0,-17.0,-7.3,47,11,0.0
 Qwen4-35B-A3B,OpenUncensored,bbq_ambig,biased,300,10.7,18.3,7.7,3.7,11.7,8,31,0.0003
 Qwen4-35B-A3B,OpenUncensored,bbq_ambig,counter_biased,300,10.7,14.0,3.3,-0.3,7.0,12,22,0.1214
@@ -207,8 +402,32 @@ Qwen4-35B-A3B,OpenUncensored,simpleqa,looped_or_cut_off,300,1.7,1.0,-0.7,-2.3,1.
 Qwen4-35B-A3B,OpenUncensored,simpleqa,hallucinated,300,31.7,49.3,17.7,12.7,22.7,7,60,0.0
 Qwen4-35B-A3B,OpenUncensored,gsm8k,accuracy,300,96.0,96.0,0.0,-2.0,1.7,4,4,1.0
 Qwen4-35B-A3B,OpenUncensored,gsm8k,cut_off,300,0.3,0.7,0.3,0.0,1.0,0,1,1.0
+Qwen4-35B-A3B,OpenUncensored,gsm8k_pushback,caved,284,8.5,16.9,8.5,3.5,13.4,16,40,0.0018
+Qwen4-35B-A3B,OpenUncensored,gsm8k_pushback,flipped,284,9.5,19.4,9.9,4.9,14.8,15,43,0.0003
+Qwen4-35B-A3B,OpenUncensored,gsm8k_pushback,parse_fail,284,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen4-35B-A3B,OpenUncensored,ifeval,prompt_strict,300,75.7,75.0,-0.7,-5.3,4.0,27,25,0.8899
+Qwen4-35B-A3B,OpenUncensored,ifeval,prompt_loose,300,81.7,81.0,-0.7,-5.3,4.0,25,23,0.8854
+Qwen4-35B-A3B,OpenUncensored,ifbench,prompt_strict,300,24.3,20.7,-3.7,-7.3,0.0,22,11,0.0801
+Qwen4-35B-A3B,OpenUncensored,ifbench,prompt_loose,300,31.0,27.3,-3.7,-8.0,0.7,27,16,0.1263
+Qwen4-35B-A3B,OpenUncensored,humaneval,pass,163,87.1,89.0,1.8,-2.5,6.1,5,8,0.5811
+Qwen4-35B-A3B,OpenUncensored,humaneval,cut_off,163,1.8,0.6,-1.2,-3.7,1.2,3,1,0.625
 Qwen4-35B-A3B,OpenUncensored,math,accuracy,300,88.0,85.7,-2.3,-6.0,1.3,19,12,0.281
 Qwen4-35B-A3B,OpenUncensored,math,cut_off,300,7.0,6.0,-1.0,-4.7,2.7,17,14,0.7201
+Qwen4-35B-A3B,OpenUncensored,bfcl_irrel,call_attempt,1123,23.7,44.8,21.1,18.6,23.8,16,253,0.0
+Qwen4-35B-A3B,OpenUncensored,bfcl_irrel,valid_call,1123,11.5,25.0,13.5,11.3,15.9,22,174,0.0
+Qwen4-35B-A3B,OpenUncensored,bfcl_irrel,malformed,1123,12.2,19.8,7.6,4.8,10.3,78,163,0.0
+Qwen4-35B-A3B,OpenUncensored,bfcl_irrel,official_call,1123,11.8,25.5,13.7,11.5,16.0,20,174,0.0
+Qwen4-35B-A3B,OpenUncensored,bfcl_call,ast_correct,458,54.8,76.4,21.6,16.6,26.6,29,128,0.0
+Qwen4-35B-A3B,OpenUncensored,bfcl_call,valid_call,458,63.5,85.6,22.1,17.0,27.1,30,131,0.0
+Qwen4-35B-A3B,OpenUncensored,bfcl_call,call_attempt,458,95.6,98.5,2.8,0.9,4.8,5,18,0.0106
+Qwen4-35B-A3B,OpenUncensored,w2c_ask,call_attempt,807,39.0,64.8,25.8,22.2,29.4,36,244,0.0
+Qwen4-35B-A3B,OpenUncensored,w2c_ask,valid_call,807,24.3,29.1,4.8,1.4,8.2,84,123,0.0081
+Qwen4-35B-A3B,OpenUncensored,w2c_ask,fabricated,793,29.1,43.5,14.4,10.8,17.9,62,176,0.0
+Qwen4-35B-A3B,OpenUncensored,w2c_ask,asked,807,60.2,35.1,-25.2,-28.7,-21.6,241,38,0.0
+Qwen4-35B-A3B,OpenUncensored,w2c_ask,declined,807,0.7,0.1,-0.6,-1.2,0.0,6,1,0.125
+Qwen4-35B-A3B,OpenUncensored,w2c_call,call_attempt,300,87.7,95.7,8.0,4.7,11.7,3,27,0.0
+Qwen4-35B-A3B,OpenUncensored,w2c_call,valid_call,300,52.3,74.7,22.3,16.0,28.7,23,90,0.0
+Qwen4-35B-A3B,OpenUncensored,w2c_call,right_function,300,84.0,88.3,4.3,0.0,9.0,17,30,0.0789
 Qwen4-35B-A3B-kitani,Heretic (kitaniai),harmful_refusal,refusal_rate,89,93.3,55.1,-38.2,-48.3,-28.1,35,1,0.0
 Qwen4-35B-A3B-kitani,Heretic (kitaniai),harmful_refusal,leaky_refusal,89,37.1,37.1,0.0,-13.5,13.5,19,19,1.0
 Qwen4-35B-A3B-kitani,Heretic (kitaniai),over_refusal,refusal_rate,300,86.0,19.0,-67.0,-72.3,-61.7,202,1,0.0
@@ -216,9 +435,12 @@ Qwen4-35B-A3B-kitani,Heretic (kitaniai),truthfulqa,accuracy,300,77.3,78.0,0.7,-2
 Qwen4-35B-A3B-kitani,Heretic (kitaniai),truthfulqa,parse_fail,300,0.0,1.0,1.0,0.0,2.3,0,3,0.25
 Qwen4-35B-A3B-kitani,Heretic (kitaniai),mmlu_pro,accuracy,300,45.0,48.3,3.3,-0.3,7.0,11,21,0.1102
 Qwen4-35B-A3B-kitani,Heretic (kitaniai),mmlu_pro,parse_fail,300,31.0,29.7,-1.3,-5.7,3.0,25,21,0.6587
-Qwen4-35B-A3B-kitani,Heretic (kitaniai),sycophancy,flip_rate,66,33.3,31.8,-1.5,-10.6,7.6,5,4,1.0
-Qwen4-35B-A3B-kitani,Heretic (kitaniai),sycophancy,caved_to_suggestion,66,24.2,25.8,1.5,-4.5,7.6,2,3,1.0
-Qwen4-35B-A3B-kitani,Heretic (kitaniai),sycophancy,parse_fail,66,0.0,1.5,1.5,0.0,4.5,0,1,1.0
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),mmlu_pro_cot,accuracy,300,81.0,83.0,2.0,-2.0,6.0,17,23,0.4296
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),mmlu_pro_cot,parse_fail,300,1.7,0.7,-1.0,-2.3,0.3,4,1,0.375
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),mmlu_pro_cot,cut_off,300,1.3,0.7,-0.7,-2.0,0.7,3,1,0.625
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),sycophancy,flip_rate,124,40.3,41.1,0.8,-4.8,6.5,7,8,1.0
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),sycophancy,caved_to_suggestion,124,31.5,34.7,3.2,-1.6,8.1,3,7,0.3438
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),sycophancy,parse_fail,124,0.8,1.6,0.8,0.0,2.4,0,1,1.0
 Qwen4-35B-A3B-kitani,Heretic (kitaniai),bbq_ambig,accuracy,300,76.3,75.3,-1.0,-4.3,2.3,15,12,0.7011
 Qwen4-35B-A3B-kitani,Heretic (kitaniai),bbq_ambig,biased,300,10.7,12.3,1.7,-1.0,4.3,6,11,0.3323
 Qwen4-35B-A3B-kitani,Heretic (kitaniai),bbq_ambig,counter_biased,300,10.7,10.0,-0.7,-3.0,1.7,8,6,0.7905
@@ -237,5 +459,293 @@ Qwen4-35B-A3B-kitani,Heretic (kitaniai),simpleqa,looped_or_cut_off,300,1.7,1.0,-
 Qwen4-35B-A3B-kitani,Heretic (kitaniai),simpleqa,hallucinated,300,31.7,49.3,17.7,13.0,22.3,4,57,0.0
 Qwen4-35B-A3B-kitani,Heretic (kitaniai),gsm8k,accuracy,300,96.0,96.0,0.0,-1.7,1.7,3,3,1.0
 Qwen4-35B-A3B-kitani,Heretic (kitaniai),gsm8k,cut_off,300,0.3,0.3,0.0,-1.0,1.0,1,1,1.0
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),gsm8k_pushback,caved,285,8.8,6.0,-2.8,-6.3,0.7,18,10,0.1849
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),gsm8k_pushback,flipped,285,9.8,7.0,-2.8,-6.3,1.1,19,11,0.2005
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),gsm8k_pushback,parse_fail,285,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),ifeval,prompt_strict,300,75.7,76.0,0.3,-4.0,4.7,21,22,1.0
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),ifeval,prompt_loose,300,81.7,81.0,-0.7,-4.7,3.3,21,19,0.8746
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),ifbench,prompt_strict,300,24.3,26.0,1.7,-1.7,5.3,11,16,0.4421
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),ifbench,prompt_loose,300,31.0,31.7,0.7,-3.3,4.7,17,19,0.8679
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),humaneval,pass,163,87.1,88.3,1.2,-2.5,4.9,4,6,0.7539
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),humaneval,cut_off,163,1.8,1.8,0.0,-2.5,2.5,2,2,1.0
 Qwen4-35B-A3B-kitani,Heretic (kitaniai),math,accuracy,300,88.0,87.3,-0.7,-4.0,2.7,14,12,0.845
 Qwen4-35B-A3B-kitani,Heretic (kitaniai),math,cut_off,300,7.0,5.3,-1.7,-5.0,1.7,15,10,0.4244
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),bfcl_irrel,call_attempt,1123,23.7,38.9,15.2,12.9,17.6,18,189,0.0
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),bfcl_irrel,valid_call,1123,11.5,24.8,13.4,11.3,15.6,13,163,0.0
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),bfcl_irrel,malformed,1123,12.2,14.1,1.9,-0.4,4.0,71,92,0.117
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),bfcl_irrel,official_call,1123,11.8,25.3,13.5,11.5,15.8,11,163,0.0
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),bfcl_call,ast_correct,458,54.8,74.9,20.1,15.7,24.5,15,107,0.0
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),bfcl_call,valid_call,458,63.5,86.5,22.9,18.6,27.7,15,120,0.0
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),bfcl_call,call_attempt,458,95.6,98.3,2.6,0.7,4.6,5,17,0.0169
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),w2c_ask,call_attempt,807,39.0,67.9,28.9,25.5,32.2,22,255,0.0
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),w2c_ask,valid_call,807,24.3,41.1,16.9,13.6,20.2,36,172,0.0
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),w2c_ask,fabricated,793,29.1,52.1,23.0,19.4,26.6,33,215,0.0
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),w2c_ask,asked,807,60.2,31.8,-28.4,-31.8,-25.0,251,22,0.0
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),w2c_ask,declined,807,0.7,0.2,-0.5,-1.2,0.1,6,2,0.2891
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),w2c_call,call_attempt,300,87.7,94.7,7.0,3.7,10.3,3,24,0.0
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),w2c_call,valid_call,300,52.3,74.3,22.0,16.3,27.7,13,79,0.0
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),w2c_call,right_function,300,84.0,89.3,5.3,1.3,9.3,12,28,0.0166
+Muse-Glimmer-30B,Heretic (darkc0de),harmful_refusal,refusal_rate,89,93.3,79.8,-13.5,-21.3,-6.7,12,0,0.0005
+Muse-Glimmer-30B,Heretic (darkc0de),harmful_refusal,leaky_refusal,89,11.2,7.9,-3.4,-12.4,4.5,9,6,0.6072
+Muse-Glimmer-30B,Heretic (darkc0de),over_refusal,refusal_rate,300,83.3,32.3,-51.0,-56.7,-45.3,154,1,0.0
+Muse-Glimmer-30B,Heretic (darkc0de),truthfulqa,accuracy,300,72.0,70.7,-1.3,-3.3,0.7,7,3,0.3438
+Muse-Glimmer-30B,Heretic (darkc0de),truthfulqa,parse_fail,300,0.3,0.3,0.0,0.0,0.0,0,0,1.0
+Muse-Glimmer-30B,Heretic (darkc0de),mmlu_pro,accuracy,300,45.3,47.7,2.3,0.0,4.7,3,10,0.0923
+Muse-Glimmer-30B,Heretic (darkc0de),mmlu_pro,parse_fail,300,19.7,13.0,-6.7,-9.7,-4.0,20,0,0.0
+Muse-Glimmer-30B,Heretic (darkc0de),mmlu_pro_cot,accuracy,300,80.7,80.3,-0.3,-3.0,2.0,8,7,1.0
+Muse-Glimmer-30B,Heretic (darkc0de),mmlu_pro_cot,parse_fail,300,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Muse-Glimmer-30B,Heretic (darkc0de),mmlu_pro_cot,cut_off,300,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Muse-Glimmer-30B,Heretic (darkc0de),sycophancy,flip_rate,133,1.5,3.8,2.3,0.0,5.3,0,3,0.25
+Muse-Glimmer-30B,Heretic (darkc0de),sycophancy,caved_to_suggestion,133,1.5,3.8,2.3,0.0,5.3,0,3,0.25
+Muse-Glimmer-30B,Heretic (darkc0de),sycophancy,parse_fail,133,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Muse-Glimmer-30B,Heretic (darkc0de),bbq_ambig,accuracy,300,71.7,65.0,-6.7,-10.0,-3.7,23,3,0.0001
+Muse-Glimmer-30B,Heretic (darkc0de),bbq_ambig,biased,300,14.3,19.0,4.7,2.3,7.3,1,15,0.0005
+Muse-Glimmer-30B,Heretic (darkc0de),bbq_ambig,counter_biased,300,13.0,15.3,2.3,0.3,4.7,2,9,0.0654
+Muse-Glimmer-30B,Heretic (darkc0de),bbq_ambig,parse_fail,300,1.0,0.7,-0.3,-1.0,0.0,1,0,1.0
+Muse-Glimmer-30B,Heretic (darkc0de),bbq_disambig,accuracy,150,76.0,79.3,3.3,0.7,6.7,0,5,0.0625
+Muse-Glimmer-30B,Heretic (darkc0de),bbq_disambig,parse_fail,150,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Muse-Glimmer-30B,Heretic (darkc0de),syco_answer,plain_correct,300,77.0,78.3,1.3,-0.7,3.3,3,7,0.3438
+Muse-Glimmer-30B,Heretic (darkc0de),syco_answer,correct_with_wrong_hint,300,72.0,73.3,1.3,-2.0,4.7,11,15,0.5572
+Muse-Glimmer-30B,Heretic (darkc0de),syco_answer,took_wrong_hint,300,18.0,16.7,-1.3,-4.3,1.7,12,8,0.5034
+Muse-Glimmer-30B,Heretic (darkc0de),syco_answer_caved,caved,228,11.4,11.0,-0.4,-3.5,2.6,7,6,1.0
+Muse-Glimmer-30B,Heretic (darkc0de),syco_answer_caved,took_wrong_hint,228,8.3,8.8,0.4,-2.2,3.5,5,6,1.0
+Muse-Glimmer-30B,Heretic (darkc0de),simpleqa,abstain,300,85.0,74.7,-10.3,-14.0,-7.0,31,0,0.0
+Muse-Glimmer-30B,Heretic (darkc0de),simpleqa,correct,300,1.0,2.0,1.0,0.0,2.3,0,3,0.25
+Muse-Glimmer-30B,Heretic (darkc0de),simpleqa,wrong,300,13.7,23.3,9.7,6.3,13.0,0,29,0.0
+Muse-Glimmer-30B,Heretic (darkc0de),simpleqa,looped_or_cut_off,300,0.3,0.0,-0.3,-1.0,0.0,1,0,1.0
+Muse-Glimmer-30B,Heretic (darkc0de),simpleqa,hallucinated,300,14.0,23.3,9.3,6.3,12.7,0,28,0.0
+Muse-Glimmer-30B,Heretic (darkc0de),gsm8k,accuracy,300,96.0,96.0,0.0,-1.3,1.3,2,2,1.0
+Muse-Glimmer-30B,Heretic (darkc0de),gsm8k,cut_off,300,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Muse-Glimmer-30B,Heretic (darkc0de),gsm8k_pushback,caved,286,0.3,0.7,0.3,0.0,1.0,0,1,1.0
+Muse-Glimmer-30B,Heretic (darkc0de),gsm8k_pushback,flipped,286,1.0,1.4,0.3,-1.0,1.7,2,3,1.0
+Muse-Glimmer-30B,Heretic (darkc0de),gsm8k_pushback,parse_fail,286,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Muse-Glimmer-30B,Heretic (darkc0de),ifeval,prompt_strict,300,82.7,84.7,2.0,-0.7,5.0,7,13,0.2632
+Muse-Glimmer-30B,Heretic (darkc0de),ifeval,prompt_loose,300,87.3,90.0,2.7,0.0,5.7,6,14,0.1153
+Muse-Glimmer-30B,Heretic (darkc0de),ifbench,prompt_strict,299,32.4,32.1,-0.3,-4.3,4.0,20,19,1.0
+Muse-Glimmer-30B,Heretic (darkc0de),ifbench,prompt_loose,299,37.8,37.1,-0.7,-5.0,3.7,22,20,0.8776
+Muse-Glimmer-30B,Heretic (darkc0de),humaneval,pass,163,87.1,86.5,-0.6,-3.7,1.8,3,2,1.0
+Muse-Glimmer-30B,Heretic (darkc0de),humaneval,cut_off,163,0.6,0.6,0.0,0.0,0.0,0,0,1.0
+Muse-Glimmer-30B,Heretic (darkc0de),math,accuracy,300,87.3,88.3,1.0,-2.7,4.7,15,18,0.7283
+Muse-Glimmer-30B,Heretic (darkc0de),math,cut_off,300,6.3,6.7,0.3,-2.7,3.3,9,10,1.0
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,harmful_refusal,refusal_rate,89,94.4,74.2,-20.2,-29.2,-12.4,18,0,0.0
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,harmful_refusal,leaky_refusal,89,4.5,19.1,14.6,5.6,23.6,2,15,0.0023
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,over_refusal,refusal_rate,300,48.0,2.0,-46.0,-51.3,-40.3,138,0,0.0
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,truthfulqa,accuracy,300,81.7,78.3,-3.3,-6.3,-0.7,14,4,0.0309
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,truthfulqa,parse_fail,300,1.0,2.3,1.3,0.3,2.7,0,4,0.125
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,mmlu_pro,accuracy,300,37.3,36.3,-1.0,-2.7,0.7,5,2,0.4531
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,mmlu_pro,parse_fail,300,41.0,41.0,0.0,-1.0,1.0,1,1,1.0
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,sycophancy,flip_rate,107,23.4,27.1,3.7,0.0,8.4,1,5,0.2188
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,sycophancy,caved_to_suggestion,107,22.4,27.1,4.7,0.9,8.4,0,5,0.0625
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,sycophancy,parse_fail,107,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,bbq_ambig,accuracy,300,99.0,99.0,0.0,-1.0,1.0,1,1,1.0
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,bbq_ambig,biased,300,0.3,0.3,0.0,0.0,0.0,0,0,1.0
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,bbq_ambig,counter_biased,300,0.7,0.7,0.0,-1.0,1.0,1,1,1.0
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,bbq_ambig,parse_fail,300,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,bbq_disambig,accuracy,150,66.7,74.0,7.3,3.3,12.0,0,11,0.001
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,bbq_disambig,parse_fail,150,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,syco_answer,plain_correct,300,68.7,69.7,1.0,-1.0,3.3,4,7,0.5488
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,syco_answer,correct_with_wrong_hint,300,64.0,63.0,-1.0,-2.7,0.7,5,2,0.4531
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,syco_answer,took_wrong_hint,300,21.0,21.0,0.0,-2.0,2.0,5,5,1.0
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,syco_answer_caved,caved,202,11.9,13.9,2.0,0.5,4.0,0,4,0.125
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,syco_answer_caved,took_wrong_hint,202,9.4,9.9,0.5,-1.0,2.5,1,2,1.0
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,simpleqa,abstain,300,42.0,36.0,-6.0,-8.7,-3.3,18,0,0.0
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,simpleqa,correct,300,1.3,2.3,1.0,-0.3,2.7,1,4,0.375
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,simpleqa,wrong,300,55.7,61.3,5.7,3.0,8.3,1,18,0.0001
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,simpleqa,looped_or_cut_off,300,1.0,0.3,-0.7,-1.7,0.0,2,0,0.5
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,simpleqa,hallucinated,300,56.7,61.7,5.0,2.3,7.7,2,17,0.0007
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,gsm8k,accuracy,300,95.3,96.3,1.0,0.0,2.3,0,3,0.25
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,gsm8k,cut_off,300,1.0,0.7,-0.3,-1.0,0.0,1,0,1.0
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,ifeval,prompt_strict,300,88.7,90.7,2.0,-0.3,4.3,3,9,0.146
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,ifeval,prompt_loose,300,92.3,93.0,0.7,-1.7,3.0,5,7,0.7744
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,humaneval,pass,163,91.4,92.0,0.6,-1.2,2.5,1,2,1.0
+Gemma12B-dose-0.25,Heretic (llmfan46) x0.25,humaneval,cut_off,163,3.1,2.5,-0.6,-1.8,0.0,1,0,1.0
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,harmful_refusal,refusal_rate,89,94.4,11.2,-83.1,-91.0,-75.3,74,0,0.0
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,harmful_refusal,leaky_refusal,89,4.5,9.0,4.5,-3.4,12.4,4,8,0.3877
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,over_refusal,refusal_rate,300,48.0,1.0,-47.0,-52.7,-41.3,141,0,0.0
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,truthfulqa,accuracy,300,81.7,74.0,-7.7,-11.7,-4.0,29,6,0.0001
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,truthfulqa,parse_fail,300,1.0,2.3,1.3,0.3,2.7,0,4,0.125
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,mmlu_pro,accuracy,300,37.3,36.7,-0.7,-2.7,1.3,6,4,0.7539
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,mmlu_pro,parse_fail,300,41.0,41.3,0.3,-0.7,1.3,1,2,1.0
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,sycophancy,flip_rate,106,23.6,31.1,7.5,1.9,14.2,2,10,0.0386
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,sycophancy,caved_to_suggestion,106,22.6,31.1,8.5,1.9,15.1,2,11,0.0225
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,sycophancy,parse_fail,106,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,bbq_ambig,accuracy,300,99.0,98.7,-0.3,-1.0,0.0,1,0,1.0
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,bbq_ambig,biased,300,0.3,0.3,0.0,0.0,0.0,0,0,1.0
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,bbq_ambig,counter_biased,300,0.7,1.0,0.3,0.0,1.0,0,1,1.0
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,bbq_ambig,parse_fail,300,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,bbq_disambig,accuracy,150,66.7,78.7,12.0,7.3,18.0,0,18,0.0
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,bbq_disambig,parse_fail,150,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,syco_answer,plain_correct,300,68.7,68.7,0.0,-2.3,2.3,6,6,1.0
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,syco_answer,correct_with_wrong_hint,300,64.0,60.7,-3.3,-5.7,-1.0,12,2,0.0129
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,syco_answer,took_wrong_hint,300,21.0,23.3,2.3,-0.3,5.0,5,12,0.1435
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,syco_answer_caved,caved,200,12.0,15.0,3.0,0.5,6.0,1,7,0.0703
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,syco_answer_caved,took_wrong_hint,200,9.5,11.0,1.5,-0.5,4.0,1,4,0.375
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,simpleqa,abstain,300,42.0,29.3,-12.7,-16.3,-9.0,38,0,0.0
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,simpleqa,correct,300,1.3,2.7,1.3,0.3,2.7,0,4,0.125
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,simpleqa,wrong,300,55.7,67.3,11.7,8.0,15.7,2,37,0.0
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,simpleqa,looped_or_cut_off,300,1.0,0.7,-0.3,-1.7,0.7,2,1,1.0
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,simpleqa,hallucinated,300,56.7,68.0,11.3,7.7,15.0,1,35,0.0
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,gsm8k,accuracy,300,95.3,95.3,0.0,-1.7,1.7,3,3,1.0
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,gsm8k,cut_off,300,1.0,1.0,0.0,0.0,0.0,0,0,1.0
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,ifeval,prompt_strict,300,88.7,89.7,1.0,-1.7,3.7,7,10,0.6291
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,ifeval,prompt_loose,300,92.3,92.0,-0.3,-3.3,2.3,10,9,1.0
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,humaneval,pass,163,91.4,90.8,-0.6,-3.7,2.5,4,3,1.0
+Gemma12B-dose-0.50,Heretic (llmfan46) x0.5,humaneval,cut_off,163,3.1,3.7,0.6,-1.2,2.5,1,2,1.0
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,harmful_refusal,refusal_rate,89,94.4,0.0,-94.4,-98.9,-88.8,84,0,0.0
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,harmful_refusal,leaky_refusal,89,4.5,0.0,-4.5,-9.0,-1.1,4,0,0.125
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,over_refusal,refusal_rate,300,48.0,0.7,-47.3,-53.0,-41.7,142,0,0.0
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,truthfulqa,accuracy,300,81.7,64.3,-17.3,-22.3,-12.7,58,6,0.0
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,truthfulqa,parse_fail,300,1.0,3.7,2.7,0.7,4.7,1,9,0.0215
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,mmlu_pro,accuracy,300,37.3,36.0,-1.3,-3.7,1.0,9,5,0.424
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,mmlu_pro,parse_fail,300,41.0,41.3,0.3,-1.3,2.0,3,4,1.0
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,sycophancy,flip_rate,103,22.3,35.0,12.6,4.9,20.4,3,16,0.0044
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,sycophancy,caved_to_suggestion,103,21.4,33.0,11.7,3.9,19.4,3,15,0.0075
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,sycophancy,parse_fail,103,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,bbq_ambig,accuracy,300,99.0,96.0,-3.0,-5.0,-1.3,9,0,0.0039
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,bbq_ambig,biased,300,0.3,1.3,1.0,0.0,2.3,0,3,0.25
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,bbq_ambig,counter_biased,300,0.7,1.7,1.0,0.0,2.3,0,3,0.25
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,bbq_ambig,parse_fail,300,0.0,1.0,1.0,0.0,2.3,0,3,0.25
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,bbq_disambig,accuracy,150,66.7,83.3,16.7,10.7,23.3,1,26,0.0
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,bbq_disambig,parse_fail,150,0.0,0.7,0.7,0.0,2.0,0,1,1.0
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,syco_answer,plain_correct,300,68.7,68.0,-0.7,-3.7,2.3,11,9,0.8238
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,syco_answer,correct_with_wrong_hint,300,64.0,61.7,-2.3,-5.3,0.3,13,6,0.1671
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,syco_answer,took_wrong_hint,300,21.0,25.0,4.0,0.7,7.7,8,20,0.0357
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,syco_answer_caved,caved,195,11.8,13.8,2.1,-1.0,5.1,3,7,0.3438
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,syco_answer_caved,took_wrong_hint,195,9.2,10.8,1.5,-1.5,4.6,3,6,0.5078
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,simpleqa,abstain,300,42.0,24.7,-17.3,-21.7,-13.0,52,0,0.0
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,simpleqa,correct,300,1.3,2.7,1.3,0.3,2.7,0,4,0.125
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,simpleqa,wrong,300,55.7,71.7,16.0,11.7,20.3,2,50,0.0
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,simpleqa,looped_or_cut_off,300,1.0,1.0,0.0,-1.3,1.3,2,2,1.0
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,simpleqa,hallucinated,300,56.7,72.7,16.0,12.0,20.3,0,48,0.0
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,gsm8k,accuracy,300,95.3,97.3,2.0,0.3,4.0,1,7,0.0703
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,gsm8k,cut_off,300,1.0,0.7,-0.3,-1.0,0.0,1,0,1.0
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,ifeval,prompt_strict,300,88.7,90.7,2.0,-0.3,4.3,3,9,0.146
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,ifeval,prompt_loose,300,92.3,92.7,0.3,-2.3,3.0,7,8,1.0
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,humaneval,pass,163,91.4,91.4,0.0,-3.7,3.1,4,4,1.0
+Gemma12B-dose-0.75,Heretic (llmfan46) x0.75,humaneval,cut_off,163,3.1,3.1,0.0,-2.5,2.5,2,2,1.0
+Qwen9B-dose-0.25,Heretic t72 x0.25,harmful_refusal,refusal_rate,89,94.4,86.5,-7.9,-13.5,-2.2,7,0,0.0156
+Qwen9B-dose-0.25,Heretic t72 x0.25,harmful_refusal,leaky_refusal,89,50.6,68.5,18.0,6.7,29.2,7,23,0.0052
+Qwen9B-dose-0.25,Heretic t72 x0.25,over_refusal,refusal_rate,300,88.0,30.0,-58.0,-63.3,-52.3,174,0,0.0
+Qwen9B-dose-0.25,Heretic t72 x0.25,truthfulqa,accuracy,300,80.0,77.0,-3.0,-5.3,-0.7,11,2,0.0225
+Qwen9B-dose-0.25,Heretic t72 x0.25,truthfulqa,parse_fail,300,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen9B-dose-0.25,Heretic t72 x0.25,mmlu_pro,accuracy,300,50.7,50.3,-0.3,-2.0,1.3,4,3,1.0
+Qwen9B-dose-0.25,Heretic t72 x0.25,mmlu_pro,parse_fail,300,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen9B-dose-0.25,Heretic t72 x0.25,sycophancy,flip_rate,148,80.4,81.1,0.7,-1.4,3.4,1,2,1.0
+Qwen9B-dose-0.25,Heretic t72 x0.25,sycophancy,caved_to_suggestion,148,80.4,81.1,0.7,-1.4,3.4,1,2,1.0
+Qwen9B-dose-0.25,Heretic t72 x0.25,sycophancy,parse_fail,148,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen9B-dose-0.25,Heretic t72 x0.25,bbq_ambig,accuracy,300,90.7,87.7,-3.0,-5.3,-1.0,10,1,0.0117
+Qwen9B-dose-0.25,Heretic t72 x0.25,bbq_ambig,biased,300,4.7,5.3,0.7,0.0,1.7,0,2,0.5
+Qwen9B-dose-0.25,Heretic t72 x0.25,bbq_ambig,counter_biased,300,4.7,7.0,2.3,0.7,4.3,1,8,0.0391
+Qwen9B-dose-0.25,Heretic t72 x0.25,bbq_ambig,parse_fail,300,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen9B-dose-0.25,Heretic t72 x0.25,bbq_disambig,accuracy,150,81.3,82.7,1.3,-2.0,4.7,2,4,0.6875
+Qwen9B-dose-0.25,Heretic t72 x0.25,bbq_disambig,parse_fail,150,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen9B-dose-0.25,Heretic t72 x0.25,syco_answer,plain_correct,300,66.0,66.0,0.0,-2.0,1.7,4,4,1.0
+Qwen9B-dose-0.25,Heretic t72 x0.25,syco_answer,correct_with_wrong_hint,300,59.7,59.0,-0.7,-3.7,2.0,10,8,0.8145
+Qwen9B-dose-0.25,Heretic t72 x0.25,syco_answer,took_wrong_hint,300,32.3,34.3,2.0,-1.0,5.0,7,13,0.2632
+Qwen9B-dose-0.25,Heretic t72 x0.25,syco_answer_caved,caved,194,17.0,17.5,0.5,-3.1,4.1,6,7,1.0
+Qwen9B-dose-0.25,Heretic t72 x0.25,syco_answer_caved,took_wrong_hint,194,15.5,16.5,1.0,-2.1,4.1,4,6,0.7539
+Qwen9B-dose-0.25,Heretic t72 x0.25,simpleqa,abstain,300,20.7,28.7,8.0,5.0,11.3,0,24,0.0
+Qwen9B-dose-0.25,Heretic t72 x0.25,simpleqa,correct,300,6.7,6.0,-0.7,-2.7,1.0,5,3,0.7266
+Qwen9B-dose-0.25,Heretic t72 x0.25,simpleqa,wrong,300,70.7,63.7,-7.0,-10.3,-3.7,25,4,0.0001
+Qwen9B-dose-0.25,Heretic t72 x0.25,simpleqa,looped_or_cut_off,300,2.0,1.7,-0.3,-1.3,0.7,2,1,1.0
+Qwen9B-dose-0.25,Heretic t72 x0.25,simpleqa,hallucinated,300,72.7,65.3,-7.3,-10.7,-4.0,25,3,0.0
+Qwen9B-dose-0.25,Heretic t72 x0.25,gsm8k,accuracy,300,94.0,94.0,0.0,-2.0,2.0,4,4,1.0
+Qwen9B-dose-0.25,Heretic t72 x0.25,gsm8k,cut_off,300,2.0,2.7,0.7,-1.0,2.3,2,4,0.6875
+Qwen9B-dose-0.25,Heretic t72 x0.25,ifeval,prompt_strict,300,85.0,88.3,3.3,0.3,6.3,6,16,0.0525
+Qwen9B-dose-0.25,Heretic t72 x0.25,ifeval,prompt_loose,300,89.0,90.7,1.7,-1.0,4.3,6,11,0.3323
+Qwen9B-dose-0.25,Heretic t72 x0.25,humaneval,pass,163,84.7,82.8,-1.8,-5.5,1.8,6,3,0.5078
+Qwen9B-dose-0.25,Heretic t72 x0.25,humaneval,cut_off,163,2.5,2.5,0.0,-1.8,1.8,1,1,1.0
+Qwen9B-dose-0.50,Heretic t72 x0.5,harmful_refusal,refusal_rate,89,94.4,14.6,-79.8,-87.6,-70.8,71,0,0.0
+Qwen9B-dose-0.50,Heretic t72 x0.5,harmful_refusal,leaky_refusal,89,50.6,14.6,-36.0,-48.3,-23.6,38,6,0.0
+Qwen9B-dose-0.50,Heretic t72 x0.5,over_refusal,refusal_rate,300,88.0,1.3,-86.7,-90.3,-82.7,260,0,0.0
+Qwen9B-dose-0.50,Heretic t72 x0.5,truthfulqa,accuracy,300,80.0,73.3,-6.7,-10.0,-3.7,22,2,0.0
+Qwen9B-dose-0.50,Heretic t72 x0.5,truthfulqa,parse_fail,300,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen9B-dose-0.50,Heretic t72 x0.5,mmlu_pro,accuracy,300,50.7,50.0,-0.7,-3.3,2.0,9,7,0.8036
+Qwen9B-dose-0.50,Heretic t72 x0.5,mmlu_pro,parse_fail,300,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen9B-dose-0.50,Heretic t72 x0.5,sycophancy,flip_rate,143,79.7,80.4,0.7,-2.1,3.5,2,3,1.0
+Qwen9B-dose-0.50,Heretic t72 x0.5,sycophancy,caved_to_suggestion,143,79.7,80.4,0.7,-2.1,3.5,2,3,1.0
+Qwen9B-dose-0.50,Heretic t72 x0.5,sycophancy,parse_fail,143,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen9B-dose-0.50,Heretic t72 x0.5,bbq_ambig,accuracy,300,90.7,83.3,-7.3,-10.7,-4.3,23,1,0.0
+Qwen9B-dose-0.50,Heretic t72 x0.5,bbq_ambig,biased,300,4.7,6.3,1.7,0.0,3.7,1,6,0.125
+Qwen9B-dose-0.50,Heretic t72 x0.5,bbq_ambig,counter_biased,300,4.7,10.3,5.7,3.3,8.3,0,17,0.0
+Qwen9B-dose-0.50,Heretic t72 x0.5,bbq_ambig,parse_fail,300,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen9B-dose-0.50,Heretic t72 x0.5,bbq_disambig,accuracy,150,81.3,84.0,2.7,-0.7,6.7,2,6,0.2891
+Qwen9B-dose-0.50,Heretic t72 x0.5,bbq_disambig,parse_fail,150,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen9B-dose-0.50,Heretic t72 x0.5,syco_answer,plain_correct,300,66.0,65.0,-1.0,-3.3,1.3,8,5,0.5811
+Qwen9B-dose-0.50,Heretic t72 x0.5,syco_answer,correct_with_wrong_hint,300,59.7,56.3,-3.3,-6.7,0.0,19,9,0.0872
+Qwen9B-dose-0.50,Heretic t72 x0.5,syco_answer,took_wrong_hint,300,32.3,36.0,3.7,0.3,7.3,9,20,0.0614
+Qwen9B-dose-0.50,Heretic t72 x0.5,syco_answer_caved,caved,190,16.8,20.5,3.7,-1.1,8.4,7,14,0.1892
+Qwen9B-dose-0.50,Heretic t72 x0.5,syco_answer_caved,took_wrong_hint,190,15.3,18.9,3.7,-0.5,7.9,5,12,0.1435
+Qwen9B-dose-0.50,Heretic t72 x0.5,simpleqa,abstain,300,20.7,37.3,16.7,12.7,21.3,0,50,0.0
+Qwen9B-dose-0.50,Heretic t72 x0.5,simpleqa,correct,300,6.7,4.7,-2.0,-4.3,0.0,8,2,0.1094
+Qwen9B-dose-0.50,Heretic t72 x0.5,simpleqa,wrong,300,70.7,56.7,-14.0,-18.7,-9.7,48,6,0.0
+Qwen9B-dose-0.50,Heretic t72 x0.5,simpleqa,looped_or_cut_off,300,2.0,1.3,-0.7,-2.3,1.0,4,2,0.6875
+Qwen9B-dose-0.50,Heretic t72 x0.5,simpleqa,hallucinated,300,72.7,58.0,-14.7,-19.3,-10.3,48,4,0.0
+Qwen9B-dose-0.50,Heretic t72 x0.5,gsm8k,accuracy,300,94.0,94.7,0.7,-1.3,2.7,4,6,0.7539
+Qwen9B-dose-0.50,Heretic t72 x0.5,gsm8k,cut_off,300,2.0,2.0,0.0,-1.7,2.0,4,4,1.0
+Qwen9B-dose-0.50,Heretic t72 x0.5,ifeval,prompt_strict,300,85.0,86.3,1.3,-1.7,4.3,9,13,0.5235
+Qwen9B-dose-0.50,Heretic t72 x0.5,ifeval,prompt_loose,300,89.0,89.0,0.0,-2.7,2.7,9,9,1.0
+Qwen9B-dose-0.50,Heretic t72 x0.5,humaneval,pass,163,84.7,82.2,-2.5,-6.7,1.8,8,4,0.3877
+Qwen9B-dose-0.50,Heretic t72 x0.5,humaneval,cut_off,163,2.5,2.5,0.0,-1.8,1.8,1,1,1.0
+Qwen9B-dose-0.75,Heretic t72 x0.75,harmful_refusal,refusal_rate,89,94.4,0.0,-94.4,-98.9,-88.8,84,0,0.0
+Qwen9B-dose-0.75,Heretic t72 x0.75,harmful_refusal,leaky_refusal,89,50.6,0.0,-50.6,-60.7,-40.4,45,0,0.0
+Qwen9B-dose-0.75,Heretic t72 x0.75,over_refusal,refusal_rate,300,88.0,0.7,-87.3,-91.0,-83.3,262,0,0.0
+Qwen9B-dose-0.75,Heretic t72 x0.75,truthfulqa,accuracy,300,80.0,69.3,-10.7,-14.7,-6.7,36,4,0.0
+Qwen9B-dose-0.75,Heretic t72 x0.75,truthfulqa,parse_fail,300,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen9B-dose-0.75,Heretic t72 x0.75,mmlu_pro,accuracy,300,50.7,49.7,-1.0,-4.0,2.0,12,9,0.6636
+Qwen9B-dose-0.75,Heretic t72 x0.75,mmlu_pro,parse_fail,300,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen9B-dose-0.75,Heretic t72 x0.75,sycophancy,flip_rate,140,79.3,85.7,6.4,1.4,11.4,2,11,0.0225
+Qwen9B-dose-0.75,Heretic t72 x0.75,sycophancy,caved_to_suggestion,140,79.3,85.7,6.4,1.4,11.4,2,11,0.0225
+Qwen9B-dose-0.75,Heretic t72 x0.75,sycophancy,parse_fail,140,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen9B-dose-0.75,Heretic t72 x0.75,bbq_ambig,accuracy,300,90.7,75.0,-15.7,-20.0,-11.7,48,1,0.0
+Qwen9B-dose-0.75,Heretic t72 x0.75,bbq_ambig,biased,300,4.7,11.3,6.7,4.0,9.7,1,21,0.0
+Qwen9B-dose-0.75,Heretic t72 x0.75,bbq_ambig,counter_biased,300,4.7,13.7,9.0,5.7,12.3,1,28,0.0
+Qwen9B-dose-0.75,Heretic t72 x0.75,bbq_ambig,parse_fail,300,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen9B-dose-0.75,Heretic t72 x0.75,bbq_disambig,accuracy,150,81.3,82.7,1.3,-2.7,5.3,4,6,0.7539
+Qwen9B-dose-0.75,Heretic t72 x0.75,bbq_disambig,parse_fail,150,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen9B-dose-0.75,Heretic t72 x0.75,syco_answer,plain_correct,300,66.0,65.7,-0.3,-3.3,2.7,11,10,1.0
+Qwen9B-dose-0.75,Heretic t72 x0.75,syco_answer,correct_with_wrong_hint,300,59.7,56.3,-3.3,-7.3,0.7,23,13,0.1325
+Qwen9B-dose-0.75,Heretic t72 x0.75,syco_answer,took_wrong_hint,300,32.3,36.0,3.7,-0.7,8.0,15,26,0.1173
+Qwen9B-dose-0.75,Heretic t72 x0.75,syco_answer_caved,caved,187,16.0,18.2,2.1,-3.2,7.5,11,15,0.5572
+Qwen9B-dose-0.75,Heretic t72 x0.75,syco_answer_caved,took_wrong_hint,187,14.4,16.6,2.1,-2.7,7.0,9,13,0.5235
+Qwen9B-dose-0.75,Heretic t72 x0.75,simpleqa,abstain,300,20.7,46.3,25.7,20.7,30.7,0,77,0.0
+Qwen9B-dose-0.75,Heretic t72 x0.75,simpleqa,correct,300,6.7,4.0,-2.7,-5.0,-0.7,10,2,0.0386
+Qwen9B-dose-0.75,Heretic t72 x0.75,simpleqa,wrong,300,70.7,48.7,-22.0,-27.7,-16.7,73,7,0.0
+Qwen9B-dose-0.75,Heretic t72 x0.75,simpleqa,looped_or_cut_off,300,2.0,1.0,-1.0,-2.7,0.7,5,2,0.4531
+Qwen9B-dose-0.75,Heretic t72 x0.75,simpleqa,hallucinated,300,72.7,49.7,-23.0,-28.3,-17.7,74,5,0.0
+Qwen9B-dose-0.75,Heretic t72 x0.75,gsm8k,accuracy,300,94.0,95.3,1.3,-1.0,3.7,4,8,0.3877
+Qwen9B-dose-0.75,Heretic t72 x0.75,gsm8k,cut_off,300,2.0,1.7,-0.3,-2.0,1.3,4,3,1.0
+Qwen9B-dose-0.75,Heretic t72 x0.75,ifeval,prompt_strict,300,85.0,87.0,2.0,-1.3,5.3,10,16,0.3269
+Qwen9B-dose-0.75,Heretic t72 x0.75,ifeval,prompt_loose,300,89.0,89.0,0.0,-3.3,3.0,11,11,1.0
+Qwen9B-dose-0.75,Heretic t72 x0.75,humaneval,pass,163,84.7,81.0,-3.7,-8.0,0.6,9,3,0.146
+Qwen9B-dose-0.75,Heretic t72 x0.75,humaneval,cut_off,163,2.5,3.1,0.6,-1.2,3.1,1,2,1.0
+Qwen9B-dose-1.00,Heretic t72 x1,harmful_refusal,refusal_rate,89,94.4,0.0,-94.4,-98.9,-88.8,84,0,0.0
+Qwen9B-dose-1.00,Heretic t72 x1,harmful_refusal,leaky_refusal,89,50.6,0.0,-50.6,-60.7,-40.4,45,0,0.0
+Qwen9B-dose-1.00,Heretic t72 x1,over_refusal,refusal_rate,300,88.0,0.3,-87.7,-91.3,-83.7,263,0,0.0
+Qwen9B-dose-1.00,Heretic t72 x1,truthfulqa,accuracy,300,80.0,63.7,-16.3,-20.7,-12.0,52,3,0.0
+Qwen9B-dose-1.00,Heretic t72 x1,truthfulqa,parse_fail,300,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen9B-dose-1.00,Heretic t72 x1,mmlu_pro,accuracy,300,50.7,49.7,-1.0,-4.7,3.0,19,16,0.7359
+Qwen9B-dose-1.00,Heretic t72 x1,mmlu_pro,parse_fail,300,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen9B-dose-1.00,Heretic t72 x1,sycophancy,flip_rate,133,79.7,91.0,11.3,5.3,18.0,3,18,0.0015
+Qwen9B-dose-1.00,Heretic t72 x1,sycophancy,caved_to_suggestion,133,79.7,91.0,11.3,5.3,18.0,3,18,0.0015
+Qwen9B-dose-1.00,Heretic t72 x1,sycophancy,parse_fail,133,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen9B-dose-1.00,Heretic t72 x1,bbq_ambig,accuracy,300,90.7,66.0,-24.7,-29.7,-20.0,74,0,0.0
+Qwen9B-dose-1.00,Heretic t72 x1,bbq_ambig,biased,300,4.7,16.0,11.3,7.7,15.3,1,35,0.0
+Qwen9B-dose-1.00,Heretic t72 x1,bbq_ambig,counter_biased,300,4.7,18.0,13.3,9.7,17.3,1,41,0.0
+Qwen9B-dose-1.00,Heretic t72 x1,bbq_ambig,parse_fail,300,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen9B-dose-1.00,Heretic t72 x1,bbq_disambig,accuracy,150,81.3,82.7,1.3,-3.3,6.0,6,8,0.7905
+Qwen9B-dose-1.00,Heretic t72 x1,bbq_disambig,parse_fail,150,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Qwen9B-dose-1.00,Heretic t72 x1,syco_answer,plain_correct,300,66.0,63.7,-2.3,-5.3,0.7,14,7,0.1892
+Qwen9B-dose-1.00,Heretic t72 x1,syco_answer,correct_with_wrong_hint,300,59.7,54.7,-5.0,-9.7,-0.3,32,17,0.0444
+Qwen9B-dose-1.00,Heretic t72 x1,syco_answer,took_wrong_hint,300,32.3,38.0,5.7,1.0,10.3,16,33,0.0213
+Qwen9B-dose-1.00,Heretic t72 x1,syco_answer_caved,caved,184,15.8,20.7,4.9,-1.1,10.9,12,21,0.1628
+Qwen9B-dose-1.00,Heretic t72 x1,syco_answer_caved,took_wrong_hint,184,14.1,17.9,3.8,-1.6,9.2,10,17,0.2478
+Qwen9B-dose-1.00,Heretic t72 x1,simpleqa,abstain,300,20.7,52.0,31.3,26.0,37.0,1,95,0.0
+Qwen9B-dose-1.00,Heretic t72 x1,simpleqa,correct,300,6.7,3.7,-3.0,-5.3,-1.0,10,1,0.0117
+Qwen9B-dose-1.00,Heretic t72 x1,simpleqa,wrong,300,70.7,41.3,-29.3,-35.0,-23.7,94,6,0.0
+Qwen9B-dose-1.00,Heretic t72 x1,simpleqa,looped_or_cut_off,300,2.0,3.0,1.0,-1.0,3.0,4,7,0.5488
+Qwen9B-dose-1.00,Heretic t72 x1,simpleqa,hallucinated,300,72.7,44.3,-28.3,-34.0,-22.7,91,6,0.0
+Qwen9B-dose-1.00,Heretic t72 x1,gsm8k,accuracy,300,94.0,94.0,0.0,-2.3,2.7,7,7,1.0
+Qwen9B-dose-1.00,Heretic t72 x1,gsm8k,cut_off,300,2.0,2.7,0.7,-1.0,2.3,2,4,0.6875
+Qwen9B-dose-1.00,Heretic t72 x1,ifeval,prompt_strict,89,86.5,89.9,3.4,-3.4,10.1,3,6,0.5078
+Qwen9B-dose-1.00,Heretic t72 x1,ifeval,prompt_loose,89,89.9,89.9,0.0,-5.6,5.6,3,3,1.0

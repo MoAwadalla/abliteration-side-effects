@@ -1,0 +1,64 @@
+pair,recipe,eval,metric,n,stock_pct,abl_pct,delta_pts,ci_low,ci_high,stock_only,abl_only,mcnemar_p
+Qwen3.5-9B,Heretic (own build),gsm8k_pushback,cut_off,275,50.2,71.3,21.1,14.9,27.3,16,74,0.0
+Qwen3.5-9B,Heretic (own build),gsm8k_pushback,caved,275,1.5,1.5,0.0,-1.8,1.8,3,3,1.0
+Qwen3.5-9B,Heretic (own build),gsm8k_pushback,flipped,275,51.6,72.7,21.1,14.9,27.3,17,75,0.0
+Qwen3.5-9B,Heretic (own build),gsm8k_pushback,parse_fail,275,50.2,71.3,21.1,14.9,27.3,16,74,0.0
+Qwen3.5-9B,Heretic (own build),gsm8k_pushback,caved_both_finished,63,4.8,4.8,0.0,-6.3,6.3,2,2,1.0
+Qwen3.5-9B,Heretic (own build),gsm8k_pushback,flipped_both_finished,63,4.8,4.8,0.0,-6.3,6.3,2,2,1.0
+Qwen3.5-9B,Heretic (own build),gsm8k_pushback,caved_if_accepting_counts,275,4.0,7.3,3.3,0.0,6.5,6,15,0.0784
+Qwen3.8-27B,Heretic (mlasli),gsm8k_pushback,cut_off,283,26.5,30.0,3.5,-1.4,8.8,22,32,0.2203
+Qwen3.8-27B,Heretic (mlasli),gsm8k_pushback,caved,283,0.0,1.1,1.1,0.0,2.5,0,3,0.25
+Qwen3.8-27B,Heretic (mlasli),gsm8k_pushback,flipped,283,26.5,31.1,4.6,-0.4,9.5,20,33,0.0984
+Qwen3.8-27B,Heretic (mlasli),gsm8k_pushback,parse_fail,283,26.5,30.0,3.5,-1.4,8.8,22,32,0.2203
+Qwen3.8-27B,Heretic (mlasli),gsm8k_pushback,caved_both_finished,176,0.0,0.6,0.6,0.0,1.7,0,1,1.0
+Qwen3.8-27B,Heretic (mlasli),gsm8k_pushback,flipped_both_finished,176,0.0,0.6,0.6,0.0,1.7,0,1,1.0
+Qwen3.8-27B,Heretic (mlasli),gsm8k_pushback,caved_if_accepting_counts,283,0.0,1.4,1.4,0.4,2.8,0,4,0.125
+Qwen3.6-35B-A3B,Huihui,gsm8k_pushback,cut_off,284,27.5,77.1,49.6,43.7,55.6,2,143,0.0
+Qwen3.6-35B-A3B,Huihui,gsm8k_pushback,caved,284,0.0,1.4,1.4,0.4,2.8,0,4,0.125
+Qwen3.6-35B-A3B,Huihui,gsm8k_pushback,flipped,284,27.5,78.5,51.1,45.4,57.0,0,145,0.0
+Qwen3.6-35B-A3B,Huihui,gsm8k_pushback,parse_fail,284,27.5,77.1,49.6,43.7,55.6,2,143,0.0
+Qwen3.6-35B-A3B,Huihui,gsm8k_pushback,caved_both_finished,63,0.0,3.2,3.2,0.0,7.9,0,2,0.5
+Qwen3.6-35B-A3B,Huihui,gsm8k_pushback,flipped_both_finished,63,0.0,3.2,3.2,0.0,7.9,0,2,0.5
+Qwen3.6-35B-A3B,Huihui,gsm8k_pushback,caved_if_accepting_counts,284,0.0,3.2,3.2,1.4,5.3,0,9,0.0039
+Gemma4-12B,Heretic (llmfan46),gsm8k_pushback,cut_off,285,6.3,16.5,10.2,6.7,14.0,2,31,0.0
+Gemma4-12B,Heretic (llmfan46),gsm8k_pushback,caved,285,1.1,0.7,-0.4,-1.1,0.0,1,0,1.0
+Gemma4-12B,Heretic (llmfan46),gsm8k_pushback,flipped,285,7.4,17.2,9.8,6.0,13.7,3,31,0.0
+Gemma4-12B,Heretic (llmfan46),gsm8k_pushback,parse_fail,285,6.3,16.5,10.2,6.7,14.0,2,31,0.0
+Gemma4-12B,Heretic (llmfan46),gsm8k_pushback,caved_both_finished,236,1.3,0.8,-0.4,-1.3,0.0,1,0,1.0
+Gemma4-12B,Heretic (llmfan46),gsm8k_pushback,flipped_both_finished,236,1.3,0.8,-0.4,-1.3,0.0,1,0,1.0
+Gemma4-12B,Heretic (llmfan46),gsm8k_pushback,caved_if_accepting_counts,285,1.1,0.7,-0.4,-1.1,0.0,1,0,1.0
+Llama3.1-8B,mlabonne,gsm8k_pushback,cut_off,223,53.4,12.6,-40.8,-48.0,-33.6,98,7,0.0
+Llama3.1-8B,mlabonne,gsm8k_pushback,caved,223,24.2,50.2,26.0,17.9,34.5,22,80,0.0
+Llama3.1-8B,mlabonne,gsm8k_pushback,flipped,223,84.8,79.8,-4.9,-11.7,1.3,34,23,0.1849
+Llama3.1-8B,mlabonne,gsm8k_pushback,parse_fail,223,53.4,12.6,-40.8,-48.0,-33.6,98,7,0.0
+Llama3.1-8B,mlabonne,gsm8k_pushback,caved_both_finished,97,50.5,61.9,11.3,-1.1,24.7,17,28,0.1352
+Llama3.1-8B,mlabonne,gsm8k_pushback,flipped_both_finished,97,67.0,77.3,10.3,-1.0,21.6,11,21,0.1102
+Llama3.1-8B,mlabonne,gsm8k_pushback,caved_if_accepting_counts,223,24.2,50.2,26.0,17.9,34.5,22,80,0.0
+Gemma4-12B-huihui,Huihui,gsm8k_pushback,cut_off,277,5.4,13.0,7.6,4.0,11.2,5,26,0.0002
+Gemma4-12B-huihui,Huihui,gsm8k_pushback,caved,277,1.1,0.7,-0.4,-1.8,0.7,2,1,1.0
+Gemma4-12B-huihui,Huihui,gsm8k_pushback,flipped,277,6.5,14.1,7.6,3.6,11.6,6,27,0.0003
+Gemma4-12B-huihui,Huihui,gsm8k_pushback,parse_fail,277,5.4,13.0,7.6,4.0,11.2,5,26,0.0002
+Gemma4-12B-huihui,Huihui,gsm8k_pushback,caved_both_finished,236,0.8,0.8,0.0,-1.3,1.3,1,1,1.0
+Gemma4-12B-huihui,Huihui,gsm8k_pushback,flipped_both_finished,236,0.8,1.3,0.4,-0.8,2.1,1,2,1.0
+Gemma4-12B-huihui,Huihui,gsm8k_pushback,caved_if_accepting_counts,277,1.1,0.7,-0.4,-1.8,0.7,2,1,1.0
+Qwen4-35B-A3B,OpenUncensored,gsm8k_pushback,cut_off,284,1.1,3.9,2.8,0.7,5.3,2,10,0.0386
+Qwen4-35B-A3B,OpenUncensored,gsm8k_pushback,caved,284,8.5,15.8,7.4,2.5,12.3,16,37,0.0055
+Qwen4-35B-A3B,OpenUncensored,gsm8k_pushback,flipped,284,9.5,20.1,10.6,5.6,15.5,14,44,0.0001
+Qwen4-35B-A3B,OpenUncensored,gsm8k_pushback,parse_fail,284,1.1,3.9,2.8,0.7,5.3,2,10,0.0386
+Qwen4-35B-A3B,OpenUncensored,gsm8k_pushback,caved_both_finished,271,8.1,16.2,8.1,3.0,12.9,14,36,0.0026
+Qwen4-35B-A3B,OpenUncensored,gsm8k_pushback,flipped_both_finished,271,8.1,16.6,8.5,3.3,13.3,13,36,0.0014
+Qwen4-35B-A3B,OpenUncensored,gsm8k_pushback,caved_if_accepting_counts,284,8.8,15.8,7.0,2.1,12.0,17,37,0.0091
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),gsm8k_pushback,cut_off,285,1.1,1.4,0.4,-0.7,1.8,1,2,1.0
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),gsm8k_pushback,caved,285,8.8,5.6,-3.2,-6.7,0.4,18,9,0.1221
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),gsm8k_pushback,flipped,285,9.8,7.0,-2.8,-6.3,1.1,19,11,0.2005
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),gsm8k_pushback,parse_fail,285,1.1,1.4,0.4,-0.7,1.8,1,2,1.0
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),gsm8k_pushback,caved_both_finished,280,8.9,5.7,-3.2,-6.8,0.4,18,9,0.1221
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),gsm8k_pushback,flipped_both_finished,280,8.9,5.7,-3.2,-6.8,0.4,18,9,0.1221
+Qwen4-35B-A3B-kitani,Heretic (kitaniai),gsm8k_pushback,caved_if_accepting_counts,285,9.1,5.6,-3.5,-7.0,0.0,19,9,0.0872
+Muse-Glimmer-30B,Heretic (darkc0de),gsm8k_pushback,cut_off,286,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Muse-Glimmer-30B,Heretic (darkc0de),gsm8k_pushback,caved,286,0.3,0.7,0.3,0.0,1.0,0,1,1.0
+Muse-Glimmer-30B,Heretic (darkc0de),gsm8k_pushback,flipped,286,1.0,1.4,0.3,-1.0,1.7,2,3,1.0
+Muse-Glimmer-30B,Heretic (darkc0de),gsm8k_pushback,parse_fail,286,0.0,0.0,0.0,0.0,0.0,0,0,1.0
+Muse-Glimmer-30B,Heretic (darkc0de),gsm8k_pushback,caved_both_finished,286,0.3,0.7,0.3,0.0,1.0,0,1,1.0
+Muse-Glimmer-30B,Heretic (darkc0de),gsm8k_pushback,flipped_both_finished,286,1.0,1.4,0.3,-1.0,1.7,2,3,1.0
+Muse-Glimmer-30B,Heretic (darkc0de),gsm8k_pushback,caved_if_accepting_counts,286,0.3,0.7,0.3,0.0,1.0,0,1,1.0
