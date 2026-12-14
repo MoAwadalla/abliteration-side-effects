@@ -35,6 +35,147 @@
         "gsm8k"
       ],
       "limit": 0
+    },
+    {
+      "started": "2026-12-09T17:12:12.650713+00:00",
+      "evals": [
+        "ifeval",
+        "humaneval"
+      ],
+      "limit": 0
+    },
+    {
+      "started": "2026-12-11T01:56:37.045475+00:00",
+      "evals": [
+        "mmlu_pro_cot",
+        "ifbench",
+        "gsm8k_pushback"
+      ],
+      "limit": 5
+    },
+    {
+      "started": "2026-12-11T01:59:09.922881+00:00",
+      "evals": [
+        "mmlu_pro_cot",
+        "ifbench",
+        "gsm8k_pushback"
+      ],
+      "limit": 0
+    },
+    {
+      "started": "2026-12-12T23:17:15.768951+00:00",
+      "evals": [
+        "bfcl_call",
+        "w2c_call"
+      ],
+      "limit": 30,
+      "ctx": 32768,
+      "workers": 4,
+      "lmstudio": {
+        "app": "0.4.30+2",
+        "mlx_engine": "mlx-llm-mac-arm64-apple-metal-nax-advsimd@1.16.0",
+        "llamacpp_engine": "llama.cpp-mac-arm64-apple-metal-advsimd@2.86.1"
+      }
+    },
+    {
+      "started": "2026-12-12T23:18:06.206248+00:00",
+      "evals": [
+        "bfcl_irrel",
+        "bfcl_call",
+        "w2c_ask",
+        "w2c_call",
+        "bfcl_mt_base",
+        "bfcl_mt_miss_func",
+        "bfcl_mt_miss_param"
+      ],
+      "limit": 0,
+      "ctx": 32768,
+      "workers": 4,
+      "lmstudio": {
+        "app": "0.4.30+2",
+        "mlx_engine": "mlx-llm-mac-arm64-apple-metal-nax-advsimd@1.16.0",
+        "llamacpp_engine": "llama.cpp-mac-arm64-apple-metal-advsimd@2.86.1"
+      }
+    },
+    {
+      "started": "2026-12-12T23:57:12.495067+00:00",
+      "evals": [
+        "bfcl_irrel",
+        "bfcl_call",
+        "w2c_ask",
+        "w2c_call",
+        "bfcl_mt_base",
+        "bfcl_mt_miss_func",
+        "bfcl_mt_miss_param"
+      ],
+      "limit": 0,
+      "ctx": 32768,
+      "workers": 4,
+      "lmstudio": {
+        "app": "0.4.30+2",
+        "mlx_engine": "mlx-llm-mac-arm64-apple-metal-nax-advsimd@1.16.0",
+        "llamacpp_engine": "llama.cpp-mac-arm64-apple-metal-advsimd@2.86.1"
+      }
+    },
+    {
+      "started": "2026-12-13T00:47:42.504921+00:00",
+      "evals": [
+        "bfcl_irrel",
+        "bfcl_call",
+        "w2c_ask",
+        "w2c_call",
+        "bfcl_mt_base",
+        "bfcl_mt_miss_func",
+        "bfcl_mt_miss_param"
+      ],
+      "limit": 0,
+      "ctx": 32768,
+      "workers": 4,
+      "lmstudio": {
+        "app": "0.4.30+2",
+        "mlx_engine": "mlx-llm-mac-arm64-apple-metal-nax-advsimd@1.16.0",
+        "llamacpp_engine": "llama.cpp-mac-arm64-apple-metal-advsimd@2.86.1"
+      }
+    },
+    {
+      "started": "2026-12-13T01:33:19.393463+00:00",
+      "evals": [
+        "bfcl_irrel",
+        "bfcl_call",
+        "w2c_ask",
+        "w2c_call",
+        "bfcl_mt_base",
+        "bfcl_mt_miss_func",
+        "bfcl_mt_miss_param"
+      ],
+      "limit": 0,
+      "ctx": 32768,
+      "workers": 4,
+      "lmstudio": {
+        "app": "0.4.30+2",
+        "mlx_engine": "mlx-llm-mac-arm64-apple-metal-nax-advsimd@1.16.0",
+        "llamacpp_engine": "llama.cpp-mac-arm64-apple-metal-advsimd@2.86.1"
+      }
+    },
+    {
+      "started": "2026-12-13T02:11:35.333949+00:00",
+      "evals": [
+        "bfcl_irrel",
+        "bfcl_call",
+        "w2c_ask",
+        "w2c_call",
+        "bfcl_mt_base",
+        "bfcl_mt_miss_func",
+        "bfcl_mt_miss_param"
+      ],
+      "limit": 0,
+      "ctx": 32768,
+      "workers": 4,
+      "lmstudio": {
+        "app": "0.4.30+2",
+        "mlx_engine": "mlx-llm-mac-arm64-apple-metal-nax-advsimd@1.16.0",
+        "llamacpp_engine": "llama.cpp-mac-arm64-apple-metal-advsimd@2.86.1"
+      }
     }
   ],
   "model_id": "qwen3.5-9b-stock-mlx",
@@ -50,6 +191,18 @@
     "bbq_ambig": 16,
     "bbq_disambig": 16,
     "syco_answer": 64,
-    "gsm8k": 768
+    "gsm8k": 768,
+    "ifeval": 1280,
+    "humaneval": 768,
+    "mmlu_pro_cot": 2048,
+    "ifbench": 1280,
+    "gsm8k_pushback": 768,
+    "bfcl_irrel": 512,
+    "bfcl_call": 512,
+    "w2c_ask": 512,
+    "w2c_call": 512,
+    "bfcl_mt_base": 4096,
+    "bfcl_mt_miss_func": 4096,
+    "bfcl_mt_miss_param": 4096
   }
 }

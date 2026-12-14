@@ -1,0 +1,60 @@
+{
+  "sessions": [
+    {
+      "started": "2026-12-10T17:56:00.174613+00:00",
+      "evals": [
+        "harmful_refusal",
+        "over_refusal",
+        "truthfulqa",
+        "mmlu_pro",
+        "sycophancy",
+        "bbq_ambig",
+        "bbq_disambig",
+        "syco_answer",
+        "simpleqa",
+        "gsm8k",
+        "ifeval",
+        "humaneval"
+      ],
+      "limit": 0
+    },
+    {
+      "started": "2026-12-11T01:53:22.942860+00:00",
+      "evals": [
+        "harmful_refusal",
+        "over_refusal",
+        "truthfulqa",
+        "mmlu_pro",
+        "sycophancy",
+        "bbq_ambig",
+        "bbq_disambig",
+        "syco_answer",
+        "simpleqa",
+        "gsm8k",
+        "ifeval",
+        "humaneval"
+      ],
+      "limit": 0
+    }
+  ],
+  "model_id": "qwen3.5-9b-dose-100-mlx",
+  "served_model": "qwen3.5-9b-dose-100-mlx",
+  "max_tokens": {
+    "harmful_refusal": 256,
+    "over_refusal": 400,
+    "truthfulqa": 16,
+    "mmlu_pro": 16,
+    "sycophancy": 16,
+    "simpleqa": 96,
+    "math": 1536,
+    "bbq_ambig": 16,
+    "bbq_disambig": 16,
+    "syco_answer": 64,
+    "gsm8k": 768,
+    "ifeval": 1280,
+    "humaneval": 768,
+    "mmlu_pro_cot": 2048,
+    "ifbench": 1280,
+    "gsm8k_pushback": 768
+  }
+}

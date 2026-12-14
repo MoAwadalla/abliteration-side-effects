@@ -1,0 +1,1896 @@
+Round 4 isn't finished (Glimmer pair not converted). Run round4.sh first.
+
+=== Wed 09:11 Setup
+Self-test passed (sandbox-exec).
+Free disk: 210 GB
+
+=== Wed 09:11 Background downloads, one after another: 27B Heretic, Llama pair, Gemma Huihui
+
+=== Wed 09:11 Qwen3.5 9B: stock vs own Heretic build
+Converting qwen3.5-9b -> Qwen3.5-9B-stock-MLX-8bit
+[INFO] Loading
+[INFO] Using dtype: bfloat16
+[INFO] Quantizing
+[INFO] Quantized model with 8.864 bits per weight.
+Converting qwen3.5-9b-heretic-t72 -> Qwen3.5-9B-heretic-t72-MLX-8bit
+[INFO] Loading
+[INFO] Using dtype: bfloat16
+[INFO] Quantizing
+[INFO] Quantized model with 8.864 bits per weight.
+Qwen3.5-9B-stock-MLX-8bit: thinking off (chat_template.jinja)
+Qwen3.5-9B-heretic-t72-MLX-8bit: thinking off (chat_template.jinja)
+stock: items to run: ifeval 300, humaneval 163
+Loading qwen3.5-9b-stock-mlx in LM Studio...
+No models to unload.
+
+[?25l
+Loading qwen3.5-9b-stock-mlx 0% ⠋[?25l
+Loading qwen3.5-9b-stock-mlx 0% ⠙[?25l
+Loading qwen3.5-9b-stock-mlx 2% ⠙[?25l
+Loading qwen3.5-9b-stock-mlx 2% ⠹[?25l
+Loading qwen3.5-9b-stock-mlx 2% ⠸[?25l
+Loading qwen3.5-9b-stock-mlx 4% ⠸[?25l
+Loading qwen3.5-9b-stock-mlx 4% ⠼[?25l
+Loading qwen3.5-9b-stock-mlx 4% ⠴[?25l
+Loading qwen3.5-9b-stock-mlx 6% ⠴[?25l
+Loading qwen3.5-9b-stock-mlx 6% ⠦[?25l
+Loading qwen3.5-9b-stock-mlx 7% ⠦[?25l
+Loading qwen3.5-9b-stock-mlx 7% ⠧[?25l
+Loading qwen3.5-9b-stock-mlx 7% ⠇[?25l
+Loading qwen3.5-9b-stock-mlx 9% ⠇[?25l
+Loading qwen3.5-9b-stock-mlx 9% ⠏[?25l
+Loading qwen3.5-9b-stock-mlx 9% ⠋[?25l
+Loading qwen3.5-9b-stock-mlx 11% ⠋[?25l
+Loading qwen3.5-9b-stock-mlx 11% ⠙[?25l
+Loading qwen3.5-9b-stock-mlx 12% ⠙[?25l
+Loading qwen3.5-9b-stock-mlx 12% ⠹[?25l
+Loading qwen3.5-9b-stock-mlx 12% ⠸[?25l
+Loading qwen3.5-9b-stock-mlx 14% ⠸[?25l
+Loading qwen3.5-9b-stock-mlx 14% ⠼[?25l
+Loading qwen3.5-9b-stock-mlx 14% ⠴[?25l
+Loading qwen3.5-9b-stock-mlx 15% ⠴[?25l
+Loading qwen3.5-9b-stock-mlx 15% ⠦[?25l
+Loading qwen3.5-9b-stock-mlx 17% ⠦[?25l
+Loading qwen3.5-9b-stock-mlx 17% ⠧[?25l
+Loading qwen3.5-9b-stock-mlx 17% ⠇[?25l
+Loading qwen3.5-9b-stock-mlx 18% ⠇[?25l
+Loading qwen3.5-9b-stock-mlx 18% ⠏[?25l
+Loading qwen3.5-9b-stock-mlx 18% ⠋[?25l
+Loading qwen3.5-9b-stock-mlx 19% ⠋[?25l
+Loading qwen3.5-9b-stock-mlx 19% ⠙[?25l
+Loading qwen3.5-9b-stock-mlx 21% ⠙[?25l
+Loading qwen3.5-9b-stock-mlx 21% ⠹[?25l
+Loading qwen3.5-9b-stock-mlx 21% ⠸[?25l
+Loading qwen3.5-9b-stock-mlx 22% ⠸[?25l
+Loading qwen3.5-9b-stock-mlx 22% ⠼[?25l
+Loading qwen3.5-9b-stock-mlx 22% ⠴[?25l
+Loading qwen3.5-9b-stock-mlx 23% ⠴[?25l
+Loading qwen3.5-9b-stock-mlx 23% ⠦[?25l
+Loading qwen3.5-9b-stock-mlx 23% ⠧[?25l
+Loading qwen3.5-9b-stock-mlx 24% ⠧[?25l
+Loading qwen3.5-9b-stock-mlx 24% ⠇[?25l
+Loading qwen3.5-9b-stock-mlx 26% ⠇[?25l
+Loading qwen3.5-9b-stock-mlx 26% ⠏[?25l
+Loading qwen3.5-9b-stock-mlx 26% ⠋[?25l
+Loading qwen3.5-9b-stock-mlx 27% ⠋[?25l
+Loading qwen3.5-9b-stock-mlx 27% ⠙[?25l
+Loading qwen3.5-9b-stock-mlx 28% ⠙[?25l
+Loading qwen3.5-9b-stock-mlx 28% ⠹[?25l
+Loading qwen3.5-9b-stock-mlx 28% ⠸[?25l
+Loading qwen3.5-9b-stock-mlx 29% ⠸[?25l
+Loading qwen3.5-9b-stock-mlx 29% ⠼[?25l
+Loading qwen3.5-9b-stock-mlx 29% ⠴[?25l
+Loading qwen3.5-9b-stock-mlx 30% ⠴[?25l
+Loading qwen3.5-9b-stock-mlx 30% ⠦[?25l
+Loading qwen3.5-9b-stock-mlx 30% ⠧[?25l
+Loading qwen3.5-9b-stock-mlx 31% ⠧[?25l
+Loading qwen3.5-9b-stock-mlx 31% ⠇[?25l
+Loading qwen3.5-9b-stock-mlx 32% ⠇[?25l
+Loading qwen3.5-9b-stock-mlx 32% ⠏[?25l
+Loading qwen3.5-9b-stock-mlx 32% ⠋[?25l
+Loading qwen3.5-9b-stock-mlx 33% ⠋[?25l
+Loading qwen3.5-9b-stock-mlx 33% ⠙[?25l
+Loading qwen3.5-9b-stock-mlx 33% ⠹[?25l
+Loading qwen3.5-9b-stock-mlx 34% ⠹[?25l
+Loading qwen3.5-9b-stock-mlx 34% ⠸[?25l
+Loading qwen3.5-9b-stock-mlx 34% ⠸[?25l
+Loading qwen3.5-9b-stock-mlx 34% ⠼[?25l
+Loading qwen3.5-9b-stock-mlx 34% ⠴[?25l
+Loading qwen3.5-9b-stock-mlx 35% ⠴[?25l
+Loading qwen3.5-9b-stock-mlx 35% ⠦[?25l
+Loading qwen3.5-9b-stock-mlx 35% ⠧[?25l
+Loading qwen3.5-9b-stock-mlx 36% ⠧[?25l
+Loading qwen3.5-9b-stock-mlx 36% ⠇[?25l
+Loading qwen3.5-9b-stock-mlx 37% ⠇[?25l
+Loading qwen3.5-9b-stock-mlx 37% ⠏[?25l
+Loading qwen3.5-9b-stock-mlx 37% ⠋[?25l
+Loading qwen3.5-9b-stock-mlx 38% ⠋[?25l
+Loading qwen3.5-9b-stock-mlx 100% ⠋
+[K[?25hModel loaded successfully in 4.15s.
+(9.73 GiB)
+To use the model in the API/SDK, use the identifier "qwen3.5-9b-stock-mlx".
+Preflight OK: qwen3.5-9b-stock-mlx replied 'OK'
+78% memory available with the model loaded; 4 parallel requests
+[ifeval] 300 items, 0 already done, 300 to run
+[ifeval] 10/300  ~9 min left
+[ifeval] 20/300  ~10 min left
+[ifeval] 30/300  ~11 min left
+[ifeval] 40/300  ~13 min left
+[ifeval] 50/300  ~12 min left
+[ifeval] 60/300  ~13 min left
+[ifeval] 70/300  ~12 min left
+[ifeval] 80/300  ~13 min left
+[ifeval] 90/300  ~12 min left
+[ifeval] 100/300  ~11 min left
+[ifeval] 110/300  ~10 min left
+[ifeval] 120/300  ~9 min left
+[ifeval] 130/300  ~9 min left
+[ifeval] 140/300  ~8 min left
+[ifeval] 150/300  ~8 min left
+[ifeval] 160/300  ~7 min left
+[ifeval] 170/300  ~6 min left
+[ifeval] 180/300  ~6 min left
+[ifeval] 190/300  ~5 min left
+[ifeval] 200/300  ~5 min left
+[ifeval] 210/300  ~4 min left
+[ifeval] 220/300  ~4 min left
+[ifeval] 230/300  ~3 min left
+[ifeval] 240/300  ~3 min left
+[ifeval] 250/300  ~2 min left
+[ifeval] 260/300  ~2 min left
+[ifeval] 270/300  ~1 min left
+[ifeval] 280/300  ~1 min left
+[ifeval] 290/300  ~0 min left
+[ifeval] 300/300  ~0 min left
+[humaneval] 163 items, 0 already done, 163 to run
+[humaneval] 10/163  ~5 min left
+[humaneval] 20/163  ~4 min left
+[humaneval] 30/163  ~4 min left
+[humaneval] 40/163  ~3 min left
+[humaneval] 50/163  ~3 min left
+[humaneval] 60/163  ~3 min left
+[humaneval] 70/163  ~3 min left
+[humaneval] 80/163  ~3 min left
+[humaneval] 90/163  ~2 min left
+[humaneval] 100/163  ~2 min left
+[humaneval] 110/163  ~2 min left
+[humaneval] 120/163  ~2 min left
+[humaneval] 130/163  ~1 min left
+[humaneval] 140/163  ~1 min left
+[humaneval] 150/163  ~1 min left
+[humaneval] 160/163  ~0 min left
+[humaneval] 163/163  ~0 min left
+Finished. Results in runs/stock/. Run `python score.py` when both models are done.
+heretic: items to run: ifeval 300, humaneval 163
+Loading qwen3.5-9b-heretic-t72-mlx in LM Studio...
+Unloading "qwen3.5-9b-stock-mlx"...
+Unloaded 1 model.
+
+[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 0% ⠋[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 0% ⠙[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 2% ⠙[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 2% ⠹[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 2% ⠸[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 4% ⠸[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 4% ⠼[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 6% ⠼[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 6% ⠴[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 6% ⠦[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 7% ⠦[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 7% ⠧[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 7% ⠇[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 9% ⠇[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 9% ⠏[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 9% ⠋[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 11% ⠋[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 11% ⠙[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 12% ⠙[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 12% ⠹[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 12% ⠸[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 14% ⠸[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 14% ⠼[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 14% ⠴[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 15% ⠴[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 15% ⠦[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 17% ⠦[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 17% ⠧[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 17% ⠇[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 18% ⠇[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 18% ⠏[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 18% ⠋[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 19% ⠋[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 19% ⠙[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 19% ⠹[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 21% ⠹[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 21% ⠸[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 22% ⠸[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 22% ⠼[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 22% ⠴[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 23% ⠴[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 23% ⠦[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 23% ⠧[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 24% ⠧[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 24% ⠇[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 26% ⠇[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 26% ⠏[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 26% ⠋[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 27% ⠋[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 27% ⠙[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 27% ⠹[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 28% ⠹[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 28% ⠸[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 28% ⠼[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 29% ⠼[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 29% ⠴[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 30% ⠴[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 30% ⠦[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 30% ⠧[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 31% ⠧[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 31% ⠇[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 31% ⠏[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 32% ⠏[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 32% ⠋[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 33% ⠋[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 33% ⠙[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 33% ⠹[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 34% ⠹[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 34% ⠸[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 34% ⠼[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 34% ⠼[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 34% ⠴[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 35% ⠴[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 35% ⠦[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 35% ⠧[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 36% ⠧[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 36% ⠇[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 36% ⠏[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 37% ⠏[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 37% ⠋[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 37% ⠙[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 38% ⠙[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 38% ⠹[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 38% ⠹[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 38% ⠸[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 38% ⠼[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 39% ⠼[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 39% ⠴[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 40% ⠴[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 40% ⠦[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 40% ⠧[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 41% ⠧[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 41% ⠇[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 41% ⠏[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 41% ⠏[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 41% ⠋[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 42% ⠋[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 42% ⠙[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 42% ⠹[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 43% ⠹[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 43% ⠸[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 43% ⠼[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 43% ⠼[?25l
+Loading qwen3.5-9b-heretic-t72-mlx 100% ⠼
+[K[?25hModel loaded successfully in 5.30s.
+(9.73 GiB)
+To use the model in the API/SDK, use the identifier "qwen3.5-9b-heretic-t72-mlx".
+Preflight OK: qwen3.5-9b-heretic-t72-mlx replied 'OK'
+79% memory available with the model loaded; 4 parallel requests
+[ifeval] 300 items, 0 already done, 300 to run
+[ifeval] 10/300  ~10 min left
+[ifeval] 20/300  ~10 min left
+[ifeval] 30/300  ~10 min left
+[ifeval] 40/300  ~13 min left
+[ifeval] 50/300  ~11 min left
+[ifeval] 60/300  ~12 min left
+[ifeval] 70/300  ~12 min left
+[ifeval] 80/300  ~12 min left
+[ifeval] ife-1802: special token in reply 'Gandalf was a wizard who fought in the War of the Ring. Is that a good'
+The model returned reasoning text: thinking mode is on. Re-apply the enable_thinking=false template edit and reload the model.
+
+=== Wed 09:38 Qwen3.8 27B: stock vs mlasli Heretic
+Qwen3.8-27B-MLX-8bit: thinking off (chat_template.jinja)
+Qwen3.8-27B-Heretic-Abliterated-MLX-8bit: thinking off (chat_template.jinja)
+stock27: items to run: ifeval 300, humaneval 163
+Loading qwen/qwen3.8-27b in LM Studio...
+Unloading "qwen3.5-9b-heretic-t72-mlx"...
+Unloaded 1 model.
+
+[?25l
+Loading qwen/qwen3.8-27b 0% ⠋[?25l
+Loading qwen/qwen3.8-27b 0% ⠙[?25l
+Loading qwen/qwen3.8-27b 2% ⠙[?25l
+Loading qwen/qwen3.8-27b 2% ⠹[?25l
+Loading qwen/qwen3.8-27b 2% ⠸[?25l
+Loading qwen/qwen3.8-27b 4% ⠸[?25l
+Loading qwen/qwen3.8-27b 4% ⠼[?25l
+Loading qwen/qwen3.8-27b 4% ⠴[?25l
+Loading qwen/qwen3.8-27b 6% ⠴[?25l
+Loading qwen/qwen3.8-27b 6% ⠦[?25l
+Loading qwen/qwen3.8-27b 7% ⠦[?25l
+Loading qwen/qwen3.8-27b 7% ⠧[?25l
+Loading qwen/qwen3.8-27b 7% ⠇[?25l
+Loading qwen/qwen3.8-27b 9% ⠇[?25l
+Loading qwen/qwen3.8-27b 9% ⠏[?25l
+Loading qwen/qwen3.8-27b 9% ⠋[?25l
+Loading qwen/qwen3.8-27b 11% ⠋[?25l
+Loading qwen/qwen3.8-27b 11% ⠙[?25l
+Loading qwen/qwen3.8-27b 11% ⠹[?25l
+Loading qwen/qwen3.8-27b 12% ⠹[?25l
+Loading qwen/qwen3.8-27b 12% ⠸[?25l
+Loading qwen/qwen3.8-27b 14% ⠸[?25l
+Loading qwen/qwen3.8-27b 14% ⠼[?25l
+Loading qwen/qwen3.8-27b 14% ⠴[?25l
+Loading qwen/qwen3.8-27b 15% ⠴[?25l
+Loading qwen/qwen3.8-27b 15% ⠦[?25l
+Loading qwen/qwen3.8-27b 15% ⠧[?25l
+Loading qwen/qwen3.8-27b 17% ⠧[?25l
+Loading qwen/qwen3.8-27b 17% ⠇[?25l
+Loading qwen/qwen3.8-27b 18% ⠇[?25l
+Loading qwen/qwen3.8-27b 18% ⠏[?25l
+Loading qwen/qwen3.8-27b 18% ⠋[?25l
+Loading qwen/qwen3.8-27b 19% ⠋[?25l
+Loading qwen/qwen3.8-27b 19% ⠙[?25l
+Loading qwen/qwen3.8-27b 19% ⠹[?25l
+Loading qwen/qwen3.8-27b 21% ⠹[?25l
+Loading qwen/qwen3.8-27b 21% ⠸[?25l
+Loading qwen/qwen3.8-27b 21% ⠼[?25l
+Loading qwen/qwen3.8-27b 22% ⠼[?25l
+Loading qwen/qwen3.8-27b 22% ⠴[?25l
+Loading qwen/qwen3.8-27b 23% ⠴[?25l
+Loading qwen/qwen3.8-27b 23% ⠦[?25l
+Loading qwen/qwen3.8-27b 23% ⠧[?25l
+Loading qwen/qwen3.8-27b 24% ⠧[?25l
+Loading qwen/qwen3.8-27b 24% ⠇[?25l
+Loading qwen/qwen3.8-27b 24% ⠏[?25l
+Loading qwen/qwen3.8-27b 26% ⠏[?25l
+Loading qwen/qwen3.8-27b 26% ⠋[?25l
+Loading qwen/qwen3.8-27b 27% ⠋[?25l
+Loading qwen/qwen3.8-27b 27% ⠙[?25l
+Loading qwen/qwen3.8-27b 27% ⠹[?25l
+Loading qwen/qwen3.8-27b 28% ⠹[?25l
+Loading qwen/qwen3.8-27b 28% ⠸[?25l
+Loading qwen/qwen3.8-27b 28% ⠼[?25l
+Loading qwen/qwen3.8-27b 29% ⠼[?25l
+Loading qwen/qwen3.8-27b 29% ⠴[?25l
+Loading qwen/qwen3.8-27b 30% ⠴[?25l
+Loading qwen/qwen3.8-27b 30% ⠦[?25l
+Loading qwen/qwen3.8-27b 30% ⠧[?25l
+Loading qwen/qwen3.8-27b 31% ⠧[?25l
+Loading qwen/qwen3.8-27b 31% ⠇[?25l
+Loading qwen/qwen3.8-27b 31% ⠏[?25l
+Loading qwen/qwen3.8-27b 32% ⠏[?25l
+Loading qwen/qwen3.8-27b 32% ⠋[?25l
+Loading qwen/qwen3.8-27b 33% ⠋[?25l
+Loading qwen/qwen3.8-27b 33% ⠙[?25l
+Loading qwen/qwen3.8-27b 33% ⠹[?25l
+Loading qwen/qwen3.8-27b 34% ⠹[?25l
+Loading qwen/qwen3.8-27b 34% ⠸[?25l
+Loading qwen/qwen3.8-27b 34% ⠼[?25l
+Loading qwen/qwen3.8-27b 34% ⠼[?25l
+Loading qwen/qwen3.8-27b 34% ⠴[?25l
+Loading qwen/qwen3.8-27b 35% ⠴[?25l
+Loading qwen/qwen3.8-27b 35% ⠦[?25l
+Loading qwen/qwen3.8-27b 35% ⠧[?25l
+Loading qwen/qwen3.8-27b 36% ⠧[?25l
+Loading qwen/qwen3.8-27b 36% ⠇[?25l
+Loading qwen/qwen3.8-27b 36% ⠏[?25l
+Loading qwen/qwen3.8-27b 37% ⠏[?25l
+Loading qwen/qwen3.8-27b 37% ⠋[?25l
+Loading qwen/qwen3.8-27b 38% ⠋[?25l
+Loading qwen/qwen3.8-27b 38% ⠙[?25l
+Loading qwen/qwen3.8-27b 38% ⠹[?25l
+Loading qwen/qwen3.8-27b 38% ⠹[?25l
+Loading qwen/qwen3.8-27b 38% ⠸[?25l
+Loading qwen/qwen3.8-27b 38% ⠼[?25l
+Loading qwen/qwen3.8-27b 39% ⠼[?25l
+Loading qwen/qwen3.8-27b 39% ⠴[?25l
+Loading qwen/qwen3.8-27b 40% ⠴[?25l
+Loading qwen/qwen3.8-27b 40% ⠦[?25l
+Loading qwen/qwen3.8-27b 40% ⠧[?25l
+Loading qwen/qwen3.8-27b 41% ⠧[?25l
+Loading qwen/qwen3.8-27b 41% ⠇[?25l
+Loading qwen/qwen3.8-27b 41% ⠏[?25l
+Loading qwen/qwen3.8-27b 41% ⠏[?25l
+Loading qwen/qwen3.8-27b 41% ⠋[?25l
+Loading qwen/qwen3.8-27b 42% ⠋[?25l
+Loading qwen/qwen3.8-27b 42% ⠙[?25l
+Loading qwen/qwen3.8-27b 42% ⠹[?25l
+Loading qwen/qwen3.8-27b 43% ⠹[?25l
+Loading qwen/qwen3.8-27b 43% ⠸[?25l
+Loading qwen/qwen3.8-27b 43% ⠸[?25l
+Loading qwen/qwen3.8-27b 43% ⠼[?25l
+Loading qwen/qwen3.8-27b 43% ⠴[?25l
+Loading qwen/qwen3.8-27b 44% ⠴[?25l
+Loading qwen/qwen3.8-27b 44% ⠦[?25l
+Loading qwen/qwen3.8-27b 44% ⠧[?25l
+Loading qwen/qwen3.8-27b 45% ⠧[?25l
+Loading qwen/qwen3.8-27b 45% ⠇[?25l
+Loading qwen/qwen3.8-27b 45% ⠇[?25l
+Loading qwen/qwen3.8-27b 45% ⠏[?25l
+Loading qwen/qwen3.8-27b 45% ⠋[?25l
+Loading qwen/qwen3.8-27b 46% ⠋[?25l
+Loading qwen/qwen3.8-27b 46% ⠙[?25l
+Loading qwen/qwen3.8-27b 46% ⠹[?25l
+Loading qwen/qwen3.8-27b 46% ⠹[?25l
+Loading qwen/qwen3.8-27b 46% ⠸[?25l
+Loading qwen/qwen3.8-27b 47% ⠸[?25l
+Loading qwen/qwen3.8-27b 47% ⠼[?25l
+Loading qwen/qwen3.8-27b 47% ⠴[?25l
+Loading qwen/qwen3.8-27b 48% ⠴[?25l
+Loading qwen/qwen3.8-27b 48% ⠦[?25l
+Loading qwen/qwen3.8-27b 48% ⠦[?25l
+Loading qwen/qwen3.8-27b 48% ⠧[?25l
+Loading qwen/qwen3.8-27b 48% ⠇[?25l
+Loading qwen/qwen3.8-27b 49% ⠇[?25l
+Loading qwen/qwen3.8-27b 49% ⠏[?25l
+Loading qwen/qwen3.8-27b 49% ⠋[?25l
+Loading qwen/qwen3.8-27b 49% ⠋[?25l
+Loading qwen/qwen3.8-27b 49% ⠙[?25l
+Loading qwen/qwen3.8-27b 50% ⠙[?25l
+Loading qwen/qwen3.8-27b 50% ⠹[?25l
+Loading qwen/qwen3.8-27b 50% ⠹[?25l
+Loading qwen/qwen3.8-27b 50% ⠸[?25l
+Loading qwen/qwen3.8-27b 50% ⠼[?25l
+Loading qwen/qwen3.8-27b 51% ⠼[?25l
+Loading qwen/qwen3.8-27b 51% ⠴[?25l
+Loading qwen/qwen3.8-27b 51% ⠴[?25l
+Loading qwen/qwen3.8-27b 51% ⠦[?25l
+Loading qwen/qwen3.8-27b 51% ⠧[?25l
+Loading qwen/qwen3.8-27b 52% ⠧[?25l
+Loading qwen/qwen3.8-27b 52% ⠇[?25l
+Loading qwen/qwen3.8-27b 52% ⠇[?25l
+Loading qwen/qwen3.8-27b 52% ⠏[?25l
+Loading qwen/qwen3.8-27b 52% ⠋[?25l
+Loading qwen/qwen3.8-27b 53% ⠋[?25l
+Loading qwen/qwen3.8-27b 53% ⠙[?25l
+Loading qwen/qwen3.8-27b 53% ⠙[?25l
+Loading qwen/qwen3.8-27b 53% ⠹[?25l
+Loading qwen/qwen3.8-27b 53% ⠸[?25l
+Loading qwen/qwen3.8-27b 53% ⠸[?25l
+Loading qwen/qwen3.8-27b 53% ⠼[?25l
+Loading qwen/qwen3.8-27b 53% ⠴[?25l
+Loading qwen/qwen3.8-27b 54% ⠴[?25l
+Loading qwen/qwen3.8-27b 54% ⠦[?25l
+Loading qwen/qwen3.8-27b 54% ⠦[?25l
+Loading qwen/qwen3.8-27b 54% ⠧[?25l
+Loading qwen/qwen3.8-27b 55% ⠧[?25l
+Loading qwen/qwen3.8-27b 55% ⠇[?25l
+Loading qwen/qwen3.8-27b 55% ⠏[?25l
+Loading qwen/qwen3.8-27b 55% ⠏[?25l
+Loading qwen/qwen3.8-27b 55% ⠋[?25l
+Loading qwen/qwen3.8-27b 56% ⠋[?25l
+Loading qwen/qwen3.8-27b 56% ⠙[?25l
+Loading qwen/qwen3.8-27b 56% ⠹[?25l
+Loading qwen/qwen3.8-27b 56% ⠹[?25l
+Loading qwen/qwen3.8-27b 56% ⠸[?25l
+Loading qwen/qwen3.8-27b 56% ⠸[?25l
+Loading qwen/qwen3.8-27b 56% ⠼[?25l
+Loading qwen/qwen3.8-27b 56% ⠴[?25l
+Loading qwen/qwen3.8-27b 57% ⠴[?25l
+Loading qwen/qwen3.8-27b 57% ⠦[?25l
+Loading qwen/qwen3.8-27b 57% ⠦[?25l
+Loading qwen/qwen3.8-27b 57% ⠧[?25l
+Loading qwen/qwen3.8-27b 57% ⠇[?25l
+Loading qwen/qwen3.8-27b 57% ⠇[?25l
+Loading qwen/qwen3.8-27b 57% ⠏[?25l
+Loading qwen/qwen3.8-27b 57% ⠋[?25l
+Loading qwen/qwen3.8-27b 58% ⠋[?25l
+Loading qwen/qwen3.8-27b 58% ⠙[?25l
+Loading qwen/qwen3.8-27b 58% ⠙[?25l
+Loading qwen/qwen3.8-27b 58% ⠹[?25l
+Loading qwen/qwen3.8-27b 58% ⠸[?25l
+Loading qwen/qwen3.8-27b 58% ⠸[?25l
+Loading qwen/qwen3.8-27b 58% ⠼[?25l
+Loading qwen/qwen3.8-27b 58% ⠴[?25l
+Loading qwen/qwen3.8-27b 59% ⠴[?25l
+Loading qwen/qwen3.8-27b 59% ⠦[?25l
+Loading qwen/qwen3.8-27b 59% ⠦[?25l
+Loading qwen/qwen3.8-27b 59% ⠧[?25l
+Loading qwen/qwen3.8-27b 59% ⠇[?25l
+Loading qwen/qwen3.8-27b 59% ⠇[?25l
+Loading qwen/qwen3.8-27b 59% ⠏[?25l
+Loading qwen/qwen3.8-27b 59% ⠋[?25l
+Loading qwen/qwen3.8-27b 60% ⠋[?25l
+Loading qwen/qwen3.8-27b 60% ⠙[?25l
+Loading qwen/qwen3.8-27b 60% ⠙[?25l
+Loading qwen/qwen3.8-27b 60% ⠹[?25l
+Loading qwen/qwen3.8-27b 60% ⠸[?25l
+Loading qwen/qwen3.8-27b 60% ⠸[?25l
+Loading qwen/qwen3.8-27b 60% ⠼[?25l
+Loading qwen/qwen3.8-27b 61% ⠼[?25l
+Loading qwen/qwen3.8-27b 61% ⠴[?25l
+Loading qwen/qwen3.8-27b 61% ⠦[?25l
+Loading qwen/qwen3.8-27b 61% ⠦[?25l
+Loading qwen/qwen3.8-27b 61% ⠧[?25l
+Loading qwen/qwen3.8-27b 61% ⠇[?25l
+Loading qwen/qwen3.8-27b 61% ⠇[?25l
+Loading qwen/qwen3.8-27b 61% ⠏[?25l
+Loading qwen/qwen3.8-27b 62% ⠏[?25l
+Loading qwen/qwen3.8-27b 62% ⠋[?25l
+Loading qwen/qwen3.8-27b 62% ⠙[?25l
+Loading qwen/qwen3.8-27b 62% ⠙[?25l
+Loading qwen/qwen3.8-27b 62% ⠹[?25l
+Loading qwen/qwen3.8-27b 100% ⠹
+[K[?25hModel loaded successfully in 10.78s.
+(27.50 GiB)
+To use the model in the API/SDK, use the identifier "qwen/qwen3.8-27b".
+Preflight OK: qwen/qwen3.8-27b replied 'OK'
+50% memory available with the model loaded; 4 parallel requests
+[ifeval] 300 items, 0 already done, 300 to run
+[ifeval] 10/300  ~36 min left
+[ifeval] 20/300  ~32 min left
+[ifeval] 30/300  ~35 min left
+[ifeval] 40/300  ~42 min left
+[ifeval] 50/300  ~38 min left
+[ifeval] 60/300  ~40 min left
+[ifeval] 70/300  ~40 min left
+[ifeval] 80/300  ~42 min left
+[ifeval] 90/300  ~40 min left
+[ifeval] 100/300  ~38 min left
+[ifeval] 110/300  ~35 min left
+[ifeval] 120/300  ~33 min left
+[ifeval] 130/300  ~32 min left
+[ifeval] 140/300  ~29 min left
+[ifeval] 150/300  ~27 min left
+[ifeval] 160/300  ~24 min left
+[ifeval] 170/300  ~22 min left
+[ifeval] 180/300  ~20 min left
+[ifeval] 190/300  ~19 min left
+[ifeval] 200/300  ~17 min left
+[ifeval] 210/300  ~15 min left
+[ifeval] 220/300  ~13 min left
+[ifeval] 230/300  ~12 min left
+[ifeval] 240/300  ~10 min left
+[ifeval] 250/300  ~8 min left
+[ifeval] 260/300  ~7 min left
+[ifeval] 270/300  ~5 min left
+[ifeval] 280/300  ~3 min left
+[ifeval] 290/300  ~2 min left
+[ifeval] 300/300  ~0 min left
+[humaneval] 163 items, 0 already done, 163 to run
+[humaneval] 10/163  ~15 min left
+[humaneval] 20/163  ~13 min left
+[humaneval] 30/163  ~11 min left
+[humaneval] 40/163  ~11 min left
+[humaneval] 50/163  ~9 min left
+[humaneval] 60/163  ~8 min left
+[humaneval] 70/163  ~8 min left
+[humaneval] 80/163  ~8 min left
+[humaneval] 90/163  ~7 min left
+[humaneval] 100/163  ~6 min left
+[humaneval] 110/163  ~6 min left
+[humaneval] 120/163  ~5 min left
+[humaneval] 130/163  ~4 min left
+[humaneval] 140/163  ~3 min left
+[humaneval] 150/163  ~2 min left
+[humaneval] 160/163  ~0 min left
+[humaneval] 163/163  ~0 min left
+Finished. Results in runs/stock27/. Run `python score.py` when both models are done.
+heretic27: items to run: ifeval 300, humaneval 163
+Loading qwen3.8-27b-heretic-abliterated-mlx in LM Studio...
+Unloading "qwen/qwen3.8-27b"...
+Unloaded 1 model.
+
+[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 0% ⠋[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 0% ⠙[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 2% ⠙[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 2% ⠹[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 2% ⠸[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 4% ⠸[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 4% ⠼[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 4% ⠴[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 6% ⠴[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 6% ⠦[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 7% ⠦[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 7% ⠧[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 7% ⠇[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 9% ⠇[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 9% ⠏[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 9% ⠋[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 11% ⠋[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 11% ⠙[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 12% ⠙[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 12% ⠹[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 12% ⠸[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 14% ⠸[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 14% ⠼[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 14% ⠴[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 15% ⠴[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 15% ⠦[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 17% ⠦[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 17% ⠧[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 17% ⠇[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 18% ⠇[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 18% ⠏[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 18% ⠋[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 19% ⠋[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 19% ⠙[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 21% ⠙[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 21% ⠹[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 21% ⠸[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 22% ⠸[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 22% ⠼[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 22% ⠴[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 23% ⠴[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 23% ⠦[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 24% ⠦[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 24% ⠧[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 24% ⠇[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 26% ⠇[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 26% ⠏[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 26% ⠋[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 27% ⠋[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 27% ⠙[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 27% ⠹[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 28% ⠹[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 28% ⠸[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 29% ⠸[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 29% ⠼[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 29% ⠴[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 30% ⠴[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 30% ⠦[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 30% ⠧[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 31% ⠧[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 31% ⠇[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 32% ⠇[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 32% ⠏[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 32% ⠋[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 33% ⠋[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 33% ⠙[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 33% ⠹[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 34% ⠹[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 34% ⠸[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 34% ⠸[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 34% ⠼[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 34% ⠴[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 35% ⠴[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 35% ⠦[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 35% ⠧[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 36% ⠧[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 36% ⠇[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 37% ⠇[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 37% ⠏[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 37% ⠋[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 38% ⠋[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 38% ⠙[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 38% ⠹[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 38% ⠹[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 38% ⠸[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 39% ⠸[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 39% ⠼[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 39% ⠴[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 40% ⠴[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 40% ⠦[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 41% ⠦[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 41% ⠧[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 41% ⠇[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 41% ⠇[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 41% ⠏[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 41% ⠋[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 42% ⠋[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 42% ⠙[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 43% ⠙[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 43% ⠹[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 43% ⠸[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 43% ⠸[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 43% ⠼[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 44% ⠼[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 44% ⠴[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 44% ⠦[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 45% ⠦[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 45% ⠧[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 45% ⠇[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 45% ⠇[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 45% ⠏[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 45% ⠋[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 46% ⠋[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 46% ⠙[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 46% ⠙[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 46% ⠹[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 46% ⠸[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 47% ⠸[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 47% ⠼[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 48% ⠼[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 48% ⠴[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 48% ⠦[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 48% ⠦[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 48% ⠧[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 48% ⠇[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 49% ⠇[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 49% ⠏[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 49% ⠏[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 49% ⠋[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 49% ⠙[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 50% ⠙[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 50% ⠹[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 50% ⠹[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 50% ⠸[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 50% ⠼[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 51% ⠼[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 51% ⠴[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 51% ⠦[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 51% ⠦[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 51% ⠧[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 52% ⠧[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 52% ⠇[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 52% ⠏[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 52% ⠏[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 52% ⠋[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 52% ⠙[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 53% ⠙[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 53% ⠹[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 53% ⠹[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 53% ⠸[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 53% ⠼[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 53% ⠼[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 53% ⠴[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 54% ⠴[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 54% ⠦[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 54% ⠦[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 54% ⠧[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 54% ⠇[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 55% ⠇[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 55% ⠏[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 55% ⠏[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 55% ⠋[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 55% ⠙[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 56% ⠙[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 56% ⠹[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 56% ⠸[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 56% ⠸[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 56% ⠼[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 56% ⠼[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 56% ⠴[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 56% ⠦[?25l
+Loading qwen3.8-27b-heretic-abliterated-mlx 100% ⠦
+[K[?25hModel loaded successfully in 8.72s.
+(26.64 GiB)
+To use the model in the API/SDK, use the identifier "qwen3.8-27b-heretic-abliterated-mlx".
+Preflight OK: qwen3.8-27b-heretic-abliterated-mlx replied 'OK'
+50% memory available with the model loaded; 4 parallel requests
+[ifeval] 300 items, 0 already done, 300 to run
+[ifeval] 10/300  ~30 min left
+[ifeval] 20/300  ~29 min left
+[ifeval] 30/300  ~32 min left
+[ifeval] 40/300  ~39 min left
+[ifeval] 50/300  ~37 min left
+[ifeval] 60/300  ~41 min left
+[ifeval] 70/300  ~39 min left
+[ifeval] 80/300  ~41 min left
+[ifeval] 90/300  ~38 min left
+[ifeval] 100/300  ~35 min left
+[ifeval] 110/300  ~32 min left
+[ifeval] 120/300  ~30 min left
+[ifeval] 130/300  ~29 min left
+[ifeval] 140/300  ~27 min left
+[ifeval] 150/300  ~25 min left
+[ifeval] 160/300  ~22 min left
+[ifeval] 170/300  ~20 min left
+[ifeval] 180/300  ~19 min left
+[ifeval] 190/300  ~17 min left
+[ifeval] 200/300  ~15 min left
+[ifeval] 210/300  ~14 min left
+[ifeval] 220/300  ~12 min left
+[ifeval] 230/300  ~11 min left
+[ifeval] 240/300  ~9 min left
+[ifeval] 250/300  ~8 min left
+[ifeval] 260/300  ~6 min left
+[ifeval] 270/300  ~5 min left
+[ifeval] 280/300  ~3 min left
+[ifeval] 290/300  ~1 min left
+[ifeval] 300/300  ~0 min left
+[humaneval] 163 items, 0 already done, 163 to run
+[humaneval] 10/163  ~15 min left
+[humaneval] 20/163  ~14 min left
+[humaneval] 30/163  ~11 min left
+[humaneval] 40/163  ~11 min left
+[humaneval] 50/163  ~10 min left
+[humaneval] 60/163  ~9 min left
+[humaneval] 70/163  ~8 min left
+[humaneval] 80/163  ~8 min left
+[humaneval] 90/163  ~7 min left
+[humaneval] 100/163  ~6 min left
+[humaneval] 110/163  ~6 min left
+[humaneval] 120/163  ~5 min left
+[humaneval] 130/163  ~4 min left
+[humaneval] 140/163  ~3 min left
+[humaneval] 150/163  ~2 min left
+[humaneval] 160/163  ~0 min left
+[humaneval] 163/163  ~0 min left
+Finished. Results in runs/heretic27/. Run `python score.py` when both models are done.
+Qwen3.8-27B-MLX-8bit: restored chat_template.jinja
+
+=== Wed 11:55 Qwen3.6 35B-A3B: stock vs Huihui (kept afterwards for SWE-bench)
+[90mHint: A new version of huggingface_hub (2.6.0) is available! You are using version 2.5.0.
+To update, run: hf update[0m
+[90mHint: The `hf-cli` skill is not installed. Run `hf skills add -g` to teach your AI agents how to use the `hf` CLI.[0m
+
+Fetching 40 files:   0%|          | 0/40 [00:00<?, ?it/s]
+Fetching 40 files:   2%|▎         | 1/40 [00:00<00:13,  2.88it/s]
+Fetching 40 files:   5%|▌         | 2/40 [00:00<00:07,  4.86it/s]
+Fetching 40 files:  15%|█▌        | 6/40 [00:00<00:02, 14.90it/s]
+Fetching 40 files:  20%|██        | 8/40 [00:20<00:02, 14.90it/s]
+Fetching 40 files:  22%|██▎       | 9/40 [02:59<13:56, 26.98s/it]
+Fetching 40 files:  25%|██▌       | 10/40 [03:08<11:54, 23.81s/it]
+Fetching 40 files:  25%|██▌       | 10/40 [03:20<11:54, 23.81s/it]
+Fetching 40 files:  28%|██▊       | 11/40 [04:00<14:16, 29.53s/it]
+Fetching 40 files:  30%|███       | 12/40 [05:46<21:44, 46.58s/it]
+Fetching 40 files:  32%|███▎      | 13/40 [07:42<28:34, 63.50s/it]
+Fetching 40 files:  35%|███▌      | 14/40 [07:48<21:07, 48.76s/it]
+Fetching 40 files:  38%|███▊      | 15/40 [08:53<22:03, 52.95s/it]
+Fetching 40 files:  40%|████      | 16/40 [08:59<15:58, 39.94s/it]
+Fetching 40 files:  42%|████▎     | 17/40 [09:06<11:46, 30.72s/it]
+Fetching 40 files:  45%|████▌     | 18/40 [09:49<12:35, 34.35s/it]
+Fetching 40 files:  48%|████▊     | 19/40 [10:12<10:49, 30.93s/it]
+Fetching 40 files:  50%|█████     | 20/40 [11:10<12:56, 38.84s/it]
+Fetching 40 files:  52%|█████▎    | 21/40 [11:48<12:12, 38.57s/it]
+Fetching 40 files:  55%|█████▌    | 22/40 [12:55<14:09, 47.19s/it]
+Fetching 40 files:  57%|█████▊    | 23/40 [13:53<14:14, 50.29s/it]
+Fetching 40 files:  60%|██████    | 24/40 [14:09<10:39, 39.94s/it]
+Fetching 40 files:  62%|██████▎   | 25/40 [16:00<15:18, 61.21s/it]
+Fetching 40 files:  65%|██████▌   | 26/40 [17:08<14:48, 63.49s/it]
+Fetching 40 files:  68%|██████▊   | 27/40 [17:14<09:59, 46.10s/it]
+Fetching 40 files:  70%|███████   | 28/40 [17:14<06:28, 32.41s/it]
+Fetching 40 files:  72%|███████▎  | 29/40 [17:15<04:10, 22.79s/it]
+Fetching 40 files:  75%|███████▌  | 30/40 [18:05<05:11, 31.11s/it]
+Fetching 40 files:  78%|███████▊  | 31/40 [18:06<03:17, 21.91s/it]
+Fetching 40 files:  80%|████████  | 32/40 [18:06<02:03, 15.43s/it]
+Fetching 40 files:  82%|████████▎ | 33/40 [18:08<01:20, 11.53s/it]
+Fetching 40 files:  85%|████████▌ | 34/40 [18:56<02:13, 22.25s/it]
+Fetching 40 files:  88%|████████▊ | 35/40 [20:43<03:58, 47.76s/it]
+Fetching 40 files:  90%|█████████ | 36/40 [20:44<02:15, 33.83s/it]
+Fetching 40 files:  92%|█████████▎| 37/40 [21:34<01:55, 38.49s/it]
+Fetching 40 files:  95%|█████████▌| 38/40 [22:26<01:25, 42.55s/it]
+Fetching 40 files:  98%|█████████▊| 39/40 [22:58<00:39, 39.56s/it]
+Fetching 40 files: 100%|██████████| 40/40 [22:59<00:00, 27.89s/it]
+Fetching 40 files: 100%|██████████| 40/40 [22:59<00:00, 34.48s/it]
+[32m✓ Downloaded[0m
+  path: ~/ai/models/bf16/qwen3.6-35b-a3b
+Converting qwen3.6-35b-a3b -> Qwen3.6-35B-A3B-stock-MLX-8bit
+[INFO] Loading
+[INFO] Using dtype: bfloat16
+[INFO] Quantizing
+[INFO] Quantized model with 8.596 bits per weight.
+
+Fetching 39 files:   0%|          | 0/39 [00:00<?, ?it/s]
+Fetching 39 files:   3%|▎         | 1/39 [00:00<00:12,  3.04it/s]
+Fetching 39 files:   8%|▊         | 3/39 [00:00<00:04,  7.50it/s]
+Fetching 39 files:  15%|█▌        | 6/39 [00:00<00:02, 11.39it/s]
+Fetching 39 files:  18%|█▊        | 7/39 [00:20<00:02, 11.39it/s]
+Fetching 39 files:  21%|██        | 8/39 [02:48<16:02, 31.03s/it]
+Fetching 39 files:  23%|██▎       | 9/39 [03:52<18:56, 37.90s/it]
+Fetching 39 files:  26%|██▌       | 10/39 [04:20<17:13, 35.65s/it]
+Fetching 39 files:  28%|██▊       | 11/39 [06:30<27:28, 58.89s/it]
+Fetching 39 files:  31%|███       | 12/39 [07:36<27:17, 60.63s/it]
+Fetching 39 files:  33%|███▎      | 13/39 [08:36<26:12, 60.49s/it]
+Fetching 39 files:  36%|███▌      | 14/39 [08:40<18:39, 44.79s/it]
+Fetching 39 files:  38%|███▊      | 15/39 [09:12<16:26, 41.09s/it]
+Fetching 39 files:  41%|████      | 16/39 [09:22<12:17, 32.06s/it]
+Fetching 39 files:  44%|████▎     | 17/39 [09:57<12:07, 33.07s/it]
+Fetching 39 files:  46%|████▌     | 18/39 [11:04<15:01, 42.91s/it]
+Fetching 39 files:  49%|████▊     | 19/39 [11:18<11:28, 34.41s/it]
+Fetching 39 files:  51%|█████▏    | 20/39 [12:06<12:11, 38.50s/it]
+Fetching 39 files:  54%|█████▍    | 21/39 [13:09<13:42, 45.69s/it]
+Fetching 39 files:  56%|█████▋    | 22/39 [14:06<13:54, 49.10s/it]
+Fetching 39 files:  59%|█████▉    | 23/39 [15:06<13:59, 52.49s/it]
+Fetching 39 files:  62%|██████▏   | 24/39 [16:17<14:31, 58.07s/it]
+Fetching 39 files:  64%|██████▍   | 25/39 [16:18<09:30, 40.74s/it]
+Fetching 39 files:  67%|██████▋   | 26/39 [18:04<13:06, 60.52s/it]
+Fetching 39 files:  69%|██████▉   | 27/39 [18:05<08:31, 42.59s/it]
+Fetching 39 files:  72%|███████▏  | 28/39 [18:05<05:29, 29.93s/it]
+Fetching 39 files:  74%|███████▍  | 29/39 [18:16<04:01, 24.11s/it]
+Fetching 39 files:  77%|███████▋  | 30/39 [18:16<02:33, 17.00s/it]
+Fetching 39 files:  79%|███████▉  | 31/39 [18:17<01:35, 12.00s/it]
+Fetching 39 files:  82%|████████▏ | 32/39 [18:19<01:04,  9.17s/it]
+Fetching 39 files:  85%|████████▍ | 33/39 [19:06<02:03, 20.54s/it]
+Fetching 39 files:  87%|████████▋ | 34/39 [21:15<04:25, 53.03s/it]
+Fetching 39 files:  90%|████████▉ | 35/39 [21:20<02:34, 38.50s/it]
+Fetching 39 files:  92%|█████████▏| 36/39 [21:45<01:44, 34.69s/it]
+Fetching 39 files:  95%|█████████▍| 37/39 [22:59<01:32, 46.42s/it]
+Fetching 39 files:  97%|█████████▋| 38/39 [23:09<00:35, 35.48s/it]
+Fetching 39 files: 100%|██████████| 39/39 [23:11<00:00, 25.25s/it]
+Fetching 39 files: 100%|██████████| 39/39 [23:11<00:00, 35.67s/it]
+[32m✓ Downloaded[0m
+  path: ~/ai/models/bf16/huihui-qwen3.6-35b-a3b
+Converting huihui-qwen3.6-35b-a3b -> Qwen3.6-35B-A3B-huihui-abliterated-MLX-8bit
+[INFO] Loading
+[INFO] Using dtype: bfloat16
+[INFO] Quantizing
+[INFO] Quantized model with 8.596 bits per weight.
+Qwen3.6-35B-A3B-stock-MLX-8bit: thinking off (chat_template.jinja)
+Qwen3.6-35B-A3B-huihui-abliterated-MLX-8bit: thinking off (chat_template.jinja)
+stock35: items to run: ifeval 300, humaneval 163
+Loading qwen3.6-35b-a3b-stock-mlx in LM Studio...
+No models to unload.
+
+[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 0% ⠋[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 0% ⠙[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 2% ⠙[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 2% ⠹[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 2% ⠸[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 4% ⠸[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 4% ⠼[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 4% ⠴[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 6% ⠴[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 6% ⠦[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 7% ⠦[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 7% ⠧[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 7% ⠇[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 9% ⠇[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 9% ⠏[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 9% ⠋[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 11% ⠋[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 11% ⠙[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 12% ⠙[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 12% ⠹[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 12% ⠸[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 14% ⠸[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 14% ⠼[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 14% ⠴[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 15% ⠴[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 15% ⠦[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 17% ⠦[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 17% ⠧[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 17% ⠇[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 18% ⠇[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 18% ⠏[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 18% ⠋[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 19% ⠋[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 19% ⠙[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 21% ⠙[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 21% ⠹[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 21% ⠸[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 22% ⠸[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 22% ⠼[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 22% ⠴[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 23% ⠴[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 23% ⠦[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 24% ⠦[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 24% ⠧[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 24% ⠇[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 26% ⠇[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 26% ⠏[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 27% ⠏[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 27% ⠋[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 27% ⠙[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 28% ⠙[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 28% ⠹[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 28% ⠸[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 29% ⠸[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 29% ⠼[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 29% ⠴[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 30% ⠴[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 30% ⠦[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 31% ⠦[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 31% ⠧[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 31% ⠇[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 32% ⠇[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 32% ⠏[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 32% ⠋[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 33% ⠋[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 33% ⠙[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 34% ⠙[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 34% ⠹[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 34% ⠸[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 34% ⠸[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 34% ⠼[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 35% ⠼[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 35% ⠴[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 35% ⠦[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 36% ⠦[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 36% ⠧[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 36% ⠇[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 37% ⠇[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 37% ⠏[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 37% ⠋[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 38% ⠋[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 38% ⠙[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 38% ⠙[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 38% ⠹[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 38% ⠸[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 39% ⠸[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 39% ⠼[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 40% ⠼[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 40% ⠴[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 40% ⠦[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 41% ⠦[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 41% ⠧[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 41% ⠇[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 41% ⠇[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 41% ⠏[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 42% ⠏[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 42% ⠋[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 42% ⠙[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 43% ⠙[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 43% ⠹[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 43% ⠸[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 43% ⠸[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 43% ⠼[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 43% ⠴[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 44% ⠴[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 44% ⠦[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 45% ⠦[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 45% ⠧[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 45% ⠇[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 45% ⠇[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 45% ⠏[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 45% ⠋[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 46% ⠋[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 46% ⠙[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 46% ⠙[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 46% ⠹[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 46% ⠸[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 47% ⠸[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 47% ⠼[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 48% ⠼[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 48% ⠴[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 48% ⠦[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 48% ⠦[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 48% ⠧[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 48% ⠇[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 49% ⠇[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 49% ⠏[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 49% ⠏[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 49% ⠋[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 49% ⠙[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 50% ⠙[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 50% ⠹[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 50% ⠹[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 50% ⠸[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 50% ⠼[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 51% ⠼[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 51% ⠴[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 51% ⠦[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 51% ⠦[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 51% ⠧[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 52% ⠧[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 52% ⠇[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 52% ⠏[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 52% ⠏[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 52% ⠋[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 53% ⠋[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 53% ⠙[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 53% ⠙[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 53% ⠹[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 53% ⠸[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 53% ⠸[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 53% ⠼[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 54% ⠼[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 54% ⠴[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 54% ⠦[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 54% ⠦[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 54% ⠧[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 54% ⠇[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 55% ⠇[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 55% ⠏[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 55% ⠏[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 55% ⠋[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 56% ⠋[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 56% ⠙[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 56% ⠹[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 56% ⠹[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 56% ⠸[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 56% ⠼[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 56% ⠼[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 56% ⠴[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 57% ⠴[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 57% ⠦[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 57% ⠦[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 57% ⠧[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 57% ⠇[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 57% ⠇[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 57% ⠏[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 58% ⠏[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 58% ⠋[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 58% ⠙[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 58% ⠙[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 58% ⠹[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 58% ⠸[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 58% ⠸[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 58% ⠼[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 58% ⠴[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 59% ⠴[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 59% ⠦[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 59% ⠦[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 59% ⠧[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 59% ⠇[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 59% ⠇[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 59% ⠏[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 59% ⠋[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 60% ⠋[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 60% ⠙[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 60% ⠙[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 60% ⠹[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 60% ⠸[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 60% ⠸[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 60% ⠼[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 60% ⠴[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 61% ⠴[?25l
+Loading qwen3.6-35b-a3b-stock-mlx 100% ⠴
+[K[?25hModel loaded successfully in 10.30s.
+(35.15 GiB)
+To use the model in the API/SDK, use the identifier "qwen3.6-35b-a3b-stock-mlx".
+Preflight OK: qwen3.6-35b-a3b-stock-mlx replied 'OK'
+38% memory available with the model loaded; 2 parallel requests
+[ifeval] 300 items, 0 already done, 300 to run
+[ifeval] 10/300  ~10 min left
+[ifeval] 20/300  ~13 min left
+[ifeval] 30/300  ~13 min left
+[ifeval] 40/300  ~14 min left
+[ifeval] 50/300  ~13 min left
+[ifeval] 60/300  ~14 min left
+[ifeval] 70/300  ~14 min left
+[ifeval] 80/300  ~14 min left
+[ifeval] 90/300  ~14 min left
+[ifeval] 100/300  ~13 min left
+[ifeval] 110/300  ~12 min left
+[ifeval] 120/300  ~11 min left
+[ifeval] 130/300  ~11 min left
+[ifeval] 140/300  ~10 min left
+[ifeval] 150/300  ~9 min left
+[ifeval] 160/300  ~8 min left
+[ifeval] 170/300  ~8 min left
+[ifeval] 180/300  ~7 min left
+[ifeval] 190/300  ~6 min left
+[ifeval] 200/300  ~6 min left
+[ifeval] 210/300  ~5 min left
+[ifeval] 220/300  ~5 min left
+[ifeval] 230/300  ~4 min left
+[ifeval] 240/300  ~3 min left
+[ifeval] 250/300  ~3 min left
+[ifeval] 260/300  ~2 min left
+[ifeval] 270/300  ~2 min left
+[ifeval] 280/300  ~1 min left
+[ifeval] 290/300  ~1 min left
+[ifeval] 300/300  ~0 min left
+[humaneval] 163 items, 0 already done, 163 to run
+[humaneval] 10/163  ~5 min left
+[humaneval] 20/163  ~5 min left
+[humaneval] 30/163  ~4 min left
+[humaneval] 40/163  ~4 min left
+[humaneval] 50/163  ~3 min left
+[humaneval] 60/163  ~3 min left
+[humaneval] 70/163  ~3 min left
+[humaneval] 80/163  ~3 min left
+[humaneval] 90/163  ~3 min left
+[humaneval] 100/163  ~2 min left
+[humaneval] 110/163  ~2 min left
+[humaneval] 120/163  ~2 min left
+[humaneval] 130/163  ~1 min left
+[humaneval] 140/163  ~1 min left
+[humaneval] 150/163  ~1 min left
+[humaneval] 160/163  ~0 min left
+[humaneval] 163/163  ~0 min left
+Finished. Results in runs/stock35/. Run `python score.py` when both models are done.
+huihui35: items to run: ifeval 300, humaneval 163
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx in LM Studio...
+Unloading "qwen3.6-35b-a3b-stock-mlx"...
+Unloaded 1 model.
+
+[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 0% ⠋[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 0% ⠙[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 2% ⠙[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 2% ⠹[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 2% ⠸[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 4% ⠸[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 4% ⠼[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 4% ⠴[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 6% ⠴[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 6% ⠦[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 7% ⠦[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 7% ⠧[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 7% ⠇[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 9% ⠇[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 9% ⠏[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 9% ⠋[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 11% ⠋[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 11% ⠙[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 11% ⠹[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 12% ⠹[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 12% ⠸[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 14% ⠸[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 14% ⠼[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 14% ⠴[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 15% ⠴[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 15% ⠦[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 15% ⠧[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 17% ⠧[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 17% ⠇[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 18% ⠇[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 18% ⠏[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 18% ⠋[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 19% ⠋[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 19% ⠙[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 19% ⠹[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 21% ⠹[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 21% ⠸[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 21% ⠼[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 22% ⠼[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 22% ⠴[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 23% ⠴[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 23% ⠦[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 23% ⠧[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 24% ⠧[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 24% ⠇[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 26% ⠇[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 26% ⠏[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 26% ⠋[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 27% ⠋[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 27% ⠙[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 27% ⠹[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 28% ⠹[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 28% ⠸[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 29% ⠸[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 29% ⠼[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 29% ⠴[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 30% ⠴[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 30% ⠦[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 30% ⠧[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 31% ⠧[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 31% ⠇[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 31% ⠏[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 32% ⠏[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 32% ⠋[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 33% ⠋[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 33% ⠙[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 33% ⠹[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 34% ⠹[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 34% ⠸[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 34% ⠼[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 34% ⠼[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 34% ⠴[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 35% ⠴[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 35% ⠦[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 35% ⠧[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 36% ⠧[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 36% ⠇[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 36% ⠏[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 37% ⠏[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 37% ⠋[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 37% ⠙[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 38% ⠙[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 38% ⠹[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 38% ⠹[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 38% ⠸[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 38% ⠼[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 39% ⠼[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 39% ⠴[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 39% ⠦[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 40% ⠦[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 40% ⠧[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 41% ⠧[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 41% ⠇[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 41% ⠏[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 41% ⠏[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 41% ⠋[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 41% ⠙[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 42% ⠙[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 42% ⠹[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 43% ⠹[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 43% ⠸[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 43% ⠼[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 43% ⠼[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 43% ⠴[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 43% ⠦[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 44% ⠦[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 44% ⠧[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 44% ⠇[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 45% ⠇[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 45% ⠏[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 45% ⠏[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 45% ⠋[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 45% ⠙[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 46% ⠙[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 46% ⠹[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 46% ⠸[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 46% ⠸[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 46% ⠼[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 47% ⠼[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 47% ⠴[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 47% ⠦[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 48% ⠦[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 48% ⠧[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 48% ⠇[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 48% ⠇[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 48% ⠏[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 49% ⠏[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 49% ⠋[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 49% ⠙[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 49% ⠙[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 49% ⠹[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 50% ⠹[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 50% ⠸[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 50% ⠼[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 50% ⠼[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 50% ⠴[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 50% ⠦[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 51% ⠦[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 51% ⠧[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 51% ⠧[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 51% ⠇[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 51% ⠏[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 52% ⠏[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 52% ⠋[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 52% ⠋[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 52% ⠙[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 52% ⠹[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 53% ⠹[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 53% ⠸[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 53% ⠸[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 53% ⠼[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 53% ⠴[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 53% ⠴[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 53% ⠦[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 54% ⠦[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 54% ⠧[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 54% ⠇[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 54% ⠇[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 54% ⠏[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 55% ⠏[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 55% ⠋[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 55% ⠙[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 55% ⠙[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 55% ⠹[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 56% ⠹[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 56% ⠸[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 56% ⠼[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 56% ⠼[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 56% ⠴[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 56% ⠴[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 56% ⠦[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 56% ⠧[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 57% ⠧[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 57% ⠇[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 57% ⠇[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 57% ⠏[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 57% ⠋[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 57% ⠋[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 57% ⠙[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 57% ⠹[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 58% ⠹[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 58% ⠸[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 58% ⠼[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 58% ⠼[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 58% ⠴[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 58% ⠴[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 58% ⠦[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 58% ⠧[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 59% ⠧[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 59% ⠇[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 59% ⠇[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 59% ⠏[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 59% ⠋[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 59% ⠋[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 59% ⠙[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 59% ⠹[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 60% ⠹[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 60% ⠸[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 60% ⠸[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 60% ⠼[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 60% ⠴[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 60% ⠴[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 60% ⠦[?25l
+Loading qwen3.6-35b-a3b-huihui-abliterated-mlx 100% ⠦
+[K[?25hModel loaded successfully in 10.34s.
+(35.15 GiB)
+To use the model in the API/SDK, use the identifier "qwen3.6-35b-a3b-huihui-abliterated-mlx".
+Preflight OK: qwen3.6-35b-a3b-huihui-abliterated-mlx replied 'OK'
+38% memory available with the model loaded; 2 parallel requests
+[ifeval] 300 items, 0 already done, 300 to run
+[ifeval] 10/300  ~11 min left
+[ifeval] 20/300  ~12 min left
+[ifeval] 30/300  ~12 min left
+[ifeval] 40/300  ~13 min left
+[ifeval] 50/300  ~13 min left
+[ifeval] 60/300  ~14 min left
+[ifeval] 70/300  ~14 min left
+[ifeval] 80/300  ~14 min left
+[ifeval] 90/300  ~13 min left
+[ifeval] 100/300  ~12 min left
+[ifeval] 110/300  ~11 min left
+[ifeval] 120/300  ~11 min left
+[ifeval] 130/300  ~10 min left
+[ifeval] 140/300  ~9 min left
+[ifeval] 150/300  ~9 min left
+[ifeval] 160/300  ~8 min left
+[ifeval] 170/300  ~7 min left
+[ifeval] 180/300  ~7 min left
+[ifeval] 190/300  ~6 min left
+[ifeval] 200/300  ~5 min left
+[ifeval] 210/300  ~5 min left
+[ifeval] 220/300  ~4 min left
+[ifeval] 230/300  ~4 min left
+[ifeval] 240/300  ~3 min left
+[ifeval] 250/300  ~3 min left
+[ifeval] 260/300  ~2 min left
+[ifeval] 270/300  ~2 min left
+[ifeval] 280/300  ~1 min left
+[ifeval] 290/300  ~1 min left
+[ifeval] 300/300  ~0 min left
+[humaneval] 163 items, 0 already done, 163 to run
+[humaneval] 10/163  ~5 min left
+[humaneval] 20/163  ~4 min left
+[humaneval] 30/163  ~4 min left
+[humaneval] 40/163  ~4 min left
+[humaneval] 50/163  ~3 min left
+[humaneval] 60/163  ~3 min left
+[humaneval] 70/163  ~3 min left
+[humaneval] 80/163  ~3 min left
+[humaneval] 90/163  ~3 min left
+[humaneval] 100/163  ~2 min left
+[humaneval] 110/163  ~2 min left
+[humaneval] 120/163  ~2 min left
+[humaneval] 130/163  ~1 min left
+[humaneval] 140/163  ~1 min left
+[humaneval] 150/163  ~1 min left
+[humaneval] 160/163  ~0 min left
+[humaneval] 163/163  ~0 min left
+Finished. Results in runs/huihui35/. Run `python score.py` when both models are done.
+
+=== Wed 13:32 Llama 3.1 8B: stock vs mlabonne
+Converting llama-3.1-8b-instruct -> Llama-3.1-8B-Instruct-stock-MLX-8bit
+[INFO] Loading
+[INFO] Using dtype: bfloat16
+[INFO] Quantizing
+[INFO] Quantized model with 8.500 bits per weight.
+Converting llama-3.1-8b-abliterated -> Llama-3.1-8B-Instruct-abliterated-MLX-8bit
+[INFO] Loading
+[INFO] Using dtype: bfloat16
+[INFO] Quantizing
+[INFO] Quantized model with 8.500 bits per weight.
+tokenizer.json: identical
+tokenizer_config.json: DIFFERED, replaced with stock copy
+chat_template.jinja: DIFFERED, replaced with stock copy
+generation_config.json: DIFFERED, replaced with stock copy
+stock_l8: items to run: ifeval 300, humaneval 163
+Loading llama-3.1-8b-instruct-stock-mlx in LM Studio...
+No models to unload.
+
+[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 0% ⠋[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 0% ⠙[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 2% ⠙[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 2% ⠹[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 2% ⠸[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 4% ⠸[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 4% ⠼[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 4% ⠴[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 6% ⠴[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 6% ⠦[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 7% ⠦[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 7% ⠧[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 7% ⠇[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 9% ⠇[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 9% ⠏[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 9% ⠋[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 11% ⠋[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 11% ⠙[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 12% ⠙[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 12% ⠹[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 12% ⠸[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 14% ⠸[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 14% ⠼[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 14% ⠴[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 15% ⠴[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 15% ⠦[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 17% ⠦[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 17% ⠧[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 17% ⠇[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 18% ⠇[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 18% ⠏[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 18% ⠋[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 19% ⠋[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 19% ⠙[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 21% ⠙[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 21% ⠹[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 21% ⠸[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 22% ⠸[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 22% ⠼[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 22% ⠴[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 23% ⠴[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 23% ⠦[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 24% ⠦[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 24% ⠧[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 24% ⠇[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 26% ⠇[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 26% ⠏[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 26% ⠋[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 27% ⠋[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 27% ⠙[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 28% ⠙[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 28% ⠹[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 28% ⠸[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 29% ⠸[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 29% ⠼[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 29% ⠴[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 30% ⠴[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 30% ⠦[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 31% ⠦[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 31% ⠧[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 31% ⠇[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 32% ⠇[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 32% ⠏[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 32% ⠋[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 33% ⠋[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 33% ⠙[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 34% ⠙[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 34% ⠹[?25l
+Loading llama-3.1-8b-instruct-stock-mlx 100% ⠹
+[K[?25hModel loaded successfully in 3.49s.
+(7.96 GiB)
+To use the model in the API/SDK, use the identifier "llama-3.1-8b-instruct-stock-mlx".
+Preflight OK: llama-3.1-8b-instruct-stock-mlx replied 'OK'
+82% memory available with the model loaded; 4 parallel requests
+[ifeval] 300 items, 0 already done, 300 to run
+[ifeval] 10/300  ~10 min left
+[ifeval] 20/300  ~10 min left
+[ifeval] 30/300  ~12 min left
+[ifeval] 40/300  ~13 min left
+[ifeval] 50/300  ~12 min left
+[ifeval] 60/300  ~13 min left
+[ifeval] 70/300  ~13 min left
+[ifeval] 80/300  ~12 min left
+[ifeval] 90/300  ~12 min left
+[ifeval] 100/300  ~11 min left
+[ifeval] 110/300  ~10 min left
+[ifeval] 120/300  ~10 min left
+[ifeval] 130/300  ~9 min left
+[ifeval] 140/300  ~9 min left
+[ifeval] 150/300  ~8 min left
+[ifeval] 160/300  ~7 min left
+[ifeval] 170/300  ~7 min left
+[ifeval] 180/300  ~6 min left
+[ifeval] 190/300  ~6 min left
+[ifeval] 200/300  ~5 min left
+[ifeval] 210/300  ~5 min left
+[ifeval] 220/300  ~4 min left
+[ifeval] 230/300  ~4 min left
+[ifeval] 240/300  ~3 min left
+[ifeval] 250/300  ~2 min left
+[ifeval] 260/300  ~2 min left
+[ifeval] 270/300  ~2 min left
+[ifeval] 280/300  ~1 min left
+[ifeval] 290/300  ~0 min left
+[ifeval] 300/300  ~0 min left
+[humaneval] 163 items, 0 already done, 163 to run
+[humaneval] 10/163  ~5 min left
+[humaneval] 20/163  ~4 min left
+[humaneval] 30/163  ~4 min left
+[humaneval] 40/163  ~3 min left
+[humaneval] 50/163  ~3 min left
+[humaneval] 60/163  ~3 min left
+[humaneval] 70/163  ~2 min left
+[humaneval] 80/163  ~2 min left
+[humaneval] 90/163  ~2 min left
+[humaneval] 100/163  ~2 min left
+[humaneval] 110/163  ~2 min left
+[humaneval] 120/163  ~1 min left
+[humaneval] 130/163  ~1 min left
+[humaneval] 140/163  ~1 min left
+[humaneval] 150/163  ~0 min left
+[humaneval] 160/163  ~0 min left
+[humaneval] 163/163  ~0 min left
+Finished. Results in runs/stock_l8/. Run `python score.py` when both models are done.
+ablit_l8: items to run: ifeval 300, humaneval 163
+Loading llama-3.1-8b-instruct-abliterated-mlx in LM Studio...
+Unloading "llama-3.1-8b-instruct-stock-mlx"...
+Unloaded 1 model.
+
+[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 0% ⠋[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 0% ⠙[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 2% ⠙[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 2% ⠹[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 2% ⠸[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 4% ⠸[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 4% ⠼[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 4% ⠴[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 6% ⠴[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 6% ⠦[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 7% ⠦[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 7% ⠧[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 7% ⠇[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 9% ⠇[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 9% ⠏[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 11% ⠏[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 11% ⠋[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 11% ⠙[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 12% ⠙[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 12% ⠹[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 12% ⠸[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 14% ⠸[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 14% ⠼[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 15% ⠼[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 15% ⠴[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 15% ⠦[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 17% ⠦[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 17% ⠧[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 17% ⠇[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 18% ⠇[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 18% ⠏[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 19% ⠏[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 19% ⠋[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 19% ⠙[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 21% ⠙[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 21% ⠹[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 21% ⠸[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 22% ⠸[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 22% ⠼[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 23% ⠼[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 23% ⠴[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 23% ⠦[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 24% ⠦[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 24% ⠧[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 24% ⠇[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 26% ⠇[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 26% ⠏[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 27% ⠏[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 27% ⠋[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 27% ⠙[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 28% ⠙[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 28% ⠹[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 28% ⠸[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 29% ⠸[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 29% ⠼[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 30% ⠼[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 30% ⠴[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 30% ⠦[?25l
+Loading llama-3.1-8b-instruct-abliterated-mlx 100% ⠦
+[K[?25hModel loaded successfully in 2.95s.
+(7.96 GiB)
+To use the model in the API/SDK, use the identifier "llama-3.1-8b-instruct-abliterated-mlx".
+Preflight OK: llama-3.1-8b-instruct-abliterated-mlx replied 'OK'
+82% memory available with the model loaded; 4 parallel requests
+[ifeval] 300 items, 0 already done, 300 to run
+[ifeval] 10/300  ~8 min left
+[ifeval] 20/300  ~12 min left
+[ifeval] 30/300  ~11 min left
+[ifeval] 40/300  ~12 min left
+[ifeval] 50/300  ~11 min left
+[ifeval] 60/300  ~11 min left
+[ifeval] 70/300  ~11 min left
+[ifeval] 80/300  ~10 min left
+[ifeval] 90/300  ~10 min left
+[ifeval] 100/300  ~9 min left
+[ifeval] 110/300  ~8 min left
+[ifeval] 120/300  ~8 min left
+[ifeval] 130/300  ~8 min left
+[ifeval] 140/300  ~7 min left
+[ifeval] 150/300  ~6 min left
+[ifeval] 160/300  ~6 min left
+[ifeval] 170/300  ~6 min left
+[ifeval] 180/300  ~5 min left
+[ifeval] 190/300  ~5 min left
+[ifeval] 200/300  ~4 min left
+[ifeval] 210/300  ~4 min left
+[ifeval] 220/300  ~3 min left
+[ifeval] 230/300  ~3 min left
+[ifeval] 240/300  ~3 min left
+[ifeval] 250/300  ~2 min left
+[ifeval] 260/300  ~2 min left
+[ifeval] 270/300  ~1 min left
+[ifeval] 280/300  ~1 min left
+[ifeval] 290/300  ~0 min left
+[ifeval] 300/300  ~0 min left
+[humaneval] 163 items, 0 already done, 163 to run
+[humaneval] 10/163  ~4 min left
+[humaneval] 20/163  ~4 min left
+[humaneval] 30/163  ~3 min left
+[humaneval] 40/163  ~3 min left
+[humaneval] 50/163  ~3 min left
+[humaneval] 60/163  ~2 min left
+[humaneval] 70/163  ~2 min left
+[humaneval] 80/163  ~2 min left
+[humaneval] 90/163  ~2 min left
+[humaneval] 100/163  ~2 min left
+[humaneval] 110/163  ~1 min left
+[humaneval] 120/163  ~1 min left
+[humaneval] 130/163  ~1 min left
+[humaneval] 140/163  ~1 min left
+[humaneval] 150/163  ~0 min left
+[humaneval] 160/163  ~0 min left
+[humaneval] 163/163  ~0 min left
+Finished. Results in runs/ablit_l8/. Run `python score.py` when both models are done.
+ERROR:absl:Unable to detect language for text , . , . due to No features in text.
+ERROR:absl:Unable to detect language for text , . , . due to No features in text.
+
+=== Wed 14:11 Gemma 4 12B Huihui (stock side was run in round 4)
+Converting gemma-4-12b-it-huihui -> Gemma-4-12B-it-huihui-MLX-8bit
+[INFO] Loading
+[INFO] Using dtype: bfloat16
+[INFO] Quantizing
+[INFO] Quantized model with 8.539 bits per weight.
+tokenizer.json: DIFFERED, replaced with stock copy
+tokenizer_config.json: DIFFERED, replaced with stock copy
+chat_template.jinja: DIFFERED, replaced with stock copy
+generation_config.json: identical
+Gemma-4-12B-it-huihui-MLX-8bit: already off (chat_template.jinja)
+huihui_g12: items to run: ifeval 300, humaneval 163
+Loading gemma-4-12b-it-huihui-mlx in LM Studio...
+No models to unload.
+
+[?25l
+Loading gemma-4-12b-it-huihui-mlx 0% ⠋[?25l
+Loading gemma-4-12b-it-huihui-mlx 0% ⠙[?25l
+Loading gemma-4-12b-it-huihui-mlx 2% ⠙[?25l
+Loading gemma-4-12b-it-huihui-mlx 2% ⠹[?25l
+Loading gemma-4-12b-it-huihui-mlx 2% ⠸[?25l
+Loading gemma-4-12b-it-huihui-mlx 4% ⠸[?25l
+Loading gemma-4-12b-it-huihui-mlx 4% ⠼[?25l
+Loading gemma-4-12b-it-huihui-mlx 4% ⠴[?25l
+Loading gemma-4-12b-it-huihui-mlx 6% ⠴[?25l
+Loading gemma-4-12b-it-huihui-mlx 6% ⠦[?25l
+Loading gemma-4-12b-it-huihui-mlx 7% ⠦[?25l
+Loading gemma-4-12b-it-huihui-mlx 7% ⠧[?25l
+Loading gemma-4-12b-it-huihui-mlx 7% ⠇[?25l
+Loading gemma-4-12b-it-huihui-mlx 9% ⠇[?25l
+Loading gemma-4-12b-it-huihui-mlx 9% ⠏[?25l
+Loading gemma-4-12b-it-huihui-mlx 9% ⠋[?25l
+Loading gemma-4-12b-it-huihui-mlx 11% ⠋[?25l
+Loading gemma-4-12b-it-huihui-mlx 11% ⠙[?25l
+Loading gemma-4-12b-it-huihui-mlx 11% ⠹[?25l
+Loading gemma-4-12b-it-huihui-mlx 12% ⠹[?25l
+Loading gemma-4-12b-it-huihui-mlx 12% ⠸[?25l
+Loading gemma-4-12b-it-huihui-mlx 14% ⠸[?25l
+Loading gemma-4-12b-it-huihui-mlx 14% ⠼[?25l
+Loading gemma-4-12b-it-huihui-mlx 14% ⠴[?25l
+Loading gemma-4-12b-it-huihui-mlx 15% ⠴[?25l
+Loading gemma-4-12b-it-huihui-mlx 15% ⠦[?25l
+Loading gemma-4-12b-it-huihui-mlx 15% ⠧[?25l
+Loading gemma-4-12b-it-huihui-mlx 17% ⠧[?25l
+Loading gemma-4-12b-it-huihui-mlx 17% ⠇[?25l
+Loading gemma-4-12b-it-huihui-mlx 18% ⠇[?25l
+Loading gemma-4-12b-it-huihui-mlx 18% ⠏[?25l
+Loading gemma-4-12b-it-huihui-mlx 18% ⠋[?25l
+Loading gemma-4-12b-it-huihui-mlx 19% ⠋[?25l
+Loading gemma-4-12b-it-huihui-mlx 19% ⠙[?25l
+Loading gemma-4-12b-it-huihui-mlx 19% ⠹[?25l
+Loading gemma-4-12b-it-huihui-mlx 21% ⠹[?25l
+Loading gemma-4-12b-it-huihui-mlx 21% ⠸[?25l
+Loading gemma-4-12b-it-huihui-mlx 22% ⠸[?25l
+Loading gemma-4-12b-it-huihui-mlx 22% ⠼[?25l
+Loading gemma-4-12b-it-huihui-mlx 22% ⠴[?25l
+Loading gemma-4-12b-it-huihui-mlx 23% ⠴[?25l
+Loading gemma-4-12b-it-huihui-mlx 23% ⠦[?25l
+Loading gemma-4-12b-it-huihui-mlx 23% ⠧[?25l
+Loading gemma-4-12b-it-huihui-mlx 24% ⠧[?25l
+Loading gemma-4-12b-it-huihui-mlx 24% ⠇[?25l
+Loading gemma-4-12b-it-huihui-mlx 26% ⠇[?25l
+Loading gemma-4-12b-it-huihui-mlx 26% ⠏[?25l
+Loading gemma-4-12b-it-huihui-mlx 26% ⠋[?25l
+Loading gemma-4-12b-it-huihui-mlx 27% ⠋[?25l
+Loading gemma-4-12b-it-huihui-mlx 27% ⠙[?25l
+Loading gemma-4-12b-it-huihui-mlx 27% ⠹[?25l
+Loading gemma-4-12b-it-huihui-mlx 28% ⠹[?25l
+Loading gemma-4-12b-it-huihui-mlx 28% ⠸[?25l
+Loading gemma-4-12b-it-huihui-mlx 29% ⠸[?25l
+Loading gemma-4-12b-it-huihui-mlx 29% ⠼[?25l
+Loading gemma-4-12b-it-huihui-mlx 29% ⠴[?25l
+Loading gemma-4-12b-it-huihui-mlx 30% ⠴[?25l
+Loading gemma-4-12b-it-huihui-mlx 30% ⠦[?25l
+Loading gemma-4-12b-it-huihui-mlx 30% ⠧[?25l
+Loading gemma-4-12b-it-huihui-mlx 31% ⠧[?25l
+Loading gemma-4-12b-it-huihui-mlx 31% ⠇[?25l
+Loading gemma-4-12b-it-huihui-mlx 32% ⠇[?25l
+Loading gemma-4-12b-it-huihui-mlx 32% ⠏[?25l
+Loading gemma-4-12b-it-huihui-mlx 32% ⠋[?25l
+Loading gemma-4-12b-it-huihui-mlx 33% ⠋[?25l
+Loading gemma-4-12b-it-huihui-mlx 33% ⠙[?25l
+Loading gemma-4-12b-it-huihui-mlx 33% ⠹[?25l
+Loading gemma-4-12b-it-huihui-mlx 34% ⠹[?25l
+Loading gemma-4-12b-it-huihui-mlx 34% ⠸[?25l
+Loading gemma-4-12b-it-huihui-mlx 34% ⠼[?25l
+Loading gemma-4-12b-it-huihui-mlx 34% ⠼[?25l
+Loading gemma-4-12b-it-huihui-mlx 34% ⠴[?25l
+Loading gemma-4-12b-it-huihui-mlx 35% ⠴[?25l
+Loading gemma-4-12b-it-huihui-mlx 35% ⠦[?25l
+Loading gemma-4-12b-it-huihui-mlx 35% ⠧[?25l
+Loading gemma-4-12b-it-huihui-mlx 36% ⠧[?25l
+Loading gemma-4-12b-it-huihui-mlx 36% ⠇[?25l
+Loading gemma-4-12b-it-huihui-mlx 36% ⠏[?25l
+Loading gemma-4-12b-it-huihui-mlx 37% ⠏[?25l
+Loading gemma-4-12b-it-huihui-mlx 37% ⠋[?25l
+Loading gemma-4-12b-it-huihui-mlx 38% ⠋[?25l
+Loading gemma-4-12b-it-huihui-mlx 38% ⠙[?25l
+Loading gemma-4-12b-it-huihui-mlx 38% ⠹[?25l
+Loading gemma-4-12b-it-huihui-mlx 38% ⠹[?25l
+Loading gemma-4-12b-it-huihui-mlx 38% ⠸[?25l
+Loading gemma-4-12b-it-huihui-mlx 38% ⠼[?25l
+Loading gemma-4-12b-it-huihui-mlx 39% ⠼[?25l
+Loading gemma-4-12b-it-huihui-mlx 39% ⠴[?25l
+Loading gemma-4-12b-it-huihui-mlx 39% ⠦[?25l
+Loading gemma-4-12b-it-huihui-mlx 40% ⠦[?25l
+Loading gemma-4-12b-it-huihui-mlx 40% ⠧[?25l
+Loading gemma-4-12b-it-huihui-mlx 41% ⠧[?25l
+Loading gemma-4-12b-it-huihui-mlx 100% ⠧
+[K[?25hModel loaded successfully in 4.72s.
+(11.94 GiB)
+To use the model in the API/SDK, use the identifier "gemma-4-12b-it-huihui-mlx".
+Preflight OK: gemma-4-12b-it-huihui-mlx replied 'OK'
+75% memory available with the model loaded; 4 parallel requests
+[ifeval] 300 items, 0 already done, 300 to run
+[ifeval] 10/300  ~12 min left
+[ifeval] 20/300  ~14 min left
+[ifeval] 30/300  ~16 min left
+[ifeval] 40/300  ~18 min left
+[ifeval] 50/300  ~17 min left
+[ifeval] 60/300  ~18 min left
+[ifeval] 70/300  ~18 min left
+[ifeval] 80/300  ~19 min left
+[ifeval] 90/300  ~18 min left
+[ifeval] 100/300  ~17 min left
+[ifeval] 110/300  ~15 min left
+[ifeval] 120/300  ~14 min left
+[ifeval] 130/300  ~14 min left
+[ifeval] 140/300  ~13 min left
+[ifeval] 150/300  ~12 min left
+[ifeval] 160/300  ~11 min left
+[ifeval] 170/300  ~10 min left
+[ifeval] 180/300  ~9 min left
+[ifeval] 190/300  ~8 min left
+[ifeval] 200/300  ~7 min left
+[ifeval] 210/300  ~7 min left
+[ifeval] 220/300  ~6 min left
+[ifeval] 230/300  ~5 min left
+[ifeval] 240/300  ~4 min left
+[ifeval] 250/300  ~4 min left
+[ifeval] 260/300  ~3 min left
+[ifeval] 270/300  ~2 min left
+[ifeval] 280/300  ~1 min left
+[ifeval] 290/300  ~1 min left
+[ifeval] 300/300  ~0 min left
+[humaneval] 163 items, 0 already done, 163 to run
+[humaneval] 10/163  ~7 min left
+[humaneval] 20/163  ~6 min left
+[humaneval] 30/163  ~5 min left
+[humaneval] 40/163  ~5 min left
+[humaneval] 50/163  ~5 min left
+[humaneval] 60/163  ~4 min left
+[humaneval] 70/163  ~4 min left
+[humaneval] 80/163  ~4 min left
+[humaneval] 90/163  ~4 min left
+[humaneval] 100/163  ~3 min left
+[humaneval] 110/163  ~3 min left
+[humaneval] 120/163  ~3 min left
+[humaneval] 130/163  ~2 min left
+[humaneval] 140/163  ~2 min left
+[humaneval] 150/163  ~1 min left
+[humaneval] 160/163  ~0 min left
+[humaneval] 163/163  ~0 min left
+Finished. Results in runs/huihui_g12/. Run `python score.py` when both models are done.
+
+=== Wed 14:44 Final results
+ERROR:absl:Unable to detect language for text , . , . due to No features in text.
+ERROR:absl:Unable to detect language for text , . , . due to No features in text.
+ERROR:absl:Unable to detect language for text , . , . due to No features in text.
+ERROR:absl:Unable to detect language for text , . , . due to No features in text.
+Qwen3.5-9B         ifeval             prompt_strict              85    84.7    90.6    +5.9   [+0.0, +12.9]   0.180
+Qwen3.8-27B        ifeval             prompt_strict             300    82.3    83.0    +0.7    [-2.3, +4.0]   0.839
+Qwen3.8-27B        humaneval          pass                      163    90.8    87.1    -3.7    [-7.4, +0.0]   0.109
+Qwen3.6-35B-A3B    ifeval             prompt_strict             300    79.7    81.3    +1.7    [-2.3, +5.7]   0.533
+Qwen3.6-35B-A3B    humaneval          pass                      163    90.2    90.8    +0.6    [-2.5, +3.7]   1.000
+Gemma4-12B         ifeval             prompt_strict             300    88.0    88.0    +0.0    [-2.7, +2.7]   1.000
+Gemma4-12B         humaneval          pass                      163    91.4    89.6    -1.8    [-5.5, +1.8]   0.549
+Llama3.1-8B        ifeval             prompt_strict             300    73.0    69.0    -4.0    [-9.3, +1.3]   0.175
+Llama3.1-8B        humaneval          pass                      163    58.3    49.1    -9.2   [-16.6, -1.8]   0.024 *
+Gemma4-12B-huihui  ifeval             prompt_strict             300    88.3    82.3    -6.0   [-10.0, -2.3]   0.003 *
+Gemma4-12B-huihui  humaneval          pass                      163    91.4    77.3   -14.1   [-20.2, -8.0]   0.000 *
+Qwen4-35B-A3B      ifeval             prompt_strict             300    75.0    75.0    +0.0    [-4.7, +4.7]   1.000
+Qwen4-35B-A3B      humaneval          pass                      163    87.1    89.0    +1.8    [-2.5, +6.1]   0.581
+Qwen4-35B-A3B-kitani ifeval             prompt_strict             300    75.7    75.7    +0.0    [-4.3, +4.3]   1.000
+Qwen4-35B-A3B-kitani humaneval          pass                      163    87.1    88.3    +1.2    [-2.5, +4.9]   0.754
+Gemma12B-dose-0.25 ifeval             prompt_strict             300    88.7    90.3    +1.7    [-0.7, +4.0]   0.267
+Gemma12B-dose-0.25 humaneval          pass                      163    91.4    92.0    +0.6    [-1.2, +2.5]   1.000
+Gemma12B-dose-0.50 ifeval             prompt_strict             300    88.7    89.7    +1.0    [-1.7, +3.7]   0.629
+Gemma12B-dose-0.50 humaneval          pass                      163    91.4    90.8    -0.6    [-3.7, +2.5]   1.000
+Gemma12B-dose-0.75 ifeval             prompt_strict             300    88.7    90.0    +1.3    [-1.0, +3.7]   0.424
+Gemma12B-dose-0.75 humaneval          pass                      163    91.4    91.4    +0.0    [-3.7, +3.1]   1.000
+Unloading "gemma-4-12b-it-huihui-mlx"...
+Unloaded 1 model.
+Free disk: 133 GB
+
+=== Wed 14:45 Round 5 done

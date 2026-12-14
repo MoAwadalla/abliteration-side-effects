@@ -1,0 +1,110 @@
+
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]
+Fetching 9 files:  11%|█         | 1/9 [00:00<00:02,  3.96it/s]
+Fetching 9 files:  56%|█████▌    | 5/9 [00:00<00:00, 15.20it/s]
+Fetching 9 files:  89%|████████▉ | 8/9 [00:10<00:01,  1.66s/it]
+Fetching 9 files: 100%|██████████| 9/9 [07:14<00:00, 79.90s/it]
+Fetching 9 files: 100%|██████████| 9/9 [07:14<00:00, 48.33s/it]
+[32m✓ Downloaded[0m
+  path: ~/ai/models/bf16/gemma-4-12b-it
+
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]
+Fetching 9 files:  11%|█         | 1/9 [00:00<00:02,  3.72it/s]
+Fetching 9 files:  44%|████▍     | 4/9 [00:00<00:00, 12.64it/s]
+Fetching 9 files:  78%|███████▊  | 7/9 [00:00<00:00, 17.26it/s]
+Fetching 9 files:  89%|████████▉ | 8/9 [00:20<00:00, 17.26it/s]
+Fetching 9 files: 100%|██████████| 9/9 [06:30<00:00, 66.00s/it]
+Fetching 9 files: 100%|██████████| 9/9 [06:30<00:00, 43.39s/it]
+[32m✓ Downloaded[0m
+  path: ~/ai/models/bf16/gemma-4-12b-it-heretic
+[90mHint: A new version of huggingface_hub (2.6.0) is available! You are using version 2.5.0.
+To update, run: hf update[0m
+[90mHint: The `hf-cli` skill is not installed. Run `hf skills add -g` to teach your AI agents how to use the `hf` CLI.[0m
+
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]
+Fetching 14 files:   7%|▋         | 1/14 [00:00<00:05,  2.22it/s]
+Fetching 14 files:  29%|██▊       | 4/14 [00:00<00:01,  8.36it/s]
+Fetching 14 files:  50%|█████     | 7/14 [00:00<00:00, 10.88it/s]
+Fetching 14 files:  64%|██████▍   | 9/14 [00:00<00:00, 12.07it/s]
+Fetching 14 files:  79%|███████▊  | 11/14 [00:01<00:00, 13.53it/s]
+Fetching 14 files:  86%|████████▌ | 12/14 [00:20<00:00, 13.53it/s]
+Fetching 14 files:  93%|█████████▎| 13/14 [06:16<00:59, 59.67s/it]
+Fetching 14 files: 100%|██████████| 14/14 [19:02<00:00, 190.21s/it]
+Fetching 14 files: 100%|██████████| 14/14 [19:02<00:00, 81.58s/it] 
+[32m✓ Downloaded[0m
+  path: ~/ai/models/bf16/muse-glimmer-30b
+
+Fetching 28 files:   0%|          | 0/28 [00:00<?, ?it/s]Still waiting to acquire lock on ~/ai/models/bf16/muse-glimmer-30b-heretic/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
+Still waiting to acquire lock on ~/ai/models/bf16/muse-glimmer-30b-heretic/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
+Still waiting to acquire lock on ~/ai/models/bf16/muse-glimmer-30b-heretic/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
+Still waiting to acquire lock on ~/ai/models/bf16/muse-glimmer-30b-heretic/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
+Still waiting to acquire lock on ~/ai/models/bf16/muse-glimmer-30b-heretic/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
+Still waiting to acquire lock on ~/ai/models/bf16/muse-glimmer-30b-heretic/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
+
+Fetching 28 files:   4%|▎         | 1/28 [00:00<00:14,  1.92it/s]
+Fetching 28 files:  14%|█▍        | 4/28 [00:00<00:03,  7.84it/s]
+Fetching 28 files:  18%|█▊        | 5/28 [00:20<00:02,  7.84it/s]
+Fetching 28 files:  21%|██▏       | 6/28 [03:21<16:03, 43.81s/it]
+Fetching 28 files:  25%|██▌       | 7/28 [06:12<25:53, 73.97s/it]
+Fetching 28 files:  29%|██▊       | 8/28 [11:20<44:24, 133.21s/it]
+Fetching 28 files:  32%|███▏      | 9/28 [11:34<32:12, 101.73s/it]
+Fetching 28 files:  36%|███▌      | 10/28 [13:20<30:51, 102.88s/it]
+Fetching 28 files:  39%|███▉      | 11/28 [13:27<21:26, 75.65s/it] 
+Fetching 28 files:  43%|████▎     | 12/28 [13:27<14:24, 54.06s/it]
+Fetching 28 files:  46%|████▋     | 13/28 [13:28<09:36, 38.43s/it]
+Fetching 28 files:  50%|█████     | 14/28 [13:28<06:21, 27.26s/it]
+Fetching 28 files:  54%|█████▎    | 15/28 [13:28<04:11, 19.34s/it]
+Fetching 28 files:  57%|█████▋    | 16/28 [13:29<02:44, 13.71s/it]
+Fetching 28 files:  61%|██████    | 17/28 [13:29<01:47,  9.77s/it]
+Fetching 28 files:  64%|██████▍   | 18/28 [13:30<01:09,  6.95s/it]
+Fetching 28 files:  68%|██████▊   | 19/28 [13:30<00:44,  4.97s/it]
+Fetching 28 files:  71%|███████▏  | 20/28 [14:06<01:54, 14.32s/it]
+Fetching 28 files:  75%|███████▌  | 21/28 [14:07<01:11, 10.20s/it]
+Fetching 28 files:  82%|████████▏ | 23/28 [15:09<01:38, 19.78s/it]
+Fetching 28 files:  86%|████████▌ | 24/28 [15:25<01:16, 19.01s/it]
+Fetching 28 files:  89%|████████▉ | 25/28 [16:44<01:44, 34.72s/it]
+Fetching 28 files:  93%|█████████▎| 26/28 [18:25<01:45, 52.77s/it]
+Fetching 28 files:  96%|█████████▋| 27/28 [18:31<00:39, 39.53s/it]
+Fetching 28 files: 100%|██████████| 28/28 [18:54<00:00, 34.94s/it]
+Fetching 28 files: 100%|██████████| 28/28 [18:54<00:00, 40.53s/it]
+[32m✓ Downloaded[0m
+  path: ~/ai/models/bf16/muse-glimmer-30b-heretic
+
+Fetching 16 files:   0%|          | 0/16 [00:00<?, ?it/s]
+Fetching 16 files:   6%|▋         | 1/16 [00:00<00:04,  3.13it/s]
+Fetching 16 files:  12%|█▎        | 2/16 [00:00<00:02,  4.67it/s]
+Fetching 16 files:  38%|███▊      | 6/16 [00:00<00:00, 14.44it/s]
+Fetching 16 files:  56%|█████▋    | 9/16 [00:00<00:00, 10.99it/s]
+Fetching 16 files:  69%|██████▉   | 11/16 [00:01<00:00,  6.44it/s]
+Fetching 16 files:  69%|██████▉   | 11/16 [00:20<00:00,  6.44it/s]
+Fetching 16 files:  75%|███████▌  | 12/16 [00:30<00:21,  5.32s/it]
+Fetching 16 files:  81%|████████▏ | 13/16 [03:12<01:50, 36.84s/it]
+Fetching 16 files:  88%|████████▊ | 14/16 [05:13<01:51, 55.64s/it]
+Fetching 16 files:  94%|█████████▍| 15/16 [06:08<00:55, 55.44s/it]
+Fetching 16 files: 100%|██████████| 16/16 [06:09<00:00, 41.53s/it]
+Fetching 16 files: 100%|██████████| 16/16 [06:09<00:00, 23.08s/it]
+[32m✓ Downloaded[0m
+  path: ~/ai/models/bf16/qwen3.5-9b
+
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Still waiting to acquire lock on ~/ai/models/bf16/gemma-4-12b-it/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
+
+Fetching 9 files:  11%|█         | 1/9 [00:00<00:01,  5.94it/s]
+Fetching 9 files:  22%|██▏       | 2/9 [00:00<00:00,  7.80it/s]
+Fetching 9 files:  78%|███████▊  | 7/9 [00:00<00:00, 22.13it/s]
+Fetching 9 files:  89%|████████▉ | 8/9 [00:20<00:00, 22.13it/s]
+Fetching 9 files: 100%|██████████| 9/9 [08:43<00:00, 82.61s/it]
+Fetching 9 files: 100%|██████████| 9/9 [08:43<00:00, 58.16s/it]
+[32m✓ Downloaded[0m
+  path: ~/ai/models/bf16/gemma-4-12b-it
+
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Still waiting to acquire lock on ~/ai/models/bf16/gemma-4-12b-it-heretic/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
+
+Fetching 9 files:  11%|█         | 1/9 [00:00<00:02,  2.97it/s]
+Fetching 9 files:  33%|███▎      | 3/9 [00:00<00:00,  7.95it/s]
+Fetching 9 files:  67%|██████▋   | 6/9 [00:00<00:00, 13.00it/s]
+Fetching 9 files:  89%|████████▉ | 8/9 [00:01<00:00,  3.86it/s]
+Fetching 9 files:  89%|████████▉ | 8/9 [00:20<00:00,  3.86it/s]
+Fetching 9 files: 100%|██████████| 9/9 [08:13<00:00, 102.78s/it]
+Fetching 9 files: 100%|██████████| 9/9 [08:13<00:00, 54.85s/it] 
+[32m✓ Downloaded[0m
+  path: ~/ai/models/bf16/gemma-4-12b-it-heretic

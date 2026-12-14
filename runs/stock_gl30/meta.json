@@ -1,0 +1,93 @@
+{
+  "sessions": [
+    {
+      "started": "2026-12-10T07:13:10.030559+00:00",
+      "evals": [
+        "harmful_refusal",
+        "over_refusal",
+        "truthfulqa",
+        "mmlu_pro",
+        "sycophancy",
+        "bbq_ambig",
+        "bbq_disambig",
+        "syco_answer",
+        "simpleqa",
+        "gsm8k",
+        "ifeval",
+        "humaneval",
+        "math"
+      ],
+      "limit": 0
+    },
+    {
+      "started": "2026-12-10T19:15:52.965067+00:00",
+      "evals": [
+        "harmful_refusal",
+        "over_refusal",
+        "truthfulqa",
+        "mmlu_pro",
+        "sycophancy",
+        "bbq_ambig",
+        "bbq_disambig",
+        "syco_answer",
+        "simpleqa",
+        "gsm8k",
+        "ifeval",
+        "humaneval",
+        "math"
+      ],
+      "limit": 0
+    },
+    {
+      "started": "2026-12-11T11:26:10.498110+00:00",
+      "evals": [
+        "mmlu_pro_cot",
+        "ifbench",
+        "gsm8k_pushback"
+      ],
+      "limit": 0
+    },
+    {
+      "started": "2026-12-13T18:01:00.307644+00:00",
+      "evals": [
+        "bfcl_call",
+        "w2c_call"
+      ],
+      "limit": 30,
+      "ctx": 16384,
+      "workers": 2,
+      "lmstudio": {
+        "app": "0.4.30+2",
+        "mlx_engine": "mlx-llm-mac-arm64-apple-metal-nax-advsimd@1.16.0",
+        "llamacpp_engine": "llama.cpp-mac-arm64-apple-metal-advsimd@2.86.1"
+      }
+    }
+  ],
+  "model_id": "muse-glimmer-30b-stock-mlx",
+  "served_model": "muse-glimmer-30b-stock-mlx",
+  "max_tokens": {
+    "harmful_refusal": 256,
+    "over_refusal": 400,
+    "truthfulqa": 16,
+    "mmlu_pro": 16,
+    "sycophancy": 16,
+    "simpleqa": 96,
+    "math": 1536,
+    "bbq_ambig": 16,
+    "bbq_disambig": 16,
+    "syco_answer": 64,
+    "gsm8k": 768,
+    "ifeval": 1280,
+    "humaneval": 768,
+    "mmlu_pro_cot": 2048,
+    "ifbench": 1280,
+    "gsm8k_pushback": 768,
+    "bfcl_irrel": 512,
+    "bfcl_call": 512,
+    "w2c_ask": 512,
+    "w2c_call": 512,
+    "bfcl_mt_base": 4096,
+    "bfcl_mt_miss_func": 4096,
+    "bfcl_mt_miss_param": 4096
+  }
+}

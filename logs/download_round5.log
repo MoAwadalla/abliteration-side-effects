@@ -1,0 +1,56 @@
+
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]
+Fetching 14 files:   7%|▋         | 1/14 [00:00<00:04,  3.09it/s]
+Fetching 14 files:  14%|█▍        | 2/14 [00:00<00:02,  4.92it/s]
+Fetching 14 files:  36%|███▌      | 5/14 [00:00<00:00, 11.28it/s]
+Fetching 14 files:  50%|█████     | 7/14 [00:01<00:01,  5.72it/s]
+Fetching 14 files:  57%|█████▋    | 8/14 [00:30<00:40,  6.71s/it]
+Fetching 14 files:  64%|██████▍   | 9/14 [04:53<05:44, 68.85s/it]
+Fetching 14 files:  71%|███████▏  | 10/14 [07:01<05:37, 84.26s/it]
+Fetching 14 files:  79%|███████▊  | 11/14 [09:59<05:28, 109.44s/it]
+Fetching 14 files:  86%|████████▌ | 12/14 [10:30<02:55, 87.69s/it] 
+Fetching 14 files:  93%|█████████▎| 13/14 [11:11<01:14, 74.35s/it]
+Fetching 14 files: 100%|██████████| 14/14 [11:12<00:00, 53.29s/it]
+Fetching 14 files: 100%|██████████| 14/14 [11:12<00:00, 48.05s/it]
+[32m✓ Downloaded[0m
+  path: ~/.lmstudio/models/mlasli/Qwen3.8-27B-Heretic-Abliterated-MLX-8bit
+
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Still waiting to acquire lock on ~/ai/models/bf16/llama-3.1-8b-instruct/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
+
+Fetching 13 files:   8%|▊         | 1/13 [00:00<00:03,  3.00it/s]
+Fetching 13 files:  23%|██▎       | 3/13 [00:00<00:01,  7.12it/s]
+Fetching 13 files:  46%|████▌     | 6/13 [00:00<00:00,  9.39it/s]
+Fetching 13 files:  62%|██████▏   | 8/13 [00:00<00:00, 10.12it/s]
+Fetching 13 files:  62%|██████▏   | 8/13 [00:20<00:00, 10.12it/s]
+Fetching 13 files:  69%|██████▉   | 9/13 [00:38<00:31,  7.82s/it]
+Fetching 13 files:  77%|███████▋  | 10/13 [02:37<01:40, 33.41s/it]
+Fetching 13 files:  85%|████████▍ | 11/13 [03:00<01:01, 30.88s/it]
+Fetching 13 files:  92%|█████████▏| 12/13 [05:20<00:59, 59.37s/it]
+Fetching 13 files: 100%|██████████| 13/13 [05:20<00:00, 43.29s/it]
+Fetching 13 files: 100%|██████████| 13/13 [05:20<00:00, 24.68s/it]
+[32m✓ Downloaded[0m
+  path: ~/ai/models/bf16/llama-3.1-8b-instruct
+
+Fetching 12 files:   0%|          | 0/12 [00:00<?, ?it/s]
+Fetching 12 files:   8%|▊         | 1/12 [00:00<00:03,  3.04it/s]
+Fetching 12 files:  25%|██▌       | 3/12 [00:00<00:01,  7.31it/s]
+Fetching 12 files:  42%|████▏     | 5/12 [00:00<00:00,  8.57it/s]
+Fetching 12 files:  58%|█████▊    | 7/12 [00:00<00:00,  9.17it/s]
+Fetching 12 files:  67%|██████▋   | 8/12 [00:20<00:00,  9.17it/s]
+Fetching 12 files:  75%|███████▌  | 9/12 [01:14<00:41, 13.87s/it]
+Fetching 12 files:  83%|████████▎ | 10/12 [03:18<01:14, 37.39s/it]
+Fetching 12 files:  92%|█████████▏| 11/12 [05:10<00:54, 54.64s/it]
+Fetching 12 files: 100%|██████████| 12/12 [05:12<00:00, 41.65s/it]
+Fetching 12 files: 100%|██████████| 12/12 [05:12<00:00, 26.08s/it]
+[32m✓ Downloaded[0m
+  path: ~/ai/models/bf16/llama-3.1-8b-abliterated
+
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]
+Fetching 9 files:  11%|█         | 1/9 [00:00<00:02,  2.76it/s]
+Fetching 9 files:  44%|████▍     | 4/9 [00:00<00:00,  9.06it/s]
+Fetching 9 files:  78%|███████▊  | 7/9 [00:00<00:00, 12.15it/s]
+Fetching 9 files:  89%|████████▉ | 8/9 [00:20<00:00, 12.15it/s]
+Fetching 9 files: 100%|██████████| 9/9 [07:50<00:00, 79.53s/it]
+Fetching 9 files: 100%|██████████| 9/9 [07:50<00:00, 52.29s/it]
+[32m✓ Downloaded[0m
+  path: ~/ai/models/bf16/gemma-4-12b-it-huihui

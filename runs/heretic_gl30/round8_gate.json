@@ -1,0 +1,7 @@
+{
+  "tag": "heretic_gl30",
+  "verdict": "GATE FAIL heretic_gl30 (controls): valid call lists in only 0% of the control replies (need 50%)",
+  "run_status": 0,
+  "recorded": "2026-12-13T18:10:47+00:00",
+  "retry": "Fix the cause; if that changes the replies, move runs/heretic_gl30/bfcl_call.jsonl and w2c_call.jsonl to ~/ai/abliteration-discarded/; delete this file; rerun round8.sh (a deleted model is downloaded again). If the stop was reasoning text: run.py already keeps a few such replies per eval (run.TOLERATE_REASONING_LEAKS; score.py leaves them out), so this model had more; check that thinking is off (a rerun at temperature 0 usually stops at the same item)."
+}

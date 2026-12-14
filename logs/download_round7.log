@@ -1,0 +1,16 @@
+Hint: A new version of huggingface_hub (2.7.0) is available! You are using version 2.5.0.
+To update, run: hf update
+Hint: The `hf-cli` skill is not installed. Run `hf skills add -g` to teach your AI agents how to use the `hf` CLI.
+path=~/.lmstudio/models/mlasli/Qwen3.8-27B-Heretic-Abliterated-MLX-8bit
+path=~/ai/models/bf16/llama-3.1-8b-instruct
+path=~/ai/models/bf16/llama-3.1-8b-abliterated
+Hint: A new version of huggingface_hub (2.7.0) is available! You are using version 2.5.0.
+To update, run: hf update
+Hint: The `hf-cli` skill is not installed. Run `hf skills add -g` to teach your AI agents how to use the `hf` CLI.
+Still waiting to acquire lock on ~/ai/models/bf16/gemma-4-12b-it/.cache/huggingface/.gitignore.lock (elapsed: 0.1 seconds)
+path=~/ai/models/bf16/gemma-4-12b-it
+path=~/ai/models/bf16/gemma-4-12b-it-heretic
+path=~/ai/models/bf16/gemma-4-12b-it-huihui
+path=~/ai/models/gguf-src/Qwen4-35B-A3B-Q4_K_M.gguf
+path=~/ai/models/gguf-src/OpenUncensored_Qwen4-35B-A3B-Uncensored-Q4_K_M.gguf
+path=~/ai/models/gguf-src/kitaniai_Qwen4-35B-A3B-Uncensored-Q4_K_M.gguf

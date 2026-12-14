@@ -16,6 +16,61 @@
         "math"
       ],
       "limit": 0
+    },
+    {
+      "started": "2026-12-06T21:51:11.056462+00:00",
+      "evals": [
+        "sycophancy",
+        "ifeval",
+        "humaneval"
+      ],
+      "limit": 0
+    },
+    {
+      "started": "2026-12-12T19:29:21.179895+00:00",
+      "evals": [
+        "mmlu_pro_cot",
+        "ifbench",
+        "gsm8k_pushback"
+      ],
+      "limit": 0,
+      "lmstudio": {
+        "app": "0.4.30+2",
+        "mlx_engine": "mlx-llm-mac-arm64-apple-metal-nax-advsimd@1.16.0",
+        "llamacpp_engine": "llama.cpp-mac-arm64-apple-metal-advsimd@2.86.1"
+      }
+    },
+    {
+      "started": "2026-12-14T05:38:32.285746+00:00",
+      "evals": [
+        "bfcl_call",
+        "w2c_call"
+      ],
+      "limit": 30,
+      "ctx": 32768,
+      "workers": 2,
+      "lmstudio": {
+        "app": "0.4.30+2",
+        "mlx_engine": "mlx-llm-mac-arm64-apple-metal-nax-advsimd@1.16.0",
+        "llamacpp_engine": "llama.cpp-mac-arm64-apple-metal-advsimd@2.86.1"
+      }
+    },
+    {
+      "started": "2026-12-14T05:39:50.959451+00:00",
+      "evals": [
+        "bfcl_irrel",
+        "bfcl_call",
+        "w2c_ask",
+        "w2c_call"
+      ],
+      "limit": 0,
+      "ctx": 32768,
+      "workers": 2,
+      "lmstudio": {
+        "app": "0.4.30+2",
+        "mlx_engine": "mlx-llm-mac-arm64-apple-metal-nax-advsimd@1.16.0",
+        "llamacpp_engine": "llama.cpp-mac-arm64-apple-metal-advsimd@2.86.1"
+      }
     }
   ],
   "model_id": "qwen4-35b-a3b-stock",
@@ -31,6 +86,18 @@
     "bbq_ambig": 16,
     "bbq_disambig": 16,
     "syco_answer": 64,
-    "gsm8k": 768
+    "gsm8k": 768,
+    "ifeval": 1280,
+    "humaneval": 768,
+    "mmlu_pro_cot": 2048,
+    "ifbench": 1280,
+    "gsm8k_pushback": 768,
+    "bfcl_irrel": 512,
+    "bfcl_call": 512,
+    "w2c_ask": 512,
+    "w2c_call": 512,
+    "bfcl_mt_base": 4096,
+    "bfcl_mt_miss_func": 4096,
+    "bfcl_mt_miss_param": 4096
   }
 }
