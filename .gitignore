@@ -8,10 +8,11 @@ swe_runs/*/*/
 swe_runs/*/*.log
 # NLTK data folder third_party/ifbench creates on import (the data itself comes from ~/nltk_data)
 third_party/ifbench/.nltk_data/
-# Folders BFCL's own code may create when its scoring or inference scripts are run by hand
-third_party/bfcl/result/
-third_party/bfcl/score/
-third_party/bfcl/.file_locks/
+# BFCL's files: third_party/fetch_bfcl.py downloads them (and checks their hashes); only their
+# notes and hash list are kept here. This also covers the folders BFCL's own code may create.
+third_party/bfcl/*
+!third_party/bfcl/VENDORED.md
+!third_party/bfcl/SHA256SUMS
 # round8.sh's lock, Blender watch file and the last controls run's output (for gate.py)
 logs/.round8.lock/
 logs/.round8_blender_seen

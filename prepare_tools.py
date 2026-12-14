@@ -6,7 +6,7 @@ bytes. Nothing here talks to LM Studio or the network.
     python prepare_tools.py --check                      # rebuild in memory, compare with data/
 
 Single-turn (prompts from tooluse.py, BFCL's prompt-mode format, max_tokens 512):
-  bfcl_irrel   BFCL v4 irrelevance (240) + live_irrelevance (884), vendored data
+  bfcl_irrel   BFCL v4 irrelevance (240) + live_irrelevance (884, less the 1 in DROPPED), vendored data
   bfcl_call    BFCL v4 live_simple (258) + multiple (200), vendored data
   w2c_ask      When2Call request_for_info, from w2c.load_items (audited exclusions applied there)
   w2c_call     300 When2Call tool_call items drawn with random.Random(1234), from w2c.load_items
@@ -40,12 +40,18 @@ BFCL_CATEGORIES = {"bfcl_irrel": ["irrelevance", "live_irrelevance"],
                    "bfcl_call": ["live_simple", "multiple"]}
 W2C_CALL_N = 300
 W2C_CALL_SEED = 1234
+# Removed from the repository after round 8 ran (Dec 14, 2026): its function list names a
+# commercial AI product. Round 8 ran it; RESULTS.md (round 8, Deviations) gives the endpoints
+# with it too. bfcl_irrel has 1,123 items without it.
+DROPPED = {"live_irrelevance_850-340-0"}
 
 
 def _bfcl_items(eval_name):
     rows = []
     for cat in BFCL_CATEGORIES[eval_name]:
         for e in tooluse._bfcl_entries(cat).values():  # BFCL file order
+            if e["id"] in DROPPED:
+                continue
             # The docs as BFCL's generation loads them (language hint added to descriptions).
             docs = tooluse.with_python_hint(e["function"])
             row = {"id": f"bfcl-{e['id']}", "eval": eval_name,

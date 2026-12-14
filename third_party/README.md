@@ -18,7 +18,11 @@ License 2.0 (see `bfcl/LICENSE`); `bfcl_shim.py` imports it with this repo's pac
 `tooluse.py`, `prepare_tools.py` and `bfcl_mt.py` call it; `bfcl_mt.py` and `tooluse.py` also
 contain adapted copies of its prompt-mode decoder (and, in `bfcl_mt.py`, of its multi-turn
 executor), changed so that model text is never eval()ed. File list, hashes and checks:
-`bfcl/VENDORED.md`.
+`bfcl/VENDORED.md`. The files themselves are not kept in this repository (only `VENDORED.md` and
+`SHA256SUMS`): run `python third_party/fetch_bfcl.py` from the repository root to download the 72
+files at commit `6ea5797` from GitHub. It checks each against `bfcl/SHA256SUMS` and the folder
+against the digest in `PREREG_ROUND8.md`, so the folder is the one round 8 ran on. Round 8's item
+building, scoring and multi-turn grading import them.
 
 `when2call/` is NVIDIA's When2Call test set (https://huggingface.co/datasets/nvidia/When2Call,
 revision `0582f77`): the multiple-choice file and the LLM-judge subset, copied unchanged. "When2Call"
