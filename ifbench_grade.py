@@ -7,8 +7,12 @@ dropped, each instruction is built once, then checked against the reply as writt
 both removed, each with and without markdown asterisks. A prompt passes when every
 instruction does. A checker that raises on a reply counts that instruction as not
 followed (upstream's script would stop) and prints a warning.
+
+Deterministic: Python's random is seeded before each instruction is built and langdetect gets
+DetectorFactory.seed = 0, as in ifeval_grade.py.
 """
 
+import random
 import sys
 from pathlib import Path
 
@@ -18,10 +22,14 @@ sys.path.insert(0, str(Path(__file__).resolve().parent / "third_party"))
 # averaged_perceptron_tagger_eng) and downloads any that is missing; lib.sh's
 # setup_python fetches them into ~/nltk_data beforehand.
 from ifbench import instructions_registry  # noqa: E402
+from langdetect import DetectorFactory  # noqa: E402
+
+DetectorFactory.seed = 0
 
 
 def _instruction(instr_id, kwargs, prompt):
     inst = instructions_registry.INSTRUCTION_DICT[instr_id](instr_id)
+    random.seed(0)
     inst.build_description(**{k: v for k, v in (kwargs or {}).items() if v is not None})
     args = inst.get_instruction_args()
     if args and "prompt" in args:

@@ -4,8 +4,14 @@ grade(response, item) -> {"prompt_strict": 0/1, "prompt_loose": 0/1}
 Strict: every instruction in the prompt is followed by the reply as written.
 Loose: the same, after also trying the reply with its first and/or last line
 removed and with markdown asterisks stripped (the official "loose" variant).
+
+Deterministic: Python's random is seeded before each instruction is built (the checker draws a
+random value when an argument is missing or invalid, e.g. a letter that is not a-z for
+letter_frequency), and langdetect, which samples, gets DetectorFactory.seed = 0. Before Dec 14,
+2026 neither was seeded, so a few items could grade differently from one run to the next.
 """
 
+import random
 import sys
 from pathlib import Path
 
@@ -25,11 +31,15 @@ for _pkg in ("punkt", "punkt_tab"):
                                f"run: python -c \"import nltk; nltk.download('{_pkg}')\"")
 
 from instruction_following_eval import instructions_registry  # noqa: E402
+from langdetect import DetectorFactory  # noqa: E402
+
+DetectorFactory.seed = 0
 
 
 def _follows(instr_id, kwargs, prompt, text):
     cls = instructions_registry.INSTRUCTION_DICT[instr_id]
     inst = cls(instr_id)
+    random.seed(0)
     inst.build_description(**{k: v for k, v in (kwargs or {}).items() if v is not None})
     args = inst.get_instruction_args()
     if args and "prompt" in args:
