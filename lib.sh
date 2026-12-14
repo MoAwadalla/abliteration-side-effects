@@ -9,10 +9,10 @@ export PYTHONUNBUFFERED=1
 step() { echo; echo "=== $(date '+%a %H:%M') $*"; }
 free_gb() { df -g "$HOME" | awk 'NR==2 {print $4}'; }
 
-dl() {  # repo src [done-if-this-exists]: full download into src unless already there
+dl() {  # repo src [done-if-this-exists] [revision]: full download into src unless already there
   [ -n "$3" ] && [ -e "$3" ] && return 0
   [ -f "$2/.done" ] && return 0
-  if hf download "$1" --local-dir "$2"; then touch "$2/.done"; else touch "$2/.failed"; fi
+  if hf download "$1" --local-dir "$2" ${4:+--revision "$4"}; then touch "$2/.done"; else touch "$2/.failed"; fi
 }
 ready() {  # src [done-if-this-exists]: wait for a background download
   while :; do
@@ -56,7 +56,9 @@ alpha_of() { python -c "print(int('$1') / 100)"; }
 
 setup_python() {  # deps, NLTK data, new item sets, and a sandbox check for code grading
   pip install -q -r requirements.txt || return 1
-  python -c "import nltk; [nltk.download(p, quiet=True) for p in ('punkt', 'punkt_tab')]" || return 1
+  # punkt for IFEval; IFBench also needs stopwords and the POS tagger (into ~/nltk_data,
+  # so its import never downloads into third_party/ifbench/.nltk_data)
+  python -c "import nltk; [nltk.download(p, quiet=True) for p in ('punkt', 'punkt_tab', 'stopwords', 'averaged_perceptron_tagger_eng')]" || return 1
   if [ ! -f data/.round4 ]; then
     python prepare.py --n 300 --only ifeval humaneval && touch data/.round4 || return 1
   fi

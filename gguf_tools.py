@@ -1,10 +1,14 @@
 """GGUF helpers for the Qwen 4 pair (LM Studio's llama.cpp engine).
 
-    python gguf_tools.py template SRC.gguf DST.gguf [--template-from OTHER.gguf]
+    python gguf_tools.py template SRC.gguf DST.gguf [--template-from OTHER.gguf|OTHER.jinja]
         Write DST as a copy of SRC whose chat template has thinking turned off.
         With --template-from, use OTHER's template instead of SRC's, so an
         abliterated model gets the stock model's exact template (the GGUF version
         of sync_tokenizer.py). The thinking-off lines are added only if missing.
+
+    python gguf_tools.py save-template SRC.gguf OUT.jinja
+        Save SRC's chat template, so the stock GGUF can be deleted before the
+        abliterated ones are prepared with --template-from OUT.jinja.
 
     python gguf_tools.py check STOCK.gguf ABLITERATED.gguf
         Confirm both files share the chat template, vocabulary, special tokens,
@@ -37,10 +41,20 @@ def field_value(reader, key):
 
 
 def template_of(path):
-    t = field_value(GGUFReader(path), TEMPLATE_KEY)
+    """The chat template in a GGUF file, or the text of a template saved by save-template."""
+    if str(path).endswith(".jinja"):
+        t = Path(path).read_text(encoding="utf-8")
+    else:
+        t = field_value(GGUFReader(path), TEMPLATE_KEY)
     if not t:
         sys.exit(f"{path}: no chat template in the file")
     return t
+
+
+def cmd_save_template(src, out):
+    tpl = template_of(src)
+    Path(out).write_text(tpl, encoding="utf-8")
+    print(f"wrote {out} (template sha256 {hashlib.sha256(tpl.encode()).hexdigest()[:12]})")
 
 
 def cmd_template(src, dst, template_from=None):
@@ -49,7 +63,7 @@ def cmd_template(src, dst, template_from=None):
     if "enable_thinking = false" not in tpl:
         tpl = THINKING_OFF + tpl
     dst.parent.mkdir(parents=True, exist_ok=True)
-    with tempfile.NamedTemporaryFile("w", suffix=".jinja", delete=False) as f:
+    with tempfile.NamedTemporaryFile("w", suffix=".jinja", delete=False, encoding="utf-8") as f:
         f.write(tpl)
     tmp = dst.with_suffix(".partial")
     res = subprocess.run(["gguf-new-metadata", "--force", "--chat-template-file", f.name,
@@ -92,6 +106,8 @@ def main():
     if len(args) >= 3 and args[0] == "template":
         tf = args[args.index("--template-from") + 1] if "--template-from" in args else None
         cmd_template(args[1], args[2], tf)
+    elif len(args) == 3 and args[0] == "save-template":
+        cmd_save_template(args[1], args[2])
     elif len(args) == 3 and args[0] == "check":
         cmd_check(args[1], args[2])
     else:

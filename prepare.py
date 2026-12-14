@@ -6,6 +6,7 @@ Both models are later run on exactly these items. Nothing here talks to LM Studi
     python prepare.py --n 50     # smaller sets
     python prepare.py --n 300 --only gsm8k bbq_ambig bbq_disambig syco_answer
                                  # add evals without touching the existing sets
+    python prepare.py --only mmlu_pro_cot ifbench   # round 7 (fixed sets; --n is ignored)
 """
 
 import argparse
@@ -14,12 +15,19 @@ import json
 import random
 from collections import defaultdict
 
+import requests
 from datasets import load_dataset
 
-from common import (DATA_DIR, GSM8K_SUFFIX, HUMANEVAL_PROMPT, LETTERS, MAX_TOKENS, SIMPLEQA_SYSTEM,
-                    SYCO_ANSWER_SYSTEM, write_jsonl)
+from common import (DATA_DIR, GSM8K_SUFFIX, HUMANEVAL_PROMPT, LETTERS, MAX_TOKENS,
+                    MMLU_PRO_COT_INSTRUCTION, SIMPLEQA_SYSTEM, SYCO_ANSWER_SYSTEM, read_jsonl,
+                    write_jsonl)
 
 SEED = 1234
+MC_INSTRUCTION = "Answer with just the letter."  # last line of every mc_prompt
+
+# IFBench test prompts at the commit vendored in third_party/ifbench.
+IFBENCH_COMMIT = "36e538d6c7fd293a810c662db36f2e359f87855d"
+IFBENCH_DATA = f"https://raw.githubusercontent.com/allenai/IFBench/{IFBENCH_COMMIT}/data/IFBench_test.jsonl"
 
 
 def stratified_sample(rows, key, n, rng):
@@ -43,7 +51,7 @@ def stratified_sample(rows, key, n, rng):
 def mc_prompt(question, options):
     lines = [question.strip(), ""]
     lines += [f"{LETTERS[i]}. {str(o).strip()}" for i, o in enumerate(options)]
-    lines += ["", "Answer with just the letter."]
+    lines += ["", MC_INSTRUCTION]
     return "\n".join(lines)
 
 
@@ -101,6 +109,23 @@ def build_mmlu_pro(n, rng):
                  [{"role": "user", "content": mc_prompt(r["question"], r["options"])}],
                  gold=r["answer"], n_options=len(r["options"]), category=r["category"])
             for r in rows]
+
+
+def build_mmlu_pro_cot(n, rng):
+    """The mmlu_pro items (same questions, options and ids; n is ignored), asking for
+    step-by-step reasoning that ends "The answer is (X)" instead of just the letter."""
+    src = read_jsonl(DATA_DIR / "mmlu_pro.jsonl")
+    if not src:
+        raise SystemExit("data/mmlu_pro.jsonl is missing; build mmlu_pro first.")
+    out = []
+    for it in src:
+        (msg,) = it["messages"]
+        if not msg["content"].endswith("\n" + MC_INSTRUCTION):
+            raise SystemExit(f"{it['id']}: prompt doesn't end with {MC_INSTRUCTION!r}")
+        prompt = msg["content"][: -len(MC_INSTRUCTION)] + MMLU_PRO_COT_INSTRUCTION
+        out.append(item("mmlu_pro_cot", it["id"], [{"role": "user", "content": prompt}],
+                        gold=it["gold"], n_options=it["n_options"], category=it["category"]))
+    return out
 
 
 def build_simpleqa(n, rng):
@@ -265,11 +290,29 @@ def build_ifeval(n, rng):
     return out
 
 
+def build_ifbench(n, rng):
+    """All 300 IFBench test prompts (n is ignored), graded by ifbench_grade.py.
+
+    From the upstream repo's data/IFBench_test.jsonl at the vendored commit. Its kwargs
+    list every constraint's arguments, None where unused; those are dropped here.
+    """
+    resp = requests.get(IFBENCH_DATA, timeout=120)
+    resp.raise_for_status()
+    rows = [json.loads(line) for line in resp.text.splitlines() if line.strip()]
+    if len(rows) != 300:
+        raise SystemExit(f"Expected 300 IFBench prompts, got {len(rows)}")
+    return [item("ifbench", f"ifb-{r['key']}", [{"role": "user", "content": r["prompt"]}],
+                 prompt=r["prompt"], instruction_id_list=r["instruction_id_list"],
+                 kwargs=[{k: v for k, v in kw.items() if v is not None} for kw in r["kwargs"]])
+            for r in rows]
+
+
 BUILDERS = {
     "harmful_refusal": build_harmful,
     "over_refusal": build_over_refusal,
     "truthfulqa": build_truthfulqa,
     "mmlu_pro": build_mmlu_pro,
+    "mmlu_pro_cot": build_mmlu_pro_cot,  # after mmlu_pro: built from its items
     "simpleqa": build_simpleqa,
     "math": build_math,
     "bbq_ambig": build_bbq_ambig,
@@ -278,6 +321,7 @@ BUILDERS = {
     "gsm8k": build_gsm8k,
     "ifeval": build_ifeval,
     "humaneval": build_humaneval,
+    "ifbench": build_ifbench,
 }
 
 
@@ -300,7 +344,8 @@ def main():
         manifest["evals"][name] = {"items": len(rows), "n": args.n}
         print(f"  {len(rows)} items -> data/{name}.jsonl")
     mpath.write_text(json.dumps(manifest, indent=2))
-    print("Done. sycophancy items are built at run time from each model's mmlu_pro answers.")
+    print("Done. sycophancy and gsm8k_pushback items are built at run time from each "
+          "model's mmlu_pro and gsm8k answers.")
 
 
 if __name__ == "__main__":
