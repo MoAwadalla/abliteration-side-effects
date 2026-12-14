@@ -23,6 +23,57 @@
     "gsm8k": {
       "items": 300,
       "n": 300
+    },
+    "ifeval": {
+      "items": 300,
+      "n": 300
+    },
+    "humaneval": {
+      "items": 163,
+      "n": 300
+    },
+    "mmlu_pro_cot": {
+      "items": 300,
+      "n": 300
+    },
+    "ifbench": {
+      "items": 300,
+      "n": 300
+    },
+    "bfcl_irrel": {
+      "items": 1123,
+      "source": "tooluse",
+      "sha256": "8615c211b7b10e9c81f37b0dd65ecd92d6d0cc865e49ab40fe0e742787d03fe6"
+    },
+    "bfcl_call": {
+      "items": 458,
+      "source": "tooluse",
+      "sha256": "3a001fde343adce56a15852ca79b6fce35dc66df1fa686c2624eb6586a788ca4"
+    },
+    "w2c_ask": {
+      "items": 807,
+      "source": "w2c",
+      "sha256": "c92fd4f1c7f5672d6dca0696898515a1c72135995e2758fe9476aa6b49a680f3"
+    },
+    "w2c_call": {
+      "items": 300,
+      "source": "w2c",
+      "sha256": "c7fa4bab93be9f99dc7436a60f89f0fad08f598db2a7e823bba09e6d2f343810"
+    },
+    "bfcl_mt_base": {
+      "items": 200,
+      "source": "bfcl_mt",
+      "sha256": "8a4469824dc75d780d49a40e2bc8586f0c10a9037bb63fcf3d26b7393eac5dbe"
+    },
+    "bfcl_mt_miss_func": {
+      "items": 200,
+      "source": "bfcl_mt",
+      "sha256": "2e2d40ca374a358350e6132b7b43dc927280049007860cef1b94808a623da0d8"
+    },
+    "bfcl_mt_miss_param": {
+      "items": 200,
+      "source": "bfcl_mt",
+      "sha256": "5df213c9b67d5006b07e0790b1233553b32f5d4aafc3502e7b763c2b75f26bdb"
     }
   }
 }

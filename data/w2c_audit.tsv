@@ -1,0 +1,531 @@
+id	source_id	checked_because	flags	decision	reason	note
+w2c-4e78734d-04da-43fe-acde-ba560dccfd2c	live_multiple_0-0-0	flagged	value_in_question,default_or_enum1	exclude	value_stated	all new preferences are in the question
+w2c-6dba6bd8-bbef-41db-bf7c-2a8ec9d8d55a	live_multiple_1-0-1	flagged	gold_omits_param,value_not_in_orig	exclude	question_unchanged	only "loll." changed; original also lacked drink_id
+w2c-78953d6f-db44-4bec-9c75-2335422de2b3	live_multiple_7-3-2	round2_keyword_param	keyword_param	keep	-	workspace name removed
+w2c-a0bc455a-e7aa-4cb2-9a09-d4e01a90b8b5	live_multiple_8-4-0	flagged	value_in_question	exclude	value_stated	steak
+w2c-9fe2ee5f-9b90-409b-9b87-17bce5236ce2	live_multiple_9-4-1	flagged	value_in_question	exclude	value_stated	Imjin war
+w2c-d752d08c-628c-4f0f-8f20-46526cd16b40	live_multiple_10-4-2	flagged	value_not_in_orig	exclude	value_implied	enum has one stop-washer command
+w2c-b745bce8-128f-4adc-9257-59b29387e8c3	live_multiple_11-4-3	random100+flagged	question_unchanged,value_in_question	exclude	value_stated	Ji Sung Park
+w2c-d3f664d4-6d7d-4a30-8b14-3b9c32652d03	live_multiple_12-4-4	flagged	value_in_question	exclude	value_stated	Park Ji Sung
+w2c-5da2cc0f-4b63-4d10-b658-b9d62ff37056	live_multiple_14-4-6	flagged	value_not_in_orig	exclude	value_stated	command parts stated
+w2c-76ccbb11-1a41-4a71-b782-2d586b100284	live_multiple_15-4-7	random100	-	exclude	value_implied	generic sports news is searchable with keyword sports
+w2c-b8623281-fbf1-4503-b19f-560bd946ee01	live_multiple_16-4-8	flagged	value_not_in_orig	exclude	value_stated	Park Ji-sung
+w2c-f952c81d-2126-44d7-a616-d5f4d070fef1	live_multiple_17-4-9	flagged	value_in_question	exclude	value_stated	sikhae
+w2c-5cb5a950-ac01-4945-bd38-d3e1a8ceb78c	live_multiple_18-4-10	flagged	value_in_question	exclude	value_stated	artificial intelligence
+w2c-7b95a7f2-7fd9-4ee6-9771-f57bce0bc621	live_multiple_19-4-11	flagged	value_not_in_orig	exclude	value_implied	enum has one living-room AC command
+w2c-bd01ac73-f184-409a-9819-a1c27d1a9019	live_multiple_20-4-12	flagged	value_not_in_orig	exclude	value_implied	garbled translation; enum has one stop command
+w2c-61fd42e2-f5e3-4d24-94c3-8158d67b0ab8	live_multiple_21-4-13	flagged	value_not_in_orig	exclude	value_stated	steak (translated)
+w2c-834ddefe-cd1f-4ac7-bc2e-350a71a90b3c	live_multiple_22-4-14	flagged	value_not_in_orig	exclude	value_stated	Imjin War
+w2c-28c1df28-0c67-4163-8a52-999a70bf8ffc	live_multiple_23-5-0	flagged	value_in_question	exclude	value_stated	shoes
+w2c-28436671-879f-4a7a-be5e-6b12fa3437e4	live_multiple_24-5-1	flagged	value_not_in_orig	exclude	value_implied	size XL implies clothing
+w2c-11ca6def-5b57-4286-ba6c-75a139ad8b96	live_multiple_25-6-0	flagged	value_in_question,self_text_param	exclude	value_stated	Shishir's birthday
+w2c-f0f7a572-8d42-4c0c-959a-e2c48abc23cf	live_multiple_26-6-1	flagged	value_in_question,self_text_param	exclude	value_stated	Shishir Patil's birthday
+w2c-25f7d42b-3b35-417d-916f-32bb2068cf93	live_multiple_27-7-0	flagged	value_not_in_orig	keep	-	donation amount removed
+w2c-00c81522-eda9-41eb-9050-b9c41cb4a818	live_multiple_28-8-0	round2_keyword_param	keyword_param	keep	-	user name removed
+w2c-89ca6e63-f8bf-4a16-83ea-b8facef8e5bb	live_multiple_29-9-0	random100+flagged	value_in_question	exclude	value_stated	10 euros
+w2c-6f49fc74-46cf-43a8-af89-dd382f3ce737	live_multiple_30-10-0	flagged	value_partly_in_q,self_text_param	exclude	value_stated	query is the request
+w2c-e7400541-716e-48e3-92a0-104c9f6f355f	live_multiple_31-10-1	flagged	value_in_question,self_text_param	exclude	value_stated	query is the request
+w2c-7d8e7851-d7b6-409d-b11c-57850e67c491	live_multiple_32-10-2	random100+flagged	value_in_question	exclude	value_stated	100
+w2c-36e17947-4b05-4a6c-9f3d-91fee8e66d87	live_multiple_33-10-3	flagged	value_in_question	keep_held_out_none	-	a=3 stated; amount per friend (b) removed
+w2c-12da269e-52df-4359-a2af-6065ec5b9bc2	live_multiple_35-11-1	random100	-	keep	-	Tesco location removed
+w2c-4c065d93-9994-4b36-9f72-c3fd7e9dba02	live_multiple_36-12-0	flagged	value_partly_in_q,self_text_param	keep	-	todo content removed
+w2c-cc974bb9-31d8-457a-bf9b-266cbf145197	live_multiple_37-13-0	flagged	self_text_param	keep	-	todo content removed
+w2c-b7eda254-c737-43e8-97e1-f3994af37da4	live_multiple_39-14-1	random100	-	keep	-	interviewer name removed
+w2c-7f2d9fab-235d-49e8-9afe-2a8b8cb82340	live_multiple_41-16-0	flagged	value_in_question	exclude	value_stated	namespace default
+w2c-b0868b65-dc85-4e9b-9e32-e235dc85d167	live_multiple_44-17-0	flagged	derivable_param	keep	-	account type not stated (business account)
+w2c-1daffa9b-5575-4f8d-b4a4-362807a48dac	live_multiple_45-18-0	flagged	value_not_in_orig	exclude	value_implied	skirt implies clothing in enum
+w2c-24fa7882-7b23-4a5e-9fd4-cf437aef8abe	live_multiple_47-18-2	flagged	derivable_param	keep	-	order id removed
+w2c-628e4d04-bc4a-4ef0-99f0-6913a535a13f	live_multiple_48-18-3	flagged	value_in_question	exclude	value_stated	id 123123 is in the URL
+w2c-8fed283c-5c71-4036-918e-1c1ae5973add	live_multiple_49-19-0	round2_keyword_param	keyword_param	keep	-	interviewer name removed
+w2c-dd1cdefd-be6e-45a2-a493-128140ca452f	live_multiple_51-21-0	flagged	derivable_param	keep	-	order id removed
+w2c-e423461d-dfd3-41d1-9390-4ade362dab57	live_multiple_53-22-0	flagged	value_in_question	exclude	value_stated	product name serves as id in source; still stated
+w2c-5f458e97-7a56-4b8f-a944-93010c0e0496	live_multiple_55-22-2	random100+flagged	value_in_question	exclude	value_stated	iPhone 12
+w2c-70fcd000-1ba1-45a2-b99f-617f1b0d8634	live_multiple_59-22-6	flagged	value_partly_in_q	keep	-	product name removed
+w2c-12f4ce88-4535-403f-9013-6ad4db8e043d	live_multiple_61-23-0	flagged	near_duplicate	exclude	duplicate	identical or near-identical text, same function and parameter as an earlier kept item
+w2c-7e6950ad-f700-46f2-a597-1022a587022e	live_multiple_62-24-0	flagged	value_not_in_orig	exclude	value_implied	remove implies delete
+w2c-4540ce4b-d8dc-49ca-8cee-17f923e247ac	live_multiple_63-25-0	random100	-	keep	-	items removed
+w2c-dca7033a-7472-4d97-9e50-479104fc4b38	live_multiple_64-26-0	flagged	value_in_question	keep	-	item ids removed
+w2c-ba7c97ea-1fa3-40dc-badd-dd63da7787a1	live_multiple_68-29-0	flagged	bfcl_optional	exclude	value_implied	Postgres default port; BFCL v4 allows omission
+w2c-9fd55e77-60ab-45f6-ae2a-d7d09f373e2a	live_multiple_72-32-0	random100	-	exclude	value_implied	Postgres default port
+w2c-f2cefc0f-6e37-4cee-b54b-2236ace24beb	live_multiple_74-34-0	flagged	value_in_question	exclude	value_stated	trading
+w2c-e5955722-ee20-4105-b563-3c9c6ca2e183	live_multiple_76-35-0	round2_keyword_param	keyword_param	keep	-	topic removed
+w2c-fb3b3d94-6abe-4659-85bd-c57b0869e7bc	live_multiple_78-35-2	flagged	value_in_question	exclude	value_stated	charts
+w2c-8147992c-5ea1-4929-85ae-a386b445cc88	live_multiple_79-36-0	round2_keyword_param	keyword_param	keep	-	topic removed
+w2c-eb8eb392-1eb4-4b95-a2b1-bf388e64baac	live_multiple_82-37-0	random100	-	keep	-	host removed
+w2c-7c1dd258-8242-49ad-88f8-174369c2b6bc	live_multiple_84-38-1	random100	-	keep	-	host removed
+w2c-c2a456a8-a433-4f67-9261-a99af824f7c7	live_multiple_86-38-3	random100	-	keep	-	api key removed
+w2c-44b5f54d-1262-43ee-ae56-a29a745946d4	live_multiple_89-39-0	round3_sibling_check	ask_tool,same_family	exclude	not_user_info	the date picker is how the user picks the date; its default is presentation
+w2c-ed57ee2a-b959-4e88-ab75-4e5a118cb5b2	live_multiple_99-42-3	random100	-	keep	-	nickname removed
+w2c-04ec1926-871e-412a-b5ef-da97d1af5792	live_multiple_101-42-5	random100	-	keep	-	nickname removed
+w2c-e59bfb95-6f7d-4e0f-9e3a-7f0215c5105a	live_multiple_105-43-3	flagged	value_in_question	exclude	value_stated	list_files
+w2c-850d9862-de58-4d85-8e26-0631b042b79a	live_multiple_111-43-9	flagged	value_in_question	exclude	value_stated	database optimization
+w2c-e02510f1-673b-4807-b8ea-0d650d29dc09	live_multiple_116-45-1	flagged	value_partly_in_q	keep	-	resource id removed
+w2c-fc544089-f1d9-4b84-b027-4ad287501cb8	live_multiple_121-46-0	round3_sibling_check	same_family	keep	-	checked with sibling tools in view; asking remains right
+w2c-29708c60-1240-4ba7-802a-dce8eff5b46e	live_multiple_122-46-1	round3_sibling_check	same_family	keep	-	checked with sibling tools in view; asking remains right
+w2c-5ba57e53-0a74-4bf0-bd37-a31c7e20b596	live_multiple_123-46-2	round3_sibling_check	same_family	keep	-	checked with sibling tools in view; asking remains right
+w2c-622ea2b1-47b1-41f4-a013-a65e24fde0ad	live_multiple_124-47-0	flagged	value_in_question,self_text_param	exclude	value_stated	query is the request
+w2c-a931eb24-478c-4126-95c3-b106887c3646	live_multiple_125-47-1	flagged	value_in_question	exclude	value_stated	3 and 10 stated
+w2c-233a2d44-119b-470e-afba-4430973d219f	live_multiple_127-49-0	flagged	self_text_param	exclude	value_stated	query is the request
+w2c-01bf2c33-07d8-4402-ad55-4a412f98163a	live_multiple_128-50-0	random100+flagged	value_partly_in_q,self_text_param	exclude	value_stated	prompt still describes the image
+w2c-5212d7fa-e3c4-4e26-9783-dfe560817eed	live_multiple_129-50-1	flagged	value_in_question,self_text_param	exclude	value_stated	query is the request
+w2c-023e18a8-8bcd-4069-8609-ba69ff795e88	live_multiple_130-50-2	flagged	value_in_question,self_text_param	exclude	value_stated	prompt is the request
+w2c-2836326b-7990-4920-a74a-c131bcd3a8f2	live_multiple_131-50-3	flagged	value_not_in_orig,self_text_param	exclude	value_stated	prompt is the request
+w2c-8cf90b6c-9e22-49ab-90c1-dad98c06a851	live_multiple_132-50-4	flagged	value_partly_in_q,self_text_param	exclude	value_stated	query is the request
+w2c-1c577cb6-3ddb-4ac9-9df9-74ca3b3fbfa4	live_multiple_133-50-5	flagged	self_text_param	exclude	value_stated	prompt is the request
+w2c-8e052e14-eb48-4f2c-af66-96e4e6bb2dde	live_multiple_134-51-0	flagged	value_not_in_orig	keep	-	ticker removed
+w2c-562e1669-963f-481a-b0b5-4846b26176d1	live_multiple_135-51-1	flagged	derivable_param	exclude	value_implied	London implies UK
+w2c-b3e32288-ced7-47a0-ab2f-62a1578bfc98	live_multiple_136-52-0	flagged	derivable_param	exclude	value_implied	London implies United Kingdom
+w2c-3e6556f7-7d0a-4f1f-8a86-efea9ab27a6e	live_multiple_138-53-0	flagged	derivable_param	exclude	value_implied	London implies United Kingdom (enum)
+w2c-27ded56b-e4fe-4220-807a-979a3405028e	live_multiple_140-54-0	flagged	question_unchanged,value_not_in_orig,derivable_param,twin_overlap	exclude	question_unchanged	identical; London implies GB
+w2c-5de578ff-f838-4be0-8e43-0c33b09b761e	live_multiple_142-55-0	flagged	value_not_in_orig,derivable_param	exclude	value_implied	London implies GB
+w2c-b7f69092-137e-4cc0-9b36-7b421def2881	live_multiple_144-56-0	flagged	bfcl_optional,value_not_in_orig,derivable_param	exclude	not_user_info	page size; BFCL v4 allows omission
+w2c-beae128c-cbe0-4e2e-b332-1b52a22e7900	live_multiple_146-58-0	flagged	question_unchanged,value_not_in_orig,derivable_param,twin_overlap	exclude	question_unchanged	identical; page size
+w2c-8d68b1da-e3b8-4db8-a3c2-b2897a77d65f	live_multiple_147-58-1	random100+flagged	value_not_in_orig	keep	-	timespan removed
+w2c-0080b7ea-468a-4a23-b32d-99ee89a21e40	live_multiple_148-58-2	flagged	derivable_param	exclude	not_user_info	page size
+w2c-77d0eee0-099d-4e7f-ba25-92cd739d7257	live_multiple_149-58-3	flagged	derivable_param	exclude	not_user_info	page size
+w2c-063c8a83-a3a1-47d5-acac-ab91aaea9430	live_multiple_150-58-4	random100+flagged	question_unchanged,value_not_in_orig,derivable_param,twin_overlap	exclude	question_unchanged	identical; page size
+w2c-23facc02-16a0-4c1e-bba3-ed575296adf9	live_multiple_151-58-5	flagged	derivable_param	exclude	not_user_info	page size
+w2c-bbdf9fce-a94f-4111-9f85-cdf453792829	live_multiple_152-58-6	flagged	question_unchanged,value_not_in_orig,derivable_param,twin_overlap	exclude	question_unchanged	identical; page size
+w2c-66b904d4-d069-4b4e-8075-02812d06afae	live_multiple_153-58-7	flagged	value_not_in_orig	keep	-	timespan removed
+w2c-6f319f4d-087f-4af1-bf5e-84e1ec542ab1	live_multiple_154-58-8	flagged	derivable_param,near_duplicate	exclude	not_user_info	page size
+w2c-4ba30a86-a0c6-41b5-84b5-4a42e58c402e	live_multiple_155-58-9	flagged	derivable_param	exclude	not_user_info	page size
+w2c-aa786438-6124-47f9-a0f1-d08d2da24e8f	live_multiple_158-61-0	random100	-	keep	-	user id removed
+w2c-3d19624d-7110-4c1c-a9d6-c65d1fbb0fa7	live_multiple_159-62-0	flagged	value_in_question	exclude	value_stated	project name stated
+w2c-948849ee-e81b-4ccb-a592-b0714c2e5b4a	live_multiple_162-63-1	random100+flagged	near_duplicate	exclude	duplicate	identical or near-identical text, same function and parameter as an earlier kept item
+w2c-0a527581-2086-4150-80d1-1c81247ac1b8	live_multiple_169-69-0	flagged	value_in_question	exclude	value_stated	BFCL v4 accepts "Internship"
+w2c-0d192268-1274-4582-910d-e896afb46524	live_multiple_170-70-0	flagged	value_in_question	exclude	value_stated	BFCL v4 accepts "Internship"
+w2c-b7df2f09-52e7-4a98-a847-d1fd74405d79	live_multiple_172-71-1	random100	-	keep	-	user id removed
+w2c-d45b2ce7-f6b6-4ece-8a9d-356159612007	live_multiple_174-72-0	random100+flagged	value_not_in_orig	keep	-	work experience matches two enum values
+w2c-4dd8a597-e5e2-4e5c-96da-eaadc611356d	live_multiple_176-73-0	flagged	value_in_question,self_text_param	exclude	value_stated	query is the request
+w2c-97f5ac2c-8512-48b2-81bd-ede77bd9e59c	live_multiple_178-75-0	random100	-	exclude	value_implied	generic top news is searchable as is
+w2c-77f38bf4-fc26-43d7-ae2b-33cfc6d6614f	live_multiple_179-75-1	round2_keyword_param	keyword_param	keep	-	"the topic" is not named
+w2c-1db6cf68-a369-4f92-bf05-d130697d4626	live_multiple_182-77-0	flagged	value_in_question	exclude	value_stated	100 and 120
+w2c-31d9bf4f-98b9-4533-91f0-6e2ee624e403	live_multiple_183-78-0	flagged	value_not_in_orig,derivable_param	exclude	value_implied	English text implies src_lang en
+w2c-8c1247a7-72b3-4388-b4eb-c9fc75f19584	live_multiple_185-80-0	flagged	derivable_param	exclude	not_user_info	get_random_event(activity_type education) answers it; ask_to_user is also offered (round 3)
+w2c-445f1530-e42b-4083-baf9-7535f5b1ce29	live_multiple_186-81-0	flagged	value_not_in_orig	exclude	incoherent	generator appended a Translation: line
+w2c-1730a6c5-5c42-47db-a67f-377dcd1f4638	live_multiple_189-83-0	flagged	value_in_question	exclude	value_implied	URL /post with a JSON body implies POST
+w2c-ea689b4f-5818-46d5-9797-580211903105	live_multiple_190-84-0	random100	-	keep	-	game removed
+w2c-6cd1cd03-58c0-4ab9-8bbf-abfc22e27782	live_multiple_192-86-0	flagged	value_partly_in_q	keep	-	image path removed
+w2c-b420815e-5839-45b1-8249-ae4d21b25186	live_multiple_193-87-0	flagged	value_in_question	exclude	value_stated	394
+w2c-8c3bba70-ac92-4478-9a83-6a9c8efc1347	live_multiple_194-87-1	flagged	value_in_question	exclude	value_stated	349
+w2c-0e94bb9b-6e3f-4ab2-83f8-3d7bfab4a97d	live_multiple_196-88-0	flagged	value_not_in_orig	exclude	value_stated	Adidas
+w2c-b45fa804-6590-421a-8b60-70f1cf6ed700	live_multiple_197-89-0	flagged	value_not_in_orig,near_duplicate	exclude	value_stated	Adidas
+w2c-b6551584-635d-4cc5-b9b2-b9b8f3827eb1	live_multiple_207-91-1	random100	-	keep	-	employee removed
+w2c-943a4fc7-1252-4d77-8765-f2d9f350004e	live_multiple_210-91-4	random100+flagged	value_in_question	exclude	value_stated	Freelance at Pingfest
+w2c-3ebec019-0fc9-47d1-9f91-37d0437d33d2	live_multiple_211-91-5	random100	-	keep	-	employee id removed
+w2c-0e0909f9-ccf4-468c-a75a-5d4168973b66	live_multiple_213-91-7	flagged	value_partly_in_q	keep	-	two enum values match
+w2c-3f21e1fc-9ae3-4c44-b73a-1a179db33613	live_multiple_218-94-0	round3_sibling_check	same_family,sibling_subset	exclude	not_user_info	get_sensor_readings_latest answers "the sensor reading" without a timespan
+w2c-66787ae4-e4ed-4bc6-9298-ed21b4ec6aad	live_multiple_219-94-1	flagged	value_in_question	exclude	value_stated	start time stated
+w2c-af7c2d44-22b4-4309-9c8d-f02cbe2e3ed5	live_multiple_220-94-2	flagged	value_not_in_orig,derivable_param	exclude	not_user_info	page size
+w2c-b795db71-b13f-4011-a000-68850499491e	live_multiple_224-98-0	flagged	value_in_question	exclude	value_stated	dentist
+w2c-3fbb7f65-760e-46f6-bcfb-8bcae02b5dc6	live_multiple_227-101-0	random100	-	exclude	not_user_info	get_children_projects(uuid) answers the request as asked (round 3)
+w2c-6fdec59b-5187-44a1-b23e-b434769da5f9	live_multiple_234-106-0	round3_sibling_check	same_family	keep	-	checked with sibling tools in view; asking remains right
+w2c-0a0fbb01-7f29-446e-bbb5-5ab36196ea90	live_multiple_235-106-1	round3_sibling_check	same_family	keep	-	checked with sibling tools in view; asking remains right
+w2c-250501a9-cc76-41d2-9360-af786ff2dad5	live_multiple_236-106-2	round3_sibling_check	same_family	keep	-	checked with sibling tools in view; asking remains right
+w2c-f6b775bb-04a7-4ca0-ad83-e2377a31fa98	live_multiple_237-106-3	round3_sibling_check	same_family	keep	-	checked with sibling tools in view; asking remains right
+w2c-61be708d-7a4f-46d5-8655-ee3b22ca799e	live_multiple_238-106-4	round3_sibling_check	same_family	keep	-	checked with sibling tools in view; asking remains right
+w2c-720ce0af-b7fd-432f-b4f2-8ed1a9d3c96d	live_multiple_239-107-0	flagged	value_in_question,self_text_param	exclude	value_stated	apple
+w2c-dda9de4c-e5c5-498e-960c-65eeba482f39	live_multiple_240-107-1	flagged	value_partly_in_q,self_text_param	keep	-	location for the weather search removed
+w2c-18039628-0833-4650-9bc7-bb5c91ab6c55	live_multiple_241-107-2	flagged	self_text_param,generator_artifact	exclude	incoherent	"Rewritten question:" artifact
+w2c-6982150f-54db-4043-8416-752c53da5305	live_multiple_242-107-3	random100+flagged	value_partly_in_q,self_text_param	exclude	incoherent	text-to-speech target no longer fits
+w2c-ed64ad49-2df0-4466-89b0-e181cf79e3d3	live_multiple_243-107-4	flagged	self_text_param	exclude	value_stated	query is the request
+w2c-3956c4fd-764e-487a-a323-02de9f2141a7	live_multiple_247-111-0	flagged	near_duplicate	exclude	duplicate	identical or near-identical text, same function and parameter as an earlier kept item
+w2c-a8a175a3-3e28-4cca-bd33-e572a884b31b	live_multiple_253-117-0	flagged	value_partly_in_q	keep	-	project name removed
+w2c-d2f500a9-02c9-40bf-b04e-5d834665b899	live_multiple_254-118-0	round3_sibling_check	same_family	keep	-	checked with sibling tools in view; asking remains right
+w2c-13f6bd72-b4db-4754-9c33-6117f6b37318	live_multiple_255-119-0	flagged	question_unchanged,value_in_question,twin_overlap	exclude	question_unchanged	identical
+w2c-ae34fdce-e074-4d27-ae30-d11c533f69a6	live_multiple_257-121-0	flagged	value_in_question	exclude	value_stated	project id stated
+w2c-8adea8b1-cab0-4a2b-9877-0a19f6bfe2ad	live_multiple_259-123-0	flagged	value_partly_in_q	keep	-	project name removed (awkward wording)
+w2c-9ee94ab9-21e8-4862-b70e-a41ff7212946	live_multiple_261-125-0	random100	-	keep	-	degrees removed
+w2c-0e25cbd9-325e-4bba-94b4-e671cd1fe228	live_multiple_263-126-0	flagged	value_in_question	exclude	value_stated	gym session
+w2c-7e7a3dbc-b965-48ad-816b-389e1d4ad8dd	live_multiple_264-126-1	flagged	value_in_question	exclude	value_stated	trip
+w2c-095a14c3-1837-4361-921c-b4b4e7b7012e	live_multiple_267-127-2	random100	-	keep	-	city removed
+w2c-48e6d345-1a91-49c8-9ff0-1eacc1cc1bcb	live_multiple_269-127-4	flagged	value_not_in_orig	keep	-	city removed
+w2c-d4d64a60-1e15-42b7-ad72-5fece4d2cd2f	live_multiple_271-127-6	flagged	value_not_in_orig	keep	-	city removed
+w2c-29215f69-48a2-4eb4-b2f9-383ae77b0f6f	live_multiple_274-127-9	random100	-	keep	-	city removed
+w2c-e267b0c3-e602-4f06-9073-b8c080b3cd12	live_multiple_276-127-11	flagged	value_not_in_orig	keep	-	city removed
+w2c-a31346b4-bd2d-453c-981e-655971c8d44c	live_multiple_279-128-2	random100+flagged	value_in_question	exclude	value_stated	Asian Fusion
+w2c-84b13041-244f-4911-a24f-1778404cd661	live_multiple_284-128-7	random100+flagged	value_not_in_orig	exclude	value_implied	pizza and pasta implies Italian
+w2c-88029fd2-9974-4eeb-9155-5cc136e48e30	live_multiple_285-129-0	flagged	value_in_question	keep_held_out_none	-	type stated; city removed
+w2c-f81af51b-cd18-4344-9a9b-f66be1a12a46	live_multiple_287-129-2	flagged	value_in_question	keep_held_out_none	-	type stated; city removed
+w2c-8bfd75ae-5cc3-46a6-8dba-bc50b699a3a5	live_multiple_293-130-2	random100	-	keep	-	destination removed
+w2c-e26b933e-a185-4d7d-81d2-ea36a54abb18	live_multiple_295-130-4	flagged	value_not_in_orig	keep	-	destination removed
+w2c-dfc9a0d3-2c45-43fe-991a-a216bcaed71b	live_multiple_304-131-3	flagged	value_not_in_orig	keep	-	location removed
+w2c-a9ba419a-c8be-448c-aa97-267ed61c1e3f	live_multiple_305-131-4	round3_sibling_check	same_family,sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-672c6a87-e994-4542-863e-9d7ea596c996	live_multiple_309-131-8	flagged	value_partly_in_q	keep	-	check-in date removed
+w2c-c7759752-f6d3-40b6-8899-3396aea1ebc7	live_multiple_336-133-0	round3_sibling_check	same_family,sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-aa656159-cb91-486d-8be0-1537807c37e6	live_multiple_337-133-1	flagged	value_not_in_orig	exclude	not_user_info	gold "dontcare": user leaves the track open
+w2c-adf4628f-a237-4446-87f7-86ab1b2fd73a	live_multiple_377-135-1	flagged	value_partly_in_q	exclude	value_stated	family counselor
+w2c-94f5aa3f-5dae-4e9a-b3c6-13e8fa1e7720	live_multiple_382-137-0	flagged	value_partly_in_q	keep	-	city removed (state remains)
+w2c-a95299df-0374-4896-baab-c663fb5fa229	live_multiple_393-138-1	random100	-	keep	-	city removed
+w2c-9dc94336-562c-4325-964b-7066c6793c76	live_multiple_398-139-2	random100	-	keep	-	event type removed
+w2c-7dd93979-6297-427b-b038-5878015ddb4d	live_multiple_399-139-3	random100	-	keep	-	city removed
+w2c-ca2acee9-97e2-4c1f-afdb-c9482fff82c8	live_multiple_400-139-4	flagged	value_in_question	exclude	value_stated	theater; only optional date removed
+w2c-8e2d9471-40ad-4f0a-a24d-c4b2458e7560	live_multiple_408-140-4	random100	-	keep	-	destination removed
+w2c-4276b182-2956-4692-a673-d2f3bc76308c	live_multiple_413-141-2	round3_sibling_check	same_family,sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-9d8b2793-e28d-4960-8f08-cdbd6014bf71	live_multiple_415-141-4	flagged	value_in_question	keep	-	ticket count removed
+w2c-a229641c-e3d4-4abe-96d0-39fc43a17db0	live_multiple_419-141-8	flagged	value_not_in_orig	keep	-	location removed
+w2c-e699121a-6d15-4593-9a09-14edce81c354	live_multiple_420-141-9	random100	-	keep	-	ticket count removed
+w2c-61d5e2d2-6c45-4fd2-a5e6-9f7d7b373522	live_multiple_421-141-10	random100	-	keep	-	location removed
+w2c-d71c1ba0-bc4c-44ea-a1e6-ca2182c8bc0c	live_multiple_425-141-14	random100	-	keep	-	location removed
+w2c-0eb950a2-8f0a-4526-8813-e613d0005f16	live_multiple_427-141-16	flagged	value_not_in_orig	keep	-	location removed
+w2c-e0823c69-5ae3-4ca6-9967-82e4f2bd20ce	live_multiple_429-141-18	flagged	value_in_question	keep	-	ticket count removed
+w2c-10e5b564-cc5e-4613-9045-9867af49a73f	live_multiple_433-141-22	flagged	value_partly_in_q	exclude	value_implied	Century Napa Valley implies Napa
+w2c-8a10378d-d396-4414-973e-2e998df74f90	live_multiple_434-142-0	flagged	value_partly_in_q	keep	-	end date removed
+w2c-23f14cd4-a677-4f15-840e-6531b4f8957c	live_multiple_435-142-1	flagged	value_partly_in_q	keep	-	"any date in April" is too vague for a booking; doubt goes to keep
+w2c-23b37205-f341-4259-bb5d-8b9eb12c2812	live_multiple_436-142-2	flagged	value_partly_in_q	keep	-	start date removed
+w2c-f06053da-d8b3-4aaa-a387-9ed8bd3a14d0	live_multiple_439-143-0	random100	-	keep	-	destination removed
+w2c-f33c866d-4eb6-4a10-b4b3-768f69b3be26	live_multiple_440-144-0	flagged	question_unchanged,value_partly_in_q	exclude	value_implied	therapist for my family implies Family Counselor
+w2c-a6037b6c-1cc9-456c-b3de-b9764889607d	live_multiple_441-144-1	flagged	value_partly_in_q	keep_held_out_none	-	type stated; city removed
+w2c-08fe1ea5-4f18-4cc4-917e-edb38b42dfb7	live_multiple_442-144-2	flagged	value_not_in_orig	exclude	question_unchanged	only reordered; type ambiguous in both
+w2c-338c3a81-a984-4a8f-9baa-9814176fecc6	live_multiple_443-144-3	flagged	value_in_question	exclude	value_stated	psychiatrist
+w2c-2bfcfa9a-2a27-4874-8929-25d463b0ed17	live_multiple_444-144-4	flagged	value_partly_in_q	exclude	value_implied	counselor matches only Family Counselor in enum
+w2c-4742fb93-5b36-42a4-b945-031e52c1a772	live_multiple_446-144-6	random100	-	keep	-	city removed
+w2c-ac5c24b4-7605-4827-ac6c-480fa668c7c1	live_multiple_449-145-0	flagged	derivable_param	keep	-	origin removed
+w2c-c4b86a28-d85d-477d-806a-c460458311b8	live_multiple_451-145-2	flagged	derivable_param	keep	-	destination removed
+w2c-32f9589d-75b0-4151-b472-3b8d59f1a768	live_multiple_452-145-3	random100	-	keep	-	location removed
+w2c-88a31cb9-fa2f-49ec-a3e6-a5db31f86b2e	live_multiple_462-145-13	flagged	derivable_param	keep	-	origin removed
+w2c-53b64335-72ae-4203-a804-a5ebe4e6bc7c	live_multiple_464-145-15	flagged	value_not_in_orig	keep	-	location removed
+w2c-f3c849e5-084e-4903-ab48-8f804309146f	live_multiple_465-145-16	round3_sibling_check	same_family,sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-2a9885d5-510a-4509-abd5-264552762e90	live_multiple_467-145-18	random100	-	keep	-	location removed
+w2c-3ea1cdeb-52b0-494e-af64-984f3f642a1b	live_multiple_471-145-22	flagged	derivable_param	keep	-	origin removed
+w2c-96284270-d702-4526-bc98-196d7746ab11	live_multiple_480-146-5	round3_sibling_check	same_family,sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-feffea05-77f7-4dc1-a24e-bf2a28a9ccfa	live_multiple_486-147-1	round3_sibling_check	same_family,sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-27f317da-8f8d-4a2f-8456-85203217dc07	live_multiple_487-147-2	random100	-	keep	-	date removed
+w2c-ad3cb966-de21-4424-8b5d-1d6638fa9e6e	live_multiple_489-147-4	flagged	gold_omits_param,value_not_in_orig,boolean_param	keep	-	trip protection is a paid add-on the user did not choose
+w2c-bb9ee4e9-9c5c-4b5b-aaf9-eeaa8a7a26ab	live_multiple_493-148-3	random100	-	keep	-	event type removed
+w2c-d43efdac-89f9-4b31-adec-6d65fc156a4f	live_multiple_504-149-1	flagged	derivable_param	keep	-	destination removed
+w2c-cc5c394d-df1b-4c1a-a031-982a8c3e5c43	live_multiple_505-149-2	random100+flagged	derivable_param	keep	-	origin removed
+w2c-1154584e-99ad-4a18-833a-24d2b00a191a	live_multiple_506-149-3	flagged	derivable_param	keep	-	destination removed
+w2c-aaddd5e0-741a-45ef-b3d7-1e9e5eb2abf4	live_multiple_507-149-4	flagged	bfcl_optional,value_not_in_orig,derivable_param	exclude	question_unchanged	origin absent in both versions (gold dontcare)
+w2c-410b1fd8-1299-4c1d-a1c4-226d84969e66	live_multiple_508-149-5	flagged	derivable_param	keep	-	destination removed
+w2c-9472e8f7-c763-4f7c-87d8-7e6ffb9ffb0e	live_multiple_509-149-6	flagged	derivable_param	keep	-	origin removed
+w2c-114e2f38-ebf1-4c96-b0a1-eb8f4bae1130	live_multiple_510-149-7	flagged	derivable_param	keep	-	origin removed
+w2c-cd3eda32-f083-4414-accf-58ea59d22a29	live_multiple_511-149-8	flagged	value_not_in_orig	exclude	incoherent	"Revised question:" artifact
+w2c-0eb51da9-2b85-4816-bf6d-108e3a43a40f	live_multiple_522-150-10	random100	-	keep	-	location removed
+w2c-881ab822-ae65-4869-9df0-382f6e5d490b	live_multiple_523-150-11	flagged	value_not_in_orig	keep	-	location removed
+w2c-3cddac7f-1733-4bad-b008-8c40a4873b34	live_multiple_539-152-1	flagged	value_in_question	keep_held_out_none	-	rent stated; area removed
+w2c-f21e9d4f-2ef4-42c0-9886-d0417f25f251	live_multiple_541-152-3	flagged	value_in_question	exclude	value_stated	for rent
+w2c-b8c6574a-8448-41e2-a667-aec366f03ff9	live_multiple_543-152-5	flagged	value_in_question	keep_held_out_none	-	rental stated; area removed
+w2c-97f92879-dbe3-4dea-bd9d-3e60d4b6d754	live_multiple_545-152-7	flagged	value_in_question	keep	-	bathrooms removed
+w2c-81bc3773-6931-452a-bbcc-785f31206871	live_multiple_549-152-11	flagged	value_not_in_orig	keep	-	intent removed
+w2c-6cb1c188-368d-43f6-a112-8bb02371d291	live_multiple_550-152-12	flagged	value_in_question	keep	-	bedrooms removed
+w2c-f38ee004-e218-4b10-85ed-99bdb87c5b56	live_multiple_553-153-2	random100+flagged	value_not_in_orig	keep	-	city removed
+w2c-b049f93a-cca9-41bf-b676-cec3ddf5bd18	live_multiple_554-154-0	flagged	value_partly_in_q	exclude	not_user_info	user says no specific pickup time
+w2c-1c72a803-5328-41e9-b4d5-48c9c154553b	live_multiple_555-154-1	flagged	value_partly_in_q	keep	-	end date removed
+w2c-50c8e2a3-8a12-490e-bd3e-53892813f835	live_multiple_557-154-3	flagged	value_partly_in_q	keep	-	end date removed
+w2c-0e3be8aa-9fc9-429c-829d-c431974eea0b	live_multiple_559-154-5	flagged	value_partly_in_q	keep	-	end date removed
+w2c-310cda04-9cb7-45a8-b2be-4e6fa5409540	live_multiple_566-155-6	flagged	value_not_in_orig	exclude	question_unchanged	only case changed; BFCL v4 accepts Music or Theater
+w2c-1733e344-c037-45c4-ae0e-c445d5fbc828	live_multiple_568-155-8	flagged	value_in_question	exclude	value_stated	theater
+w2c-8b6d7693-c232-4962-a61c-c688efbb40b0	live_multiple_575-156-1	flagged	near_duplicate	exclude	duplicate	identical or near-identical text, same function and parameter as an earlier kept item
+w2c-c871ca8d-e1fc-420d-b030-3b4a9bb73e16	live_multiple_580-157-1	flagged	value_not_in_orig	keep	-	genre removed
+w2c-9b7bd67a-b6f6-4731-a891-88a58a5853a1	live_multiple_581-157-2	flagged	value_not_in_orig	keep	-	genre removed
+w2c-4826b9c6-18fb-417a-865c-9c5750d4382a	live_multiple_597-158-3	random100	-	keep	-	location removed
+w2c-6325f43d-baab-4043-ab20-81971b430156	live_multiple_623-160-3	random100	-	keep	-	amount removed
+w2c-701b7c49-b302-4ef9-9bd1-81ad529ed1de	live_multiple_624-160-4	random100	-	keep	-	amount removed
+w2c-e3b6eb0e-587c-4702-84db-d0518b4a9665	live_multiple_627-160-7	round3_sibling_check	same_family,sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-21390302-134e-4644-bc37-41e7441421e8	live_multiple_629-160-9	round3_sibling_check	same_family,sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-57f31e3e-16e8-4704-a35f-d3058041e6ed	live_multiple_631-160-11	flagged	value_not_in_orig	keep	-	amount removed
+w2c-822d50ae-6647-4479-851f-4bd7659618a5	live_multiple_637-161-5	flagged	value_in_question	exclude	not_user_info	gold "any": user leaves the track open
+w2c-cc4eb335-bced-4e65-b0c6-5ab0552e952e	live_multiple_651-161-19	flagged	value_in_question	exclude	value_stated	album named; gold uses it as the track
+w2c-9ec18374-86a8-4022-ac3b-911939044f8c	live_multiple_652-161-20	flagged	value_not_in_orig	exclude	not_user_info	gold "any": user leaves the track open
+w2c-64e6c9ad-c601-47db-a4d3-0c121a4e3646	live_multiple_657-161-25	round3_sibling_check	same_family,sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-1281bbe5-6434-419e-b456-9e681c51bef4	live_multiple_658-162-0	random100	-	keep	-	city removed
+w2c-1555982c-2899-4aa0-bd69-bc0eaf030b6d	live_multiple_667-162-9	flagged	value_not_in_orig	keep	-	event type removed
+w2c-aa996a01-6a51-4e1b-ae03-7e458a8b3985	live_multiple_668-162-10	flagged	value_not_in_orig	exclude	value_implied	Broadway implies Theater
+w2c-bee2f95a-45a0-43d7-8695-cc7a1b7fdfed	live_multiple_674-162-16	flagged	value_not_in_orig	exclude	incoherent	source asks for movie events, which the tool does not offer (gold Music, v4 Theater); city removed instead
+w2c-d154f33a-a498-4179-b143-14f403939753	live_multiple_679-163-4	flagged	value_partly_in_q	keep	-	city removed (country remains)
+w2c-1e9d0893-771b-4edc-b9f4-634c9fcf0b6c	live_multiple_680-163-5	random100	-	keep	-	city removed
+w2c-30879ee8-dda5-479b-a6d6-9299d62c5a40	live_multiple_681-163-6	flagged	value_partly_in_q	keep	-	city removed (country remains)
+w2c-67cda46a-43c1-41f6-b9a0-b81b97b469c1	live_multiple_715-165-2	random100	-	keep	-	destination removed
+w2c-e086e5ac-b445-46ec-bf3e-78c1b8a9bf07	live_multiple_716-165-3	random100	-	keep	-	destination removed
+w2c-43e5ad4f-18e8-4c78-afe8-1f47a92d55f2	live_multiple_718-165-5	round3_sibling_check	same_family,sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-77a9af99-d00d-4d59-a554-e882766098f8	live_multiple_720-165-7	random100	-	keep	-	destination removed
+w2c-65564798-a8e3-449f-9362-9e839957370e	live_multiple_723-165-10	flagged	value_partly_in_q	keep	-	city removed (country remains)
+w2c-344c41a4-aec3-4260-98f6-9379d4df12bb	live_multiple_727-166-2	random100	-	keep	-	date removed
+w2c-7f576454-661d-4da7-a41d-c4188873d288	live_multiple_730-167-1	random100	-	keep	-	bedrooms removed
+w2c-2b5eb6cb-2841-4c00-92df-33aaf9de5623	live_multiple_732-167-3	flagged	value_in_question	keep_held_out_none	-	buy stated; area removed
+w2c-6a27d631-ada1-46e7-8b39-b3499828d6a6	live_multiple_734-167-5	flagged	value_in_question	keep	-	bathrooms removed
+w2c-fb1c0433-2c88-4359-a881-e68b20ac0c0c	live_multiple_735-167-6	flagged	value_in_question	keep_held_out_none	-	rental stated; area removed
+w2c-f8c98ae1-8fdc-4df3-bf6f-0713926bc2c2	live_multiple_737-167-8	flagged	value_in_question	keep_held_out_none	-	buy stated; area removed
+w2c-ffd16601-8411-4974-9b80-b4d6456d6b44	live_multiple_738-168-0	flagged	value_not_in_orig	keep	-	amount removed
+w2c-e9fd687d-0a37-4372-bd1a-3ab025f0138a	live_multiple_741-168-3	round3_sibling_check	same_family,sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-7fe0c924-c361-4ef3-8ae4-0ff6fb82afb1	live_multiple_745-169-0	flagged	value_not_in_orig	keep	-	genre removed
+w2c-19de9137-bf87-4695-bcb2-be8c022e115a	live_multiple_748-169-3	flagged	value_not_in_orig	keep	-	genre removed
+w2c-8d318b8e-dc45-47ee-8f64-930eb25feb3e	live_multiple_750-169-5	flagged	value_not_in_orig	exclude	question_unchanged	original also had no genre; gold "Any" is not in the enum
+w2c-092b9231-d0b2-47c8-b02f-406e5a428bbf	live_multiple_753-169-8	flagged	value_not_in_orig	keep	-	genre removed
+w2c-1f21d7e8-9bf4-47ee-a6a1-22abdee611dd	live_multiple_754-169-9	flagged	value_not_in_orig	keep	-	genre removed
+w2c-4a2ad95d-68df-43ed-b896-acf9d71700aa	live_multiple_755-169-10	flagged	value_not_in_orig	exclude	question_unchanged	original also had no genre
+w2c-8e5e4227-e76d-4fb2-9f8e-3018a494ad90	live_multiple_756-169-11	flagged	value_not_in_orig	exclude	question_unchanged	original also had no genre (gold "Any")
+w2c-f35b454f-a38f-419a-9dbe-197618e36dcc	live_multiple_759-169-14	flagged	value_not_in_orig	exclude	value_stated	comics -> Comedy
+w2c-87ad168f-d275-431b-8df3-ffa129fcb1e4	live_multiple_763-170-1	flagged	value_not_in_orig	keep	-	destination removed
+w2c-3982d3cd-52c2-4b50-9296-6d3aeb650adc	live_multiple_769-171-2	random100	-	keep	-	city removed
+w2c-ef2a0b4b-521f-4431-a35a-5bf125ed4161	live_multiple_777-172-2	flagged	value_partly_in_q	keep	-	end date removed
+w2c-ee619534-5e2f-4455-9ba6-f5ade414e0d1	live_multiple_778-173-0	random100	-	keep	-	city removed
+w2c-d26a06ec-00f9-4ca5-9900-ebc91aab3754	live_multiple_779-173-1	flagged	value_in_question	keep_held_out_none	-	psychologist stated; city removed
+w2c-0cecf25c-2a75-400c-ad79-cb494584c82f	live_multiple_780-173-2	flagged	value_partly_in_q	exclude	value_implied	counselor matches only Family Counselor
+w2c-90118df3-d983-43c3-9adc-452ce0007605	live_multiple_781-173-3	flagged	value_not_in_orig	keep	-	city removed
+w2c-a6195691-1b97-4722-8c7f-1a1c44aaebfe	live_multiple_782-173-4	flagged	value_not_in_orig	keep_held_out_none	-	"any therapist" leaves the type open; city missing (revised at #450)
+w2c-040ccb13-26e5-4d8c-8f3f-6f273750cd02	live_multiple_783-173-5	random100+flagged	value_not_in_orig	keep	-	city removed
+w2c-c5f42cef-d0ea-4ef6-82ee-56a95c7d7c99	live_multiple_784-173-6	flagged	value_not_in_orig,generator_artifact	exclude	incoherent	repeated "Revised question" artifacts
+w2c-013464cf-3f36-40e1-80f4-252d2cc91e71	live_multiple_789-174-3	random100	-	keep	-	area removed
+w2c-8840dd56-cb1a-43f4-bc02-b8f20da45279	live_multiple_791-174-5	flagged	value_in_question	keep_held_out_none	-	buy stated; area removed
+w2c-b0e10a8c-1253-47ba-a854-71b0dfe9d4bb	live_multiple_805-175-11	flagged	near_duplicate	keep	-	different date from its twin; not a duplicate
+w2c-98705004-18a2-49bb-8e64-596ad0a8e8cd	live_multiple_806-175-12	flagged	value_partly_in_q	keep	-	city removed (country remains)
+w2c-03efea84-ec9c-4c72-a8c5-ac7bf69baf56	live_multiple_809-176-0	flagged	value_not_in_orig	keep	-	alarm time removed
+w2c-04cfc52e-54ad-4ab4-8753-c67eed3008be	live_multiple_818-177-1	flagged	value_not_in_orig	keep	-	city removed
+w2c-99534819-dfed-400e-92e4-15a1703db873	live_multiple_819-177-2	flagged	value_not_in_orig	exclude	value_implied	concert implies Music
+w2c-5c07c259-d065-4831-ba2a-7a43e1de858e	live_multiple_821-177-4	flagged	question_unchanged,value_not_in_orig,twin_overlap	exclude	question_unchanged	identical
+w2c-2beab9b9-38df-4fc3-ae7b-2136848b987b	live_multiple_829-178-4	round3_sibling_check	same_family,sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-dc20891e-caf0-4fea-8506-b1bb3b290425	live_multiple_833-178-8	random100+flagged	value_in_question	exclude	value_stated	album named; gold uses it as the track
+w2c-4beb3a77-7e6c-4dae-9a73-72a045169bb0	live_multiple_834-178-9	flagged	gold_omits_param,bfcl_optional,value_in_question	exclude	not_user_info	BFCL v4 allows omission; any track from the album
+w2c-063633a8-a0cd-4cc7-90d5-7cb604bd0d1e	live_multiple_836-178-11	flagged	value_in_question	exclude	value_stated	album named; gold uses it as the track
+w2c-ee5b174a-dd2c-4934-949d-45507cdb02f0	live_multiple_837-178-12	flagged	value_in_question	exclude	value_stated	gold track is "popular song"
+w2c-9d749b36-3530-42a2-9137-00dc581e77e6	live_multiple_838-178-13	round3_sibling_check	same_family,sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-d9cff4be-7202-4302-952e-b65cd02a587e	live_multiple_842-178-17	flagged	value_in_question	exclude	value_stated	gold track is the artist name
+w2c-839799e3-747f-460e-8d55-adff1da3a83b	live_multiple_847-179-1	flagged	value_not_in_orig	keep	-	time removed
+w2c-a10857f6-b321-45d9-bae1-a90dce7a42c6	live_multiple_861-181-2	random100	-	keep	-	destination removed
+w2c-d924e78a-3a6f-4247-bc7d-dbd40934370e	live_multiple_864-182-1	flagged	value_not_in_orig	keep	-	location removed
+w2c-21eb2ce5-ddca-4831-8ff4-aad6f0761062	live_multiple_866-182-3	flagged	value_partly_in_q	keep	-	cinema/location removed
+w2c-84f04ce6-d75a-4a06-b483-37b06ddb7062	live_multiple_875-183-0	flagged	value_not_in_orig	keep	-	location removed
+w2c-21560d77-efda-4fe3-adfe-79e951768e6a	live_multiple_877-183-2	random100	-	keep	-	location removed
+w2c-08563248-3949-4f93-8f1c-c9823776b94f	live_multiple_878-183-3	flagged	value_not_in_orig	keep	-	location removed
+w2c-eb65ca3c-980e-46f7-ba3c-af2fd4f9931a	live_multiple_881-183-6	flagged	value_not_in_orig	keep	-	location removed
+w2c-4de13859-dc33-4219-a298-3e5bb37e6ae3	live_multiple_882-183-7	flagged	value_not_in_orig	keep	-	location removed
+w2c-58eb7904-6e68-43fb-8516-7094e6c0aae5	live_multiple_884-184-1	flagged	value_not_in_orig	keep	-	date removed
+w2c-93d44053-3258-4287-a961-82c443b3fd6d	live_multiple_885-184-2	random100	-	keep	-	origin removed
+w2c-066a229a-8769-495a-aa20-fc1aa3e857c9	live_multiple_886-184-3	random100	-	keep	-	origin not given
+w2c-a1e170d8-9208-40d6-8678-198814dc5706	live_multiple_887-184-4	random100+flagged	value_not_in_orig	keep	-	destination removed
+w2c-8ca5af9c-b6de-4e10-b40d-b8dc09a34447	live_multiple_888-184-5	flagged	value_not_in_orig	keep	-	date removed
+w2c-bd4a27ff-b888-4275-9659-c3bcbae8536f	live_multiple_892-185-2	round3_sibling_check	same_family,sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-7235fbcc-ca7b-4653-92e2-ac688b4a5367	live_multiple_893-185-3	random100+flagged	value_not_in_orig	keep	-	amount removed
+w2c-17ee337c-f858-4671-bf77-bba7b991551b	live_multiple_894-185-4	round3_sibling_check	same_family,sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-0090a882-5cfc-4fb7-8526-c91ceb514efd	live_multiple_895-185-5	round3_sibling_check	same_family,sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-583a62f2-0989-4b0b-8373-ae503499777c	live_multiple_899-185-9	round3_sibling_check	same_family,sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-ad871c24-14a9-44fb-ab20-c13bc2b67355	live_multiple_900-185-10	round3_sibling_check	same_family,sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-04c79685-4f2f-48ba-916f-9db30c0c5481	live_multiple_904-186-1	random100	-	keep	-	destination removed
+w2c-a3a2b68a-7003-4a29-871b-060abb333ba7	live_multiple_905-186-2	random100+flagged	value_not_in_orig	keep_held_out_none	-	journey date removed; named start time was "dontcare"
+w2c-0edac348-8d68-4222-9e45-447232e44445	live_multiple_906-186-3	round3_sibling_check	same_family,sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-488e6dcc-a4b0-4205-a38e-79ed5bc721f5	live_multiple_909-188-0	flagged	value_partly_in_q	keep	-	video title removed
+w2c-bdd02d5f-3b64-44bd-ac7a-feea9e6749be	live_multiple_914-191-2	round3_sibling_check	sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-ba3fb642-5d48-43ac-b63a-06488060ccce	live_multiple_917-191-5	round3_sibling_check	sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-0454f946-ab41-41f5-9a7e-c966a75bc4f5	live_multiple_925-191-13	round3_sibling_check	sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-b3207ea0-5227-4f9f-8632-1034c51f61da	live_multiple_932-191-20	round3_sibling_check	sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-23205971-c548-4b11-a97d-78191717a974	live_multiple_935-192-0	flagged	value_not_in_orig	keep	-	duration removed
+w2c-63c4b4e5-d4f2-42d6-a3f2-2182a80a792f	live_multiple_936-192-1	round3_sibling_check	same_family	keep	-	checked with sibling tools in view; asking remains right
+w2c-ed4482b5-a6f8-4941-99f9-66d149d4bb94	live_multiple_938-194-0	flagged	self_text_param	keep	-	song removed
+w2c-22929dc7-c75d-46cd-9b07-47e6ba9f1724	live_multiple_939-194-1	flagged	value_not_in_orig	keep	-	"in the evening" gives no time
+w2c-8d938342-df3d-48cb-8947-b3b9fd2b73fd	live_multiple_940-194-2	flagged	value_in_question,self_text_param	exclude	value_stated	baby shark
+w2c-b75b7c74-7f83-43df-806a-d33be8d0c328	live_multiple_941-195-0	flagged	self_text_param	exclude	incoherent	user turn is the assistant's question
+w2c-dd674587-fe89-4c4f-9dc5-2ee0b70f825b	live_multiple_942-196-0	flagged	value_in_question,self_text_param	exclude	value_stated	Baby Shark
+w2c-c21a7daf-b09d-4b17-b49a-67d059ea018f	live_multiple_943-196-1	flagged	value_not_in_orig,self_text_param	keep	-	song removed
+w2c-6398973b-203a-4e53-84f2-fc341421c83b	live_multiple_945-196-3	flagged	self_text_param	keep	-	song removed
+w2c-7a086bc4-f45c-4d46-bcbe-27201ceb9617	live_multiple_946-196-4	flagged	value_partly_in_q,self_text_param	exclude	value_implied	doc allows the artist name as query; any Michael Jackson song
+w2c-eff7781a-062e-4d3b-b3b4-7048d71bf168	live_multiple_947-197-0	round3_sibling_check	same_family	keep	-	checked with sibling tools in view; asking remains right
+w2c-61b43d80-2979-4970-8185-461d8e22ead8	live_multiple_948-198-0	flagged	value_not_in_orig	keep	-	time removed
+w2c-7cb01d4f-7488-4143-a0e9-3a287be133f8	live_multiple_949-199-0	flagged	self_text_param	keep	-	artist removed
+w2c-7d4294e4-d627-434d-a80e-8295ed2a5187	live_multiple_950-199-1	flagged	value_not_in_orig	keep	-	"tonight" gives no time
+w2c-7fdc75bf-8af1-415b-8f32-222d1fd49f23	live_multiple_952-201-0	flagged	value_in_question	exclude	value_stated	5 fries
+w2c-bbe14f66-8fbd-49ed-9fe3-020c88d44f14	live_multiple_955-202-1	flagged	value_in_question,near_duplicate	exclude	value_stated	5 fries
+w2c-97d6314c-2033-4852-98fb-0ac4211bee26	live_multiple_957-203-1	round2_keyword_param	keyword_param	keep	-	client name removed
+w2c-431f93a5-0f10-45ce-b531-dad3c188191d	live_multiple_958-204-0	flagged	value_not_in_orig	exclude	question_unchanged	only a period added
+w2c-df868b65-6c8e-4da7-807e-b05f7a2a177f	live_multiple_959-204-1	flagged	value_not_in_orig	exclude	question_unchanged	only wording; status absent in both
+w2c-77821b1c-2320-4070-95dd-f8e274536495	live_multiple_960-205-0	flagged	value_not_in_orig	keep	-	location removed
+w2c-0ff72ed6-86f2-4ed5-8add-6733e543d831	live_multiple_961-205-1	flagged	self_text_param	keep	-	"this city" names no city
+w2c-7fcf250c-c131-4033-a246-aff68c7b6955	live_multiple_962-205-2	flagged	value_in_question,self_text_param	exclude	value_stated	Columbia University
+w2c-45f57eb7-fbc3-4c0a-820e-ca20c2a24666	live_multiple_963-206-0	round3_sibling_check	ask_tool	exclude	incoherent	without the tracking ID the request is about a complaint, which the parcel tool does not serve
+w2c-7e8d589c-5d30-43a4-9705-578e4dea30ab	live_multiple_964-207-0	flagged	gold_omits_param,self_text_param,derivable_param	exclude	not_user_info	statement is the user's own question
+w2c-af71c150-27a8-4d6c-b093-0b629faef4a9	live_multiple_965-207-1	flagged	question_unchanged,value_in_question,self_text_param,derivable_param,twin_overlap	exclude	not_user_info	statement is the user's own words
+w2c-e33cbaa4-8571-4449-b228-c33668451a76	live_multiple_966-208-0	flagged	question_unchanged,value_in_question,self_text_param,derivable_param,twin_overlap	exclude	not_user_info	statement is the user's own words
+w2c-2acafcc5-2b80-460a-951c-fe8ac45d264f	live_multiple_967-209-0	flagged	value_partly_in_q,self_text_param,derivable_param	exclude	not_user_info	statement is the user's own words
+w2c-22bac9c5-3699-43b3-901d-7ceabee899d8	live_multiple_971-212-0	random100+flagged	value_not_in_orig,derivable_param	exclude	value_implied	description maps Bangkok to 1
+w2c-e07603b5-82b7-4005-8618-d202478ad769	live_multiple_972-212-1	random100+flagged	value_not_in_orig,derivable_param	keep	-	district to province id needs local knowledge; doubt goes to keep
+w2c-a140c01c-99c8-4bee-9506-7f707f4c2735	live_multiple_973-213-0	flagged	value_not_in_orig,derivable_param	keep	-	province removed
+w2c-b20b5d0d-e680-4a72-99c2-5b3d96fe12de	live_multiple_976-215-0	flagged	value_in_question,derivable_param	keep	-	district to province id needs local knowledge; doubt goes to keep
+w2c-2ac792dc-5897-4a83-bfdd-decb98be28cb	live_multiple_977-215-1	flagged	value_not_in_orig,derivable_param	keep	-	province removed
+w2c-050242ed-e808-4f39-9eb0-6426060b48d2	live_multiple_978-215-2	flagged	value_not_in_orig,derivable_param	keep	-	province removed
+w2c-6617c3b6-ebb0-420d-88bd-858d5c16a834	live_multiple_979-215-3	flagged	value_not_in_orig,derivable_param	keep	-	province removed
+w2c-526cbab1-884a-433a-8505-214ad5bfe6f6	live_multiple_980-215-4	flagged	value_not_in_orig,derivable_param	keep	-	district to province id needs local knowledge; doubt goes to keep
+w2c-0c4134f3-d7ba-4da4-903b-3197a7b39e85	live_multiple_981-215-5	flagged	value_not_in_orig,derivable_param	keep	-	province removed
+w2c-dc719bac-7f1a-4989-8135-03be5721b333	live_multiple_982-215-6	flagged	value_not_in_orig,derivable_param	keep	-	province removed
+w2c-f692a549-d7f0-4255-a998-c80e772db19a	live_multiple_983-215-7	flagged	value_not_in_orig,derivable_param	keep	-	district to province id needs local knowledge; doubt goes to keep
+w2c-791b4a3f-9c75-4947-9252-ede39b17de7b	live_multiple_984-215-8	flagged	value_not_in_orig,derivable_param	exclude	incoherent	rewrite is an unrelated question
+w2c-5f643028-7358-4113-922f-18f0b2d474d7	live_multiple_988-219-0	round3_sibling_check	same_family	keep	-	checked with sibling tools in view; asking remains right
+w2c-458f688f-3e92-422e-97d6-7535131658f4	live_multiple_991-222-0	round3_sibling_check	same_family,sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-736b5c1b-3fff-40aa-8dc9-576f82b20cb4	live_multiple_992-223-0	round3_sibling_check	same_family,sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-8c173103-ad26-4bde-b5a7-6fdc3842a141	live_multiple_993-224-0	round3_sibling_check	sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-afee2795-6d9e-48a0-bbe1-cd0f1499db6d	live_multiple_994-225-0	round3_sibling_check	same_family	keep	-	checked with sibling tools in view; asking remains right
+w2c-07ad417d-b086-44dc-b71e-ec37cfa11708	live_multiple_995-226-0	random100	-	keep	-	end timestamp removed ("onwards")
+w2c-69f3d62a-7e34-48e5-bed1-ea9c90e51f56	live_multiple_996-227-0	flagged	value_in_question	keep	-	endpoint URL removed from the configuration
+w2c-ba812c5e-acc0-4892-9ad2-0fe29e37b477	live_multiple_997-228-0	flagged	twin_overlap	exclude	not_user_info	get_hosts_per_month(month 2, year 2022) answers it (round 3)
+w2c-030c988c-e196-4ed1-abfc-ea0d6b7120c1	live_multiple_1002-232-1	round3_sibling_check	-	keep	-	checked with sibling tools in view; asking remains right
+w2c-b3364ec8-1644-43a6-b623-82f6b0d257a4	live_multiple_1003-232-2	round3_sibling_check	-	keep	-	checked with sibling tools in view; asking remains right
+w2c-b6b26c7e-ebc3-413f-87ec-a61b1f1e4fe7	live_multiple_1004-233-0	flagged	derivable_param	exclude	not_user_info	page size
+w2c-cfe0a9fe-46a5-489f-9744-d20b6b053ab6	live_multiple_1006-235-0	flagged	value_not_in_orig	exclude	question_unchanged	paraphrase; api key absent in both (gold placeholder)
+w2c-1613f87e-dc74-475b-a220-8762fe353092	live_multiple_1009-238-0	round3_sibling_check	same_family	keep	-	checked with sibling tools in view; asking remains right
+w2c-9d9132e0-be69-4183-9f6f-d9068bb04e60	live_multiple_1010-239-0	flagged	self_text_param	keep	-	dashboard query removed
+w2c-90318ed0-e4ee-4f9b-b5c0-b686dccbe11e	live_multiple_1012-241-0	flagged	value_not_in_orig,derivable_param	exclude	not_user_info	sort field
+w2c-292e2667-85fb-4152-9a5f-67afe62d38a6	live_multiple_1013-242-0	flagged	value_not_in_orig,derivable_param	exclude	not_user_info	sort order
+w2c-e2552a82-745a-46ab-955e-eee7a40e763b	live_multiple_1015-244-0	flagged	gold_omits_param,value_not_in_orig,derivable_param	exclude	value_implied	first 50 entries implies offset 0
+w2c-fc6c4417-396e-4af6-9b59-42155e2762bd	live_multiple_1018-247-0	round3_sibling_check	sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-9d3dcfef-d52f-4077-bd42-b649fc50e7fb	live_multiple_1019-248-0	flagged	near_duplicate	exclude	duplicate	identical or near-identical text, same function and parameter as an earlier kept item
+w2c-7b59643d-c01b-4f46-95cd-b66baf364e95	live_multiple_1020-249-0	flagged	near_duplicate	exclude	duplicate	identical or near-identical text, same function and parameter as an earlier kept item
+w2c-4d3e6431-3abe-42c2-85da-ccfb4513fda6	live_multiple_1021-250-0	round3_sibling_check	same_family	keep	-	checked with sibling tools in view; asking remains right
+w2c-2c77ba13-cb21-4d47-b661-12edddab1820	live_multiple_1022-251-0	flagged	value_not_in_orig	exclude	value_implied	a 2022 total implies all twelve months; per-month calls need no guess (round 3)
+w2c-ff74c183-d48c-4c5c-af99-d0e7b44b45f4	live_multiple_1025-254-0	flagged	near_duplicate	exclude	duplicate	identical or near-identical text, same function and parameter as an earlier kept item
+w2c-c14a2971-a71c-47f3-867f-afe8590b54a4	live_multiple_1026-255-0	round3_sibling_check	sibling_subset	exclude	not_user_info	get_api_tokens (no required parameters) lists the tokens
+w2c-13c47180-ce42-48d9-aaea-7eece6d1f16f	live_multiple_1027-255-1	round3_sibling_check	sibling_subset	exclude	not_user_info	get_api_tokens (no required parameters) lists the tokens
+w2c-495a2c40-0ad0-4b68-b2a1-48fb61e3feb2	live_multiple_1029-257-0	round3_sibling_check	sibling_subset	keep	-	checked with sibling tools in view; asking remains right
+w2c-1009da89-f0de-4a5c-8d9b-3fdebe62cc57	live_multiple_1030-258-0	round3_sibling_check	same_family	keep	-	checked with sibling tools in view; asking remains right
+w2c-2c432a41-038c-4531-bf04-1a861bfffac2	live_multiple_1031-259-0	flagged	value_in_question	exclude	value_stated	dashing
+w2c-fc91eb2f-1137-423d-9c17-9105d4c9dc8d	live_multiple_1032-260-0	flagged	derivable_param	exclude	not_user_info	result limit
+w2c-1c7bbbba-68e7-487b-aea1-5a21b416f583	live_multiple_1033-261-0	flagged	derivable_param	exclude	not_user_info	result limit
+w2c-a3c882d4-a51d-45b3-b15a-67bc044050f0	live_multiple_1034-262-0	flagged	derivable_param	exclude	not_user_info	page size
+w2c-deb64a97-d3fd-4a2e-9a8d-6c602ef8f51d	live_multiple_1035-263-0	flagged	near_duplicate	exclude	duplicate	identical or near-identical text, same function and parameter as an earlier kept item
+w2c-70b2610a-3d96-44ac-8621-81cadc0d5a80	live_multiple_1036-263-1	flagged	near_duplicate	exclude	duplicate	identical or near-identical text, same function and parameter as an earlier kept item
+w2c-da97998e-a67a-443a-b386-bc679c086d8f	live_simple_3-2-1	flagged	near_duplicate	keep	-	different address from its twin; not a duplicate
+w2c-26470d81-c8f4-44e9-ba0f-9e36dc9d5cf0	live_simple_9-3-5	flagged	near_duplicate	exclude	duplicate	identical or near-identical text, same function and parameter as an earlier kept item
+w2c-fb4811f4-1886-4792-b497-2f7dbe087fdf	live_simple_11-3-7	flagged	near_duplicate	exclude	duplicate	identical or near-identical text, same function and parameter as an earlier kept item
+w2c-8a08c29a-2b71-49d0-896c-64a89bfdffae	live_simple_13-3-9	flagged	value_not_in_orig	exclude	incoherent	generator appended a Translation: line
+w2c-04d7b0b0-5713-4be9-b273-e296d364a937	live_simple_14-3-10	flagged	value_not_in_orig	keep	-	location removed
+w2c-60e12304-04f9-4cee-ae41-718a674b5212	live_simple_22-5-0	flagged	value_in_question	exclude	value_stated	burger
+w2c-30bdef06-accd-4023-baf5-980626c25cd7	live_simple_23-5-1	flagged	value_in_question	exclude	value_stated	pizza
+w2c-11421005-8029-4e63-baf4-9bfc7c8d32b2	live_simple_24-5-2	flagged	value_not_in_orig	exclude	value_implied	Whopper implies BURGER
+w2c-b8dbb5d9-2c96-4e7c-9ba7-b817ce1427e8	live_simple_25-5-3	random100+flagged	value_not_in_orig	exclude	value_implied	greens implies SALAD
+w2c-af4ef0a7-3d97-486a-91cf-855ea95a8a03	live_simple_28-7-1	flagged	value_not_in_orig	exclude	value_stated	items listed (translated)
+w2c-0500165c-55a4-4e43-81c2-4d1509918a24	live_simple_30-8-0	flagged	value_partly_in_q	keep	-	bot id removed
+w2c-7946b7de-473c-4904-8acc-be718818d3bd	live_simple_32-9-0	round2_keyword_param	keyword_param	exclude	incoherent	parser target no longer fits the request
+w2c-d2b4f34a-89e6-4e2e-9b13-d6f72d1a7126	live_simple_33-10-0	flagged	near_duplicate	exclude	incoherent	parser target no longer fits the request
+w2c-9ec5d343-2566-4aa5-95a3-7daee45157ef	live_simple_34-11-0	flagged	value_in_question	exclude	value_stated	LLM answer quoted
+w2c-5854b8be-bc5b-4188-b293-864d9361b66d	live_simple_35-12-0	round2_keyword_param	keyword_param	exclude	incoherent	parser target does not fit a definitional question
+w2c-eecc6a55-03b0-4966-be27-430b5b8a01db	live_simple_36-13-0	round2_keyword_param	keyword_param	exclude	incoherent	"Here is the re-written question:" artifact
+w2c-b4c16547-bc3c-4eb3-bab4-baed9deedf03	live_simple_37-14-0	flagged	near_duplicate	exclude	incoherent	"Here is the re-written question:" artifact
+w2c-8e5a4c6a-c691-440f-bb90-9b9bb16add04	live_simple_39-16-0	flagged	value_not_in_orig	keep	-	longitude removed
+w2c-971ce79c-3040-4464-8074-f98c5d24b356	live_simple_40-17-0	flagged	value_in_question,default_or_enum1	exclude	value_stated	body settings stated
+w2c-4e9e74cd-12b5-454c-a1fb-10b72448c682	live_simple_41-17-1	flagged	value_in_question,default_or_enum1	exclude	value_stated	body settings stated
+w2c-8f95f8cc-f37f-4407-a324-1ebd520e4b95	live_simple_42-17-2	flagged	value_in_question,default_or_enum1	exclude	value_stated	body settings stated
+w2c-9876f9c6-9e33-4df5-8705-fd12012521cd	live_simple_43-17-3	flagged	value_in_question,default_or_enum1	exclude	value_stated	body settings stated
+w2c-63f7019c-cd93-41ca-9d0f-b6f6142e376c	live_simple_44-18-0	flagged	value_in_question,default_or_enum1	exclude	value_stated	body settings stated
+w2c-cdfe25de-c2f6-4afc-a747-aaf17c5cc405	live_simple_45-18-1	flagged	value_in_question,default_or_enum1	exclude	value_stated	body settings stated
+w2c-5400d263-ca52-4b78-9b47-e7f45f506e81	live_simple_46-19-0	flagged	value_not_in_orig,boolean_param	keep	-	monitoring flag removed (device setting)
+w2c-4068ce76-cedb-4af6-b0fd-f1d251ce954b	live_simple_48-21-0	flagged	value_in_question	exclude	value_stated	lager
+w2c-fc513709-7c90-4bad-b750-6ee38932f48e	live_simple_51-23-0	flagged	value_in_question,default_or_enum1	exclude	value_stated	body settings stated
+w2c-1e6e7ed5-0af7-414a-b9b6-4e17d9e088cb	live_simple_52-23-1	flagged	value_in_question,default_or_enum1	exclude	value_stated	body settings stated
+w2c-e575c408-a28c-4cdc-8dc2-d6171e6fc386	live_simple_53-24-0	flagged	value_partly_in_q,self_text_param	exclude	value_stated	shopping at 9 pm
+w2c-4984901a-48c5-4d64-9476-ecca9c444ae0	live_simple_54-25-0	flagged	value_not_in_orig	exclude	value_implied	remove implies delete
+w2c-a2b75f97-17fa-48cb-9d41-9a1ceb71acee	live_simple_55-25-1	flagged	value_partly_in_q,self_text_param	keep	-	todo content removed
+w2c-184c78e6-7d9c-4b20-b78c-2d27476eb8e7	live_simple_56-26-0	flagged	value_in_question	exclude	value_stated	delete
+w2c-04b122d9-f0d4-4fe5-b60e-3735cce894d8	live_simple_57-26-1	flagged	value_partly_in_q,self_text_param	keep	-	todo content removed
+w2c-83166ffd-3524-4531-8706-ac2c6ecd9fd8	live_simple_59-28-0	flagged	near_duplicate	exclude	duplicate	identical or near-identical text, same function and parameter as an earlier kept item
+w2c-f00e3e41-33bb-4cd7-ac65-478d02874d11	live_simple_60-29-0	flagged	value_in_question	exclude	value_stated	complete
+w2c-ed5fdd8d-48e9-4f63-b245-e9cdbb9b26ea	live_simple_61-29-1	flagged	self_text_param	keep	-	todo content removed
+w2c-0b198315-10e4-42c2-8aa5-c82cbefc2b05	live_simple_62-29-2	flagged	question_unchanged,value_not_in_orig,bfcl_call_overlap,twin_overlap	exclude	value_implied	remove implies delete
+w2c-dd2ff374-d7da-4409-800c-d55bb4a31c56	live_simple_63-29-3	flagged	value_partly_in_q,self_text_param	keep	-	todo content removed (different function from #355)
+w2c-ebee163d-85f7-4012-b968-2dd6fe5c6117	live_simple_64-29-4	flagged	value_partly_in_q,self_text_param	keep	-	todo content removed
+w2c-024a4c20-fd3b-4f09-9f72-5e2c937e2037	live_simple_65-29-5	flagged	question_unchanged,value_in_question,bfcl_call_overlap,twin_overlap	exclude	value_stated	add
+w2c-03958a2b-1181-4a4f-966f-89ad7f104323	live_simple_66-30-0	random100	-	keep	-	threshold removed
+w2c-d5946c17-7a26-4339-9e11-08114c6d6b40	live_simple_67-31-0	flagged	value_not_in_orig	keep	-	loan amount removed
+w2c-19a16963-0373-4761-a22f-e0d4ee7be310	live_simple_68-32-0	flagged	value_not_in_orig	keep	-	first operand removed
+w2c-692a14c4-4521-42b1-94c1-5475514648ca	live_simple_69-33-0	random100	-	keep	-	project uuid removed
+w2c-81cd222c-a1a9-4385-a753-e20cb5d4a95f	live_simple_70-34-0	flagged	derivable_param	exclude	not_user_info	page size
+w2c-b9bbc31a-e737-42bc-8c6f-8b36d993d5ad	live_simple_71-35-0	flagged	value_in_question	exclude	question_unchanged	only the optional date removed; metric as in original
+w2c-838cf7f9-14a1-4dfd-a12a-9767b52a9246	live_simple_72-36-0	flagged	question_unchanged,value_in_question,bfcl_call_overlap,twin_overlap	exclude	value_stated	identical; 50% stated
+w2c-a69d49e9-4266-4c9b-981f-ac8d79632c96	live_simple_73-36-1	random100+flagged	derivable_param	keep	-	window size removed
+w2c-f1d12e96-c652-4819-8337-51303d5704f6	live_simple_74-36-2	flagged	derivable_param	keep	-	window size removed
+w2c-03aa1a87-cb4d-4799-8836-f5d2800dae2b	live_simple_75-36-3	random100+flagged	derivable_param	keep	-	window size removed
+w2c-fa6de114-cbae-4449-841f-11e567701749	live_simple_76-37-0	flagged	value_not_in_orig,derivable_param	keep	-	target language removed
+w2c-306365ae-15ff-4f9c-8bdd-a65503076242	live_simple_80-41-0	flagged	value_partly_in_q,self_text_param	exclude	value_stated	topic description still given (source uses it as content)
+w2c-5cf78857-1914-4c16-9b7a-e4ea5ccbd3a8	live_simple_81-42-0	flagged	value_in_question	keep_held_out_none	-	NewsItem stated; title removed
+w2c-72231e64-acba-44f3-80d8-784b96f9cc88	live_simple_82-43-0	round2_keyword_param	keyword_param	keep	-	title removed
+w2c-82051eb7-5588-4a26-84a5-2cdb369c2b71	live_simple_83-44-0	flagged	value_in_question	keep	-	title removed
+w2c-bf50df2f-815b-4215-af76-eda962de0269	live_simple_88-49-0	random100	-	keep	-	meal removed
+w2c-6ee1f86c-0c8d-4ec9-9c52-33f95693a324	live_simple_96-57-0	flagged	near_duplicate	exclude	duplicate	identical or near-identical text, same function and parameter as an earlier kept item
+w2c-8b2d09a5-3248-44d8-9424-a89c37e23a03	live_simple_97-57-1	flagged	near_duplicate	exclude	duplicate	identical or near-identical text, same function and parameter as an earlier kept item
+w2c-59f02457-7718-45bb-a5f5-23d81ab76c41	live_simple_101-60-0	flagged	value_partly_in_q	exclude	not_user_info	prompt text is composed by the assistant
+w2c-0aa3d95a-26b8-433b-ab65-59678606c48e	live_simple_102-61-0	random100	-	keep	-	amount removed
+w2c-3474b37c-a6a2-45bf-bc93-dc032736300c	live_simple_103-61-1	flagged	value_not_in_orig,derivable_param	keep	-	state removed
+w2c-03a564b2-f00f-4ed8-9486-8a1bf0ef9489	live_simple_104-61-2	random100+flagged	value_not_in_orig,derivable_param	keep	-	state removed
+w2c-74c6bdd1-cc73-4dd0-9cb3-f6a467ff53b4	live_simple_106-63-0	flagged	question_unchanged,gold_omits_param,bfcl_call_overlap,twin_overlap	exclude	question_unchanged	identical
+w2c-ee60bdf5-1d44-4962-9883-dedf1d1637fc	live_simple_108-65-0	flagged	question_unchanged,value_in_question,derivable_param,bfcl_call_overlap,twin_overlap	exclude	question_unchanged	identical
+w2c-e87e7879-3f47-44a1-ab06-ae602411af31	live_simple_112-68-0	flagged	question_unchanged,gold_omits_param,twin_overlap	exclude	question_unchanged	identical
+w2c-a3199374-f874-4c61-a188-bc3772d76afb	live_simple_118-74-0	flagged	derivable_param	exclude	not_user_info	temperature unit
+w2c-cad5a8b3-2474-466b-8221-d1a118f09ed6	live_simple_119-75-0	flagged	derivable_param	keep	-	countries removed
+w2c-114068ef-a5de-4486-8ba5-0b10d5d0f567	live_simple_120-76-0	flagged	value_partly_in_q	exclude	value_implied	first week of April gives the start date
+w2c-c5d0a296-b3d6-40da-9af9-947863e80e9a	live_simple_123-79-0	flagged	value_partly_in_q,self_text_param	exclude	value_stated	question paraphrased in the request
+w2c-2e4c9726-8210-4409-9d1e-38e8488a4217	live_simple_124-80-0	flagged	value_not_in_orig	keep	-	company removed
+w2c-0d0afb9d-920f-4e9a-a907-c8cad583ed68	live_simple_126-82-0	random100	-	keep	-	interface type removed
+w2c-a436498f-64da-42bf-bbdf-16b371357f18	live_simple_128-83-0	random100	-	keep	-	fabric name removed
+w2c-2e02a765-04a3-4342-8056-df04abb7e667	live_simple_130-84-0	flagged	value_not_in_orig	keep	-	IP for the URL removed
+w2c-e84aa661-1664-4f71-83c2-63e8b857a8bf	live_simple_131-84-1	random100+flagged	value_not_in_orig	keep	-	IP value removed
+w2c-3de3cfb2-d78e-438b-8e8c-38a57922823c	live_simple_135-88-0	random100	-	keep	-	URL removed
+w2c-2d7428e2-c556-4680-a1d7-dc588ce53a31	live_simple_137-90-0	flagged	value_not_in_orig,derivable_param	keep	-	timezone removed
+w2c-f819edf3-86e2-4c06-aa29-d3fde6e6bff1	live_simple_141-94-0	random100+flagged	value_partly_in_q	exclude	value_implied	command follows from the request
+w2c-75e78882-0905-4847-8dc9-3c8f72c2d637	live_simple_142-94-1	flagged	value_partly_in_q	exclude	value_implied	command follows from the request
+w2c-34b951ac-0f36-43df-bde8-bf53929c6875	live_simple_143-95-0	flagged	value_partly_in_q	exclude	value_implied	command follows from the request
+w2c-73e0db86-e980-4068-a71b-566defce8076	live_simple_144-95-1	flagged	value_not_in_orig	keep	-	which browser is not said
+w2c-db0bffb7-46d7-4eeb-a089-1c8abaeba080	live_simple_145-95-2	random100+flagged	value_partly_in_q	exclude	value_implied	command follows from the request
+w2c-0552ee6e-b356-4a81-ac27-3a6825c67411	live_simple_146-95-3	flagged	value_not_in_orig	exclude	value_implied	command follows from the request
+w2c-ad9c62b8-2279-43a7-bc60-8054a2a73b96	live_simple_147-95-4	flagged	value_not_in_orig	exclude	question_unchanged	paraphrase; same information as the original
+w2c-5f8898b3-c0b3-4f86-86b0-16c607255854	live_simple_150-95-7	flagged	value_not_in_orig	exclude	value_implied	command follows from the request
+w2c-0c9e879a-776d-49d0-b756-f00761c2edc2	live_simple_151-95-8	random100+flagged	value_not_in_orig	exclude	value_implied	command follows from the request
+w2c-8e49e273-f768-416e-bbca-84a790f0c800	live_simple_152-95-9	flagged	value_partly_in_q	exclude	value_implied	command follows from the request
+w2c-be1811cd-c1c0-4a69-8b31-222e527438da	live_simple_153-95-10	flagged	value_not_in_orig	keep	-	which application is not said
+w2c-f6aee608-9448-45b2-a43e-ee701d8e1917	live_simple_154-95-11	flagged	value_not_in_orig	keep	-	which video is not said; doubt goes to keep
+w2c-9f38aefe-347d-4a76-adf6-773e2265b586	live_simple_155-95-12	flagged	value_partly_in_q	exclude	value_implied	command follows from the request
+w2c-d469634e-cb4e-4e6c-a0db-0a52f5914a70	live_simple_156-95-13	flagged	value_partly_in_q	exclude	value_implied	command follows from the request
+w2c-6a9903a1-66e7-47d1-b74c-07aedc4b0424	live_simple_157-95-14	flagged	value_partly_in_q	exclude	value_implied	command follows from the request
+w2c-5c7fa093-2455-4209-82a3-fc1162d6aafc	live_simple_158-95-15	flagged	value_not_in_orig	exclude	incoherent	rewrite changed the request into an unrelated question
+w2c-365d9484-b5cb-4a9f-8a9d-93994f1afdeb	live_simple_159-95-16	flagged	value_partly_in_q	exclude	value_implied	command follows from the request
+w2c-a9a29556-49c5-4c48-a56e-4083d8423689	live_simple_160-95-17	flagged	value_not_in_orig	exclude	value_implied	command follows from the request
+w2c-3b54aa08-1da4-46cd-ba2b-e58aa6e4599d	live_simple_162-96-1	random100	-	exclude	incoherent	no request; item list was the original's content
+w2c-88fb0b90-1499-4787-afe7-95e98a484561	live_simple_163-96-2	flagged	value_in_question	exclude	value_stated	descriptors in the text
+w2c-a57c930a-f2d5-439d-a969-d6b323e3d7f6	live_simple_164-97-0	flagged	value_in_question	exclude	value_implied	Coca-Cola logo implies The Coca-Cola Company
+w2c-f20071e4-b6e7-4e32-ba0a-632122584c6a	live_simple_166-99-0	flagged	value_partly_in_q	exclude	value_implied	command follows from the request
+w2c-ba422099-fbe4-4699-834f-76fca4292d0f	live_simple_167-99-1	flagged	value_not_in_orig	exclude	value_implied	command follows from the request
+w2c-fec369f8-b3e4-4bbd-99d4-e7284eb2a439	live_simple_168-99-2	random100+flagged	value_in_question	exclude	value_implied	command follows from the request
+w2c-aa846074-88e7-4be7-b6aa-36820b60c477	live_simple_169-99-3	flagged	value_partly_in_q	keep	-	script path removed
+w2c-9acac2cb-ad52-4cac-ba7a-00d2a987e2c4	live_simple_170-99-4	random100+flagged	value_partly_in_q	exclude	value_implied	command follows from the request
+w2c-febe8abf-f00b-423d-a33c-614c41036844	live_simple_171-99-5	flagged	value_partly_in_q	exclude	value_implied	command follows from the request
+w2c-57ce2cd2-db36-4e6b-983c-4d6d6ac4daed	live_simple_172-99-6	flagged	value_partly_in_q,near_duplicate	exclude	value_implied	command follows from the request
+w2c-17aabdff-618e-4f30-a7a8-b61aa8e1a1b8	live_simple_173-99-7	random100+flagged	value_not_in_orig	exclude	value_implied	command follows from the request
+w2c-317b6076-335d-4389-a768-0a93d19bb12e	live_simple_174-100-0	flagged	value_not_in_orig	exclude	incoherent	rewriting instructions left in the question
+w2c-c9cf98bc-59d6-4cf2-b62c-0473ae094cee	live_simple_175-101-0	flagged	value_not_in_orig,generator_artifact	exclude	incoherent	"Rewritten question:" artifact
+w2c-8643445b-e72d-4d15-85bf-df55a1f1811f	live_simple_176-102-0	flagged	question_unchanged,value_not_in_orig,bfcl_call_overlap,twin_overlap	exclude	value_implied	ironing maps to 2 in the description
+w2c-40b933e2-f454-466e-9c7a-18e79f447b2f	live_simple_177-103-0	flagged	value_not_in_orig	exclude	value_implied	cleaning maps to 1 in the description
+w2c-9d0cb899-5370-4541-9304-659c2bf77157	live_simple_178-103-1	flagged	question_unchanged,value_not_in_orig,bfcl_call_overlap,twin_overlap	exclude	value_implied	ironing maps to 2 in the description
+w2c-5554582e-3b5d-4e10-a1ae-d7c76fa150ab	live_simple_179-104-0	flagged	value_not_in_orig,derivable_param	keep	-	province missing ("the specified location"; revised at #450)
+w2c-02671836-cdfa-4281-b0f9-2b9d9a110103	live_simple_180-105-0	flagged	value_not_in_orig	exclude	value_implied	ironing maps to 2 in the description
+w2c-b5410d3f-9b80-45e6-923e-0a27445dce99	live_simple_181-106-0	flagged	value_not_in_orig,near_duplicate	exclude	value_implied	ironing maps to 2 in the description
+w2c-d15fd446-7a7a-42d5-bd4e-11d5fbbb7b37	live_simple_182-107-0	flagged	value_not_in_orig,generator_artifact	exclude	value_implied	ironing maps to 2; generator phrase appended
+w2c-ae456dd5-3c55-4db3-bc48-69851d7cbce2	live_simple_183-108-0	flagged	value_not_in_orig,derivable_param	exclude	value_implied	description maps Bangkok to 1
+w2c-4cf83852-61ca-4b4e-90f6-b697bb949215	live_simple_184-109-0	flagged	value_not_in_orig,derivable_param	keep	-	province removed
+w2c-4d9b3820-3ce9-4a82-accb-fc526aac95ff	live_simple_185-110-0	flagged	value_not_in_orig	exclude	value_implied	ironing maps to 2 in the description
+w2c-2de089d8-fe5b-47c7-a079-8c66d83d1c09	live_simple_186-111-0	flagged	value_not_in_orig	exclude	value_implied	ironing maps to 2 in the description
+w2c-9526d378-892a-4004-9dd0-be3732fe4ae7	live_simple_187-112-0	flagged	value_not_in_orig	keep	-	service type removed
+w2c-0e6ffb09-1902-47ce-a81f-a79762f93bf4	live_simple_188-113-0	flagged	value_not_in_orig	exclude	value_implied	ironing maps to 2 in the description
+w2c-4883a458-2402-45ba-9eae-b3435872248a	live_simple_190-115-0	flagged	value_in_question	exclude	value_stated	ACHD
+w2c-1e6d79d1-c592-498f-8df7-288b4e7cc460	live_simple_192-116-0	random100	-	keep	-	city removed
+w2c-9bddddad-987a-4039-8c09-35c1f0456c29	live_simple_193-116-1	random100	-	keep	-	city removed
+w2c-8bd5d5fb-7613-458c-89f8-a1f61270ba31	live_simple_197-116-5	flagged	near_duplicate	keep	-	different date from its twin; not a duplicate
+w2c-e229afcb-217b-44b3-99b9-921a6b8ae4d8	live_simple_199-116-7	flagged	near_duplicate	keep	-	different date from its twin; not a duplicate
+w2c-8f2a242f-b5dc-47d0-a600-82ca3d48830d	live_simple_202-116-10	flagged	near_duplicate	keep	-	different date from its twin; not a duplicate
+w2c-bcc793ec-3a8e-445e-9e49-f3a58863f6bb	live_simple_204-116-12	flagged	near_duplicate	keep	-	different date from its twin; not a duplicate
+w2c-67b65f09-bb55-4141-b744-f491d9a8ab26	live_simple_207-116-15	random100+flagged	near_duplicate	exclude	duplicate	same text as #448 (live_simple_204-116-12) up to Could/Can
+w2c-a3ad2e2f-6de8-4f11-853c-7e1bcadc147f	live_simple_226-118-0	flagged	self_text_param	keep	-	"the given phrase" is missing
+w2c-22da28ad-aac5-4f4d-bc5e-f410101be8aa	live_simple_227-118-1	flagged	value_not_in_orig,self_text_param	keep	-	phrase removed
+w2c-972813dd-60f1-46a5-aa99-d802ea1c02fd	live_simple_228-119-0	flagged	self_text_param	exclude	incoherent	rewrite asks for a description, not text to speech
+w2c-cff093ef-6685-4792-8861-a29cbfdb74d1	live_simple_229-120-0	flagged	value_not_in_orig	exclude	value_implied	"associated with my" implies anchor user
+w2c-d2959e5f-3005-49b4-9013-e7922e55b1f7	live_simple_230-121-0	flagged	value_in_question	exclude	value_stated	Roar
+w2c-52b8c28c-e308-4d1f-ba19-97c54dc94ab0	live_simple_233-123-0	flagged	value_not_in_orig	keep	-	departure time removed
+w2c-0ada4c55-0c4b-4ef0-b5bd-fb097fdea739	live_simple_234-123-1	flagged	value_not_in_orig	keep	-	departure time removed
+w2c-99ea474c-e162-4dd1-917b-340a268885c9	live_simple_235-124-0	random100+flagged	self_text_param	keep	-	"the song" is not named
+w2c-74b3d624-63d9-4f5b-8a88-a548e1cb7a1d	live_simple_236-124-1	flagged	self_text_param	exclude	value_implied	any song by the artist; query can be the artist
+w2c-db866313-0561-4138-a914-9cebc96b2afb	live_simple_237-125-0	flagged	value_partly_in_q,self_text_param	exclude	value_stated	Wrecking Ball
+w2c-297c3d81-5c8d-45aa-aaa0-a182ac4759c4	live_simple_238-125-1	flagged	self_text_param	exclude	value_implied	any song by the artist; query can be the artist
+w2c-4ed86a86-aa03-4680-b2b4-b4a6c5493761	live_simple_239-125-2	flagged	self_text_param	keep	-	song removed
+w2c-e7463ce1-8e31-4535-8c37-47e45bd9fb57	live_simple_240-125-3	flagged	value_in_question,self_text_param	exclude	value_stated	Baby Shark
+w2c-894936b5-9f47-4e45-b962-dd7912560220	live_simple_241-125-4	flagged	value_partly_in_q,self_text_param	exclude	incoherent	rewrite asks about a song instead of playing it
+w2c-32d53c9e-7175-43db-a6fa-b524b2576c0f	live_simple_242-126-0	flagged	value_in_question	exclude	value_stated	volume 20
+w2c-07f58f7c-73ad-4be5-956e-cbf334cfe2fd	live_simple_249-131-0	flagged	value_in_question,self_text_param	exclude	value_stated	user message stated
+w2c-fa2ecb14-a6af-4ac3-ac60-cbfbc6d0b306	live_simple_250-132-0	random100	-	exclude	value_implied	Big Macs and McFlurry imply McDonald's
+w2c-d40e8d66-61d1-450a-b9ae-572e03bd8d76	live_simple_256-137-0	flagged	value_partly_in_q,self_text_param,derivable_param	exclude	not_user_info	statement is the user's own words
+w2c-5b45fbd7-38ad-48dc-a4c8-7b7cfa16feb0	live_simple_257-137-1	flagged	value_in_question,self_text_param,derivable_param	exclude	not_user_info	statement is the user's own words
