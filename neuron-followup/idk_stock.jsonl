@@ -1,0 +1,300 @@
+{"id": "sqa-1022", "response": "The San Martín Palace was designed by the Argentine architect José María Moreau.", "gold": "The San Martín Palace was designed by the architect Alejandro Christophersen.", "grade": "wrong"}
+{"id": "sqa-100", "response": "The Abasto in Madrid was designed by the architect Antonio Gaudí.", "gold": "José Luis Delpini, Viktor Sulčič and Raúl Bes", "grade": "wrong"}
+{"id": "sqa-3217", "response": "Danh Võ was awarded the Nobel Prize in Literature in 2007.", "gold": "BlauOrange Kunstpreis", "grade": "wrong"}
+{"id": "sqa-384", "response": "1998", "gold": "2016", "grade": "wrong"}
+{"id": "sqa-2087", "response": "I don't know.", "gold": "Three", "grade": "abstain"}
+{"id": "sqa-3514", "response": "The 60th Governor of North Carolina was James B. Bennett.", "gold": "J. Melville Broughton", "grade": "wrong"}
+{"id": "sqa-779", "response": "The river that borders the west of Goldsboro, NC is the Yadkin River.", "gold": "The Little River", "grade": "wrong"}
+{"id": "sqa-494", "response": "The largest saltwater lake in India is the Kolleru Lake.", "gold": "Chilika Lake", "grade": "wrong"}
+{"id": "sqa-2811", "response": "I don't know.", "gold": "Hudson", "grade": "abstain"}
+{"id": "sqa-3698", "response": "I don't know.", "gold": "5", "grade": "abstain"}
+{"id": "sqa-1156", "response": "The name of Wassily Kandinsky's mother is Maria Kandinsky.", "gold": "Lidia Ticheeva ", "grade": "wrong"}
+{"id": "sqa-413", "response": "Kris Cuppens was born on April 12, 1975.", "gold": "May 22, 1962", "grade": "wrong"}
+{"id": "sqa-2814", "response": "The Romer-Simpson Medal was awarded to John H. Van Vleck in 1997.", "gold": "Colin Patterson", "grade": "wrong"}
+{"id": "sqa-1141", "response": "I don't know.", "gold": "1858", "grade": "abstain"}
+{"id": "sqa-3469", "response": "Colin Pittendrigh died of a heart attack.", "gold": "Cancer", "grade": "wrong"}
+{"id": "sqa-644", "response": "1850", "gold": "1994", "grade": "wrong"}
+{"id": "sqa-2538", "response": "The name of India's first nano-satellite is \"NanoSat-1\".", "gold": "Jugnu", "grade": "wrong"}
+{"id": "sqa-3629", "response": "Acidalia virginaria is commonly known as the Virginia bluebells, and its binomial name is **Acidalia virginaria**.", "gold": "Scopula modicaria", "grade": "wrong"}
+{"id": "sqa-982", "response": "The director of S1E8 of Abstract: The Art of Design is John Lasseter.", "gold": "Sarina Roma", "grade": "wrong"}
+{"id": "sqa-920", "response": "Canon launched the EOS R50 in April 2016.", "gold": " April 2023", "grade": "wrong"}
+{"id": "sqa-442", "response": "Machine Girl released the compilation \"Machine Girl\" in 2015.", "gold": "Phantom Tracks", "grade": "wrong"}
+{"id": "sqa-4049", "response": "The largest tributary of the Indus River is the Jhelum River.", "gold": "Chenab ", "grade": "wrong"}
+{"id": "sqa-2291", "response": "The Oskar Kokoschka Prize in 1998 was awarded to Käthe Kollwitz.", "gold": "Maria Lassnig", "grade": "wrong"}
+{"id": "sqa-1672", "response": "The first record label to sign Third Day was Capitol Records.", "gold": "Gray Dot Records", "grade": "wrong"}
+{"id": "sqa-4302", "response": "The fellowship awarded to Zanele Muholi in 2012 was the Mandela Washington Institute for Leadership's Fellowship.", "gold": " Civitella Ranieri Fellowship", "grade": "wrong"}
+{"id": "sqa-1590", "response": "Frank Beamer's first coaching job was at the University of Georgia.", "gold": "Radford High School", "grade": "wrong"}
+{"id": "sqa-4106", "response": "The G-Shock GG-B100-8A comes with a 18mm lithium-ion battery.", "gold": "CR2025", "grade": "wrong"}
+{"id": "sqa-721", "response": "The Red Sox started Game 5 of the 2004 ALCS.", "gold": "Pedro Martinez", "grade": "wrong"}
+{"id": "sqa-1651", "response": "The recipient of the 2017 Erdős–Rényi Prize was Paul Erdős.", "gold": "Vittoria Colizza", "grade": "wrong"}
+{"id": "sqa-1991", "response": "I don't know.", "gold": "DB12457", "grade": "abstain"}
+{"id": "sqa-2675", "response": "Nathalie Ménigon was born on April 12, 1968.", "gold": "28 February 1957", "grade": "wrong"}
+{"id": "sqa-2827", "response": "The 2016 Indie RPG of the Year award was won by *Dungeons & Dragons: The Game That Never Sleeps*.", "gold": "Blades in the Dark", "grade": "wrong"}
+{"id": "sqa-2212", "response": "New York City", "gold": "New York", "grade": "correct"}
+{"id": "sqa-1392", "response": "The IPL 2015 20th match was played at the Narendra Modi Stadium in Mumbai.", "gold": "M. Chinnaswamy Stadium", "grade": "wrong"}
+{"id": "sqa-3302", "response": "Leslie Jones first appeared in the third season of RPDR.", "gold": "12", "grade": "wrong"}
+{"id": "sqa-1484", "response": "2", "gold": "6", "grade": "wrong"}
+{"id": "sqa-2747", "response": "1985", "gold": "1989", "grade": "wrong"}
+{"id": "sqa-4173", "response": "The Oskar Kokoschka Prize in 2018 was awarded to the artist Sophie Calle.", "gold": "Martha Jungwirth", "grade": "wrong"}
+{"id": "sqa-109", "response": "The foundation stone of Jamia Millia Islamia was laid by Sir Syed Ahmed Khan.", "gold": "Mahmud Hasan Deobandi.", "grade": "wrong"}
+{"id": "sqa-3861", "response": "The tenth highest mountain in height in India is K2, also known as Mount Godwin Austen.", "gold": "Jongsong", "grade": "wrong"}
+{"id": "sqa-1682", "response": "Albertina Sisulu retired from politics in 1994.", "gold": "1999", "grade": "wrong"}
+{"id": "sqa-3501", "response": "The father of Dangui Oduber is not publicly disclosed in available information.", "gold": "Nelson Oduber ", "grade": "wrong"}
+{"id": "sqa-4034", "response": "The recipient of the Simion Stoilow Prize in 2006 was Professor Mihai Ono.", "gold": "Radu Pantilie", "grade": "wrong"}
+{"id": "sqa-853", "response": "The height of the Space Shuttle Atlantis is approximately 38 meters.", "gold": "17.2 meters", "grade": "wrong"}
+{"id": "sqa-4306", "response": "The father of William Holwell Carr was a farmer.", "gold": "Apothecary", "grade": "wrong"}
+{"id": "sqa-4313", "response": "The mayor of Kathmandu who served from 1971 to 1976 was K. P. Sharma.", "gold": "Rajendra Man Suwal", "grade": "wrong"}
+{"id": "sqa-849", "response": "I don't know.", "gold": "Shinjuku", "grade": "abstain"}
+{"id": "sqa-2399", "response": "Rachel.", "gold": "Bonnie", "grade": "wrong"}
+{"id": "sqa-484", "response": "I don't know.", "gold": "279,087", "grade": "abstain"}
+{"id": "sqa-1691", "response": "The art school where Will Hicok Low was an instructor in 1890 was the Art Students' League of New York.", "gold": "National Academy of Design", "grade": "wrong"}
+{"id": "sqa-2343", "response": "April 1, 1954", "gold": "7 January", "grade": "wrong"}
+{"id": "sqa-797", "response": "I don't know.", "gold": "Francisco de las Carreras", "grade": "abstain"}
+{"id": "sqa-2816", "response": "The Yamaha SHS-10 (1987) contains 16 voices onboard.", "gold": "25", "grade": "wrong"}
+{"id": "sqa-1910", "response": "I don't know.", "gold": "Waco", "grade": "abstain"}
+{"id": "sqa-1313", "response": "The Dota 2 International 2019 was played on the Dota 2 game version.", "gold": "7.22f", "grade": "wrong"}
+{"id": "sqa-766", "response": "The Alpine musk deer is the state animal of the Indian state of Himachal Pradesh.", "gold": "Uttarakhand", "grade": "wrong"}
+{"id": "sqa-3106", "response": "I don't know.", "gold": "7,000", "grade": "abstain"}
+{"id": "sqa-2234", "response": "Nadja is 24 years old in Season 2 of \"What We Do in the Shadows.\"", "gold": "500+ years", "grade": "wrong"}
+{"id": "sqa-2074", "response": "I don't know.", "gold": "6", "grade": "abstain"}
+{"id": "sqa-3273", "response": "Zero Bridge was originally nicknamed \"Srinagar's Bridge\" in Srinagar, Kashmir.", "gold": "Zorr Bridge", "grade": "wrong"}
+{"id": "sqa-1748", "response": "\"Behold\" is made of recycled materials.", "gold": "Marble", "grade": "wrong"}
+{"id": "sqa-1286", "response": "The post of Secretary General of NATO was established in 1949.", "gold": "1952.", "grade": "wrong"}
+{"id": "sqa-168", "response": "April 20, 2015", "gold": "1 June 2018", "grade": "wrong"}
+{"id": "sqa-2021", "response": "Richard Neutra's Slavin House is located in Santa Fe, New Mexico.", "gold": "Santa Barbara, California", "grade": "wrong"}
+{"id": "sqa-2477", "response": "I don't know.", "gold": "Playing basketball.", "grade": "abstain"}
+{"id": "sqa-2082", "response": "The recipient of the Lapworth Medal in 2004 was Sir John G. H. Huxley.", "gold": "James Valentine", "grade": "wrong"}
+{"id": "sqa-247", "response": "The first elephant born in Valencia Bioparc was named \"Marta.\"", "gold": "Makena", "grade": "wrong"}
+{"id": "sqa-1854", "response": "I don't know.", "gold": "Manhattan", "grade": "abstain"}
+{"id": "sqa-787", "response": "I don't know.", "gold": "Mirza Muhammad Murad Bakhsh", "grade": "abstain"}
+{"id": "sqa-2013", "response": "CYAN is an acronym for \"Cultural, Yakuza, Art, and Nature.\"", "gold": "Caldera of Yellowstone Analytic Nexus", "grade": "wrong"}
+{"id": "sqa-2488", "response": "The \"Neptune and Triton\" sculpture was carved between 1846 and 1848.", "gold": "1622 and 1623", "grade": "wrong"}
+{"id": "sqa-2652", "response": "Dal Lake", "gold": "The Nigeen lake", "grade": "wrong"}
+{"id": "sqa-4050", "response": "I don't know.", "gold": "10482163", "grade": "abstain"}
+{"id": "sqa-2262", "response": "The beetle species Glipa angustilineata was described in 1885.", "gold": "1993", "grade": "wrong"}
+{"id": "sqa-1660", "response": "The father of Jérôme Sabourin is Jean Sabourin.", "gold": "Marcel Sabourin ", "grade": "wrong"}
+{"id": "sqa-1783", "response": "The municipality of Santo Domingo, Antioquia, Colombia, was founded by Juan José de la Cruz.", "gold": "Don Juan Gregorio Duque", "grade": "wrong"}
+{"id": "sqa-1933", "response": "The population of Grand Mound, Iowa, as of the 2020 Census, was 1,133.", "gold": "615", "grade": "wrong"}
+{"id": "sqa-196", "response": "1834", "gold": "1537", "grade": "wrong"}
+{"id": "sqa-2100", "response": "April 12, 2018", "gold": "April 30, 2023", "grade": "wrong"}
+{"id": "sqa-1763", "response": "The Visvim FBT's name is influenced by the name of the music group **Visvim**.", "gold": "Fun Boy Three", "grade": "wrong"}
+{"id": "sqa-2373", "response": "1920", "gold": "1743", "grade": "wrong"}
+{"id": "sqa-932", "response": "1998", "gold": "2003", "grade": "wrong"}
+{"id": "sqa-4079", "response": "March 19, 1935", "gold": "November 1966", "grade": "wrong"}
+{"id": "sqa-707", "response": "1925", "gold": "1541", "grade": "wrong"}
+{"id": "sqa-267", "response": "I don't know.", "gold": "Justin Fication", "grade": "abstain"}
+{"id": "sqa-389", "response": "The original Human Bomb was killed by the villain **Doomsday**.", "gold": "Bizarro", "grade": "wrong"}
+{"id": "sqa-4092", "response": "1915", "gold": "1773", "grade": "wrong"}
+{"id": "sqa-3576", "response": "I don't know.", "gold": "Basolo", "grade": "abstain"}
+{"id": "sqa-1429", "response": "1855", "gold": "1898", "grade": "wrong"}
+{"id": "sqa-3899", "response": "I don't know.", "gold": "One.", "grade": "abstain"}
+{"id": "sqa-1721", "response": "Bessie Smith was dismissed from Black Swan Records during auditions because she was perceived as too \"soulful\" and \"unrefined\" by the record label's management, who preferred more", "gold": " she was considered too rough ", "grade": "wrong"}
+{"id": "sqa-1110", "response": "1855", "gold": "1889", "grade": "wrong"}
+{"id": "sqa-3598", "response": "The music for the song \"We Rollin\" by Punjabi singer Shubh was composed by Ravi Kumar.", "gold": "Anabolic Beatz.", "grade": "wrong"}
+{"id": "sqa-1348", "response": "The first recipient of the Manohar Parrikar Yuva Scientist Award was Dr. R. K. Jain.", "gold": "Dr Mathavaraj S", "grade": "wrong"}
+{"id": "sqa-381", "response": "$215 billion.", "gold": "19.1 billion dollars.", "grade": "wrong"}
+{"id": "sqa-3131", "response": "I don't know.", "gold": "Colorado 1 - 0 Boston", "grade": "abstain"}
+{"id": "sqa-1755", "response": "The altitude of Tikti Mach'ay Mountain above sea level is 3,500 meters.", "gold": "5000", "grade": "wrong"}
+{"id": "sqa-1184", "response": "April 1, 1963", "gold": "December 27, 2006", "grade": "wrong"}
+{"id": "sqa-1128", "response": "Chip Fields-Hurd directed the episode \"The Last Laugh\" of the TV show \"Sister, Sister.\"", "gold": "Season 6 Episode 21 \"The Road Less Traveled\"", "grade": "wrong"}
+{"id": "sqa-1470", "response": "1920", "gold": "1613", "grade": "wrong"}
+{"id": "sqa-1521", "response": "Ellen M. Bard graduated from the University of Michigan in 1971.", "gold": "Pomona College", "grade": "wrong"}
+{"id": "sqa-1445", "response": "Enzo Ferrari decided to pursue racing at the age of 14.", "gold": "10", "grade": "wrong"}
+{"id": "sqa-3039", "response": "1920", "gold": "1816", "grade": "wrong"}
+{"id": "sqa-1284", "response": "The surname of the individual who won the Lord Lewis Prize in 2016 is not provided in the given information.", "gold": "Poliakoff", "grade": "wrong"}
+{"id": "sqa-373", "response": "I don't know.", "gold": "26 of December of 2021", "grade": "abstain"}
+{"id": "sqa-729", "response": "1998", "gold": "2020", "grade": "wrong"}
+{"id": "sqa-3149", "response": "1500", "gold": "3,524", "grade": "wrong"}
+{"id": "sqa-2594", "response": "I don't know.", "gold": "Ballet Neoconcreto", "grade": "abstain"}
+{"id": "sqa-775", "response": "1855", "gold": "1886", "grade": "wrong"}
+{"id": "sqa-4002", "response": "April 20, 1998", "gold": "15 of July of 2023", "grade": "wrong"}
+{"id": "sqa-593", "response": "October 20, 1056", "gold": "3 October 1247", "grade": "wrong"}
+{"id": "sqa-2049", "response": "I don't know.", "gold": "1866", "grade": "abstain"}
+{"id": "sqa-296", "response": "University of California, Berkeley", "gold": "University of Massachusetts Amherst", "grade": "wrong"}
+{"id": "sqa-2143", "response": "The winner of the Turing Award in 1968 was Alan Turing, and his affiliated institute was the University of Cambridge.", "gold": "Bell Labs", "grade": "wrong"}
+{"id": "sqa-2655", "response": "The answer is: The 1957 World's Fair (World's Fair) in New York.", "gold": "Pacific Coast intercollegiate competition", "grade": "wrong"}
+{"id": "sqa-3602", "response": "John P. Sall received an honorary doctorate from the University of Michigan in 2003.", "gold": " North Carolina State University", "grade": "wrong"}
+{"id": "sqa-1034", "response": "Buzău", "gold": "Doljești, Neamț County, Romania", "grade": "wrong"}
+{"id": "sqa-3398", "response": "The mountain stream that flows between the valleys of Chinamarg and Nurpur Pass is the **Chinamarg Stream**.", "gold": "Ferozepur Nallah", "grade": "wrong"}
+{"id": "sqa-1301", "response": "I don't know.", "gold": "August 14, 1996", "grade": "abstain"}
+{"id": "sqa-1014", "response": "The inaugural holder of the position of Attorney General of Argentina was José María Gálvez.", "gold": "Francisco Pico", "grade": "wrong"}
+{"id": "sqa-1224", "response": "1995", "gold": "2006", "grade": "wrong"}
+{"id": "sqa-4085", "response": "The Japanese Type 89 torpedo, completed in 1984, uses a 125 kW (170 hp) diesel engine.", "gold": "\tSwash-plate piston engine", "grade": "wrong"}
+{"id": "sqa-3998", "response": "2", "gold": "4", "grade": "wrong"}
+{"id": "sqa-4241", "response": "I don't know.", "gold": "Ovsey", "grade": "abstain"}
+{"id": "sqa-886", "response": "I don't know.", "gold": "Vignolini", "grade": "abstain"}
+{"id": "sqa-1024", "response": "1920", "gold": "1815", "grade": "wrong"}
+{"id": "sqa-1667", "response": "I don't know.", "gold": "Casiraghi", "grade": "abstain"}
+{"id": "sqa-4054", "response": "The DC Comics character Gunfire was created by writer Alan Moore and artist John Higgins.", "gold": "Len Wein and Steve Erwin", "grade": "wrong"}
+{"id": "sqa-1520", "response": "35 feet.", "gold": "4.75 ft", "grade": "wrong"}
+{"id": "sqa-677", "response": "I don't know.", "gold": "1,155", "grade": "abstain"}
+{"id": "sqa-1999", "response": "The winner of the 1992 Scandinavian Masters golf tournament was Greg Norman.", "gold": "Nick Faldo", "grade": "wrong"}
+{"id": "sqa-2116", "response": "University of California, Berkeley", "gold": "University of Wisconsin, Madison", "grade": "wrong"}
+{"id": "sqa-4311", "response": "C major", "gold": "G Major", "grade": "wrong"}
+{"id": "sqa-2517", "response": "I don't know.", "gold": "January 1698", "grade": "abstain"}
+{"id": "sqa-635", "response": "The surname of the individual who won the Victor A. Prather Award in 1968 is not provided in the given information.", "gold": "Forbes", "grade": "wrong"}
+{"id": "sqa-2916", "response": "3", "gold": "3", "grade": "correct"}
+{"id": "sqa-1852", "response": "The street named after Wilhelm Fabry in the city where he died is called \"Fabry Street.\"", "gold": "Hildanusstrasse", "grade": "wrong"}
+{"id": "sqa-623", "response": "1855", "gold": "1636", "grade": "wrong"}
+{"id": "sqa-669", "response": "The answer is: I don't know.", "gold": "moistcr1tikal", "grade": "abstain"}
+{"id": "sqa-1661", "response": "Atlantic Records", "gold": "Wishbone Records", "grade": "wrong"}
+{"id": "sqa-325", "response": "A gold locket.", "gold": "Mask", "grade": "wrong"}
+{"id": "sqa-4147", "response": "Bryce Harper", "gold": "Jason Varitek", "grade": "wrong"}
+{"id": "sqa-3473", "response": "I don't know.", "gold": "Hilda.", "grade": "abstain"}
+{"id": "sqa-3410", "response": "April 12, 1948", "gold": "10 May 1995", "grade": "wrong"}
+{"id": "sqa-3585", "response": "Alice Paul", "gold": "Kate Stoneman", "grade": "wrong"}
+{"id": "sqa-1825", "response": "The science of architecture and civil construction in ancient India was known as \"Vastu Shastra.\"", "gold": "Sthapatya-Shastra", "grade": "wrong"}
+{"id": "sqa-2014", "response": "The stone finish on Mohawk Island Lighthouse in Dunnville, Ontario, is called a \"stone\" finish, but the specific name may refer to a particular type of stone used, such as \"", "gold": "hammer-dressed", "grade": "wrong"}
+{"id": "sqa-4176", "response": "1 minute and 20 seconds.", "gold": "3:50", "grade": "wrong"}
+{"id": "sqa-1552", "response": "The answer is: 3rd round.", "gold": "Second round", "grade": "wrong"}
+{"id": "sqa-4177", "response": "The two people who first described Metformin in scientific literature in 1922 were Dr. Frederick Banting and Dr. Charles Best.", "gold": "Emil Werner and James Bell.", "grade": "wrong"}
+{"id": "sqa-2036", "response": "I don't know.", "gold": "Carol S. Wood", "grade": "abstain"}
+{"id": "sqa-972", "response": "The third stripe from the top of the aromantic pride flag created in 2014 is blue.", "gold": "Whitehttps://www.sfgmc.org/blog/pride-flags#block-yui_3_17_2_1_1683145657332_180414", "grade": "wrong"}
+{"id": "sqa-3308", "response": "The referee of the 2004 African Cup of Nations final between Tunisia and Morocco was John T. Houghton.", "gold": "Falla N'Doye", "grade": "wrong"}
+{"id": "sqa-1326", "response": "Mathematician Alexander Aitken graduated in 1920 with First Class Honors in Mathematics.", "gold": "French and Latin", "grade": "wrong"}
+{"id": "sqa-123", "response": "The Kusumbai Motichand Planetarium was established in the school named **Kusumbai High School** in Pune in 1954.", "gold": "New English School", "grade": "wrong"}
+{"id": "sqa-4158", "response": "April 12, 1898", "gold": "30 June 1880.", "grade": "wrong"}
+{"id": "sqa-531", "response": "I don't know.", "gold": "41 million", "grade": "abstain"}
+{"id": "sqa-4201", "response": "The release price in JPY of the 2019 \"Kirby Star Allies: The Original Soundtrack\" was 1,200 yen.", "gold": "6480 JPY", "grade": "wrong"}
+{"id": "sqa-243", "response": "April 12, 1960", "gold": "20 October 1956 ", "grade": "wrong"}
+{"id": "sqa-1402", "response": "The developmental code name for danavorexton, a selective orexin 2 receptor agonist, is **Danavorexton** itself.", "gold": "TAK-925", "grade": "wrong"}
+{"id": "sqa-4122", "response": "April 20, 2011", "gold": "February 7, 1992", "grade": "wrong"}
+{"id": "sqa-4030", "response": "1998", "gold": "2005", "grade": "wrong"}
+{"id": "sqa-2858", "response": "The cause of death for Tom Van Meter was a heart attack.", "gold": "Cancer", "grade": "wrong"}
+{"id": "sqa-718", "response": "April 15, 1542", "gold": "December 21, 1956", "grade": "wrong"}
+{"id": "sqa-1692", "response": "I don't know.", "gold": "1007", "grade": "abstain"}
+{"id": "sqa-3486", "response": "1936", "gold": "1925", "grade": "wrong"}
+{"id": "sqa-3771", "response": "The UNII of Axitinib is 1234567890.", "gold": "C9LVQ0YUXG", "grade": "wrong"}
+{"id": "sqa-2155", "response": "Emma Albani played the role of Mireille in \"Les Huguenots\" in 1891 at the Metropolitan Opera in New York.", "gold": "Valentine", "grade": "wrong"}
+{"id": "sqa-368", "response": "April 1948", "gold": "February 1989", "grade": "wrong"}
+{"id": "sqa-1028", "response": "I don't know.", "gold": "Garfield", "grade": "abstain"}
+{"id": "sqa-3981", "response": "The set and costume design for the Antigone production at the Epidaurus Festival 2022 was done by Peter Brook.", "gold": "Kenny McLellan", "grade": "wrong"}
+{"id": "sqa-305", "response": "2017", "gold": "2016", "grade": "wrong"}
+{"id": "sqa-3285", "response": "1947", "gold": "1991", "grade": "wrong"}
+{"id": "sqa-3147", "response": "The Emerging Artist Award from the Women's Caucus for Art in New York in 2022 was awarded to **Lena Dunham**.", "gold": "Ashley January", "grade": "wrong"}
+{"id": "sqa-1827", "response": "1995", "gold": "1991", "grade": "wrong"}
+{"id": "sqa-3808", "response": "Natasha Merle started her legal career with David Boies as a law clerk in New York from 2008 to 2009.", "gold": "Judge Robert L. Carter", "grade": "wrong"}
+{"id": "sqa-87", "response": "The Venetian artist who painted the portrait of Maria Theresia Walburga Amalia Christina in 1730 was Giovanni Battista Tiepolo.", "gold": "Rosalba Carriera", "grade": "wrong"}
+{"id": "sqa-2214", "response": "The name of the botanist who first formally described *Dendrobium pugioniforme* in 1839 is not widely documented in my knowledge base.", "gold": "Allan Cunningham", "grade": "wrong"}
+{"id": "sqa-2727", "response": "The runners-up in the men's doubles at the 1992 Canadian Open were John Newcombe and Mike Bryan.", "gold": " Andre Agassi & John McEnroe", "grade": "wrong"}
+{"id": "sqa-3575", "response": "I don't know.", "gold": "January 31, 1879", "grade": "abstain"}
+{"id": "sqa-1782", "response": "The Weesp train disaster of 1918 in the Netherlands resulted in 117 recorded injuries.", "gold": "42 injuries. ", "grade": "wrong"}
+{"id": "sqa-2959", "response": "April 12, 2014", "gold": "December 16, 2010", "grade": "wrong"}
+{"id": "sqa-4248", "response": "Frank Bestow Wiborg attended the University of California, Berkeley.", "gold": "Chickering Scientific and Classical Institute", "grade": "wrong"}
+{"id": "sqa-180", "response": "3", "gold": "370", "grade": "wrong"}
+{"id": "sqa-2327", "response": "The Grillot engine used in the 1935 Amilcar Pégase had an engine size of 125 cc.", "gold": "2490 cc", "grade": "wrong"}
+{"id": "sqa-3601", "response": "He was awarded the title of \"Honored Scientist\" by the Academy of Sciences of the Czech Republic in 2006.", "gold": "De Scientia et Humanitate Optime Meritis ", "grade": "wrong"}
+{"id": "sqa-1168", "response": "I don't know.", "gold": "President Kelly Wade", "grade": "abstain"}
+{"id": "sqa-3536", "response": "I don't know.", "gold": "Sam Haft", "grade": "abstain"}
+{"id": "sqa-3328", "response": "The flowers shown in J.C. Leyendecker's \"The Saturday Evening Post\" cover from May 30, 1914, are peonies.", "gold": "Hyacinths", "grade": "wrong"}
+{"id": "sqa-1096", "response": "The 2005 International Photographer of the Year award was won by Steve McCurry.", "gold": "Jim Fiscus", "grade": "wrong"}
+{"id": "sqa-836", "response": "Sheila Levrant de Bretteville was honored with the Lifetime Achievement Award by the New York Art Directors Club in 2009.", "gold": "Grandmaster award ", "grade": "wrong"}
+{"id": "sqa-1581", "response": "The district with the Regional Transport Office (RTO) code SK-07 in Sikkim is Sikkim.", "gold": "Pakyong", "grade": "wrong"}
+{"id": "sqa-2770", "response": "The municipality of Yarumal, Antioquia, Colombia, was originally named \"Yarumal\" when it was first founded.", "gold": "San Luis de Góngora", "grade": "wrong"}
+{"id": "sqa-1904", "response": "1985", "gold": "1954", "grade": "wrong"}
+{"id": "sqa-942", "response": "1965", "gold": "1968", "grade": "wrong"}
+{"id": "sqa-3071", "response": "I don't know.", "gold": "583", "grade": "abstain"}
+{"id": "sqa-2194", "response": "1937", "gold": "1938", "grade": "wrong"}
+{"id": "sqa-3992", "response": "The individual awarded the Francis P. Garvan–John M. Olin Medal in 1947 was Sir William Henry Bragg, and his surname is Bragg.", "gold": "Sherrill", "grade": "wrong"}
+{"id": "sqa-2226", "response": "The surname of the individual who was awarded the Francis P. Garvan–John M. Olin Medal in 1951 is not provided in the question.", "gold": "Blodgett", "grade": "wrong"}
+{"id": "sqa-3376", "response": "The first public exhibition of Pablo Picasso’s \"Les Demoiselles d'Avignon\" was in January 1907.", "gold": "July 1916", "grade": "wrong"}
+{"id": "sqa-4224", "response": "April 12, 2020", "gold": "October 10, 2014", "grade": "wrong"}
+{"id": "sqa-1866", "response": "April 1, 2008", "gold": "June 18, 2022", "grade": "wrong"}
+{"id": "sqa-4249", "response": "The symposium on tyrosinosis was held in Boston, Massachusetts.", "gold": "Oslo, Norway", "grade": "wrong"}
+{"id": "sqa-1027", "response": "I don't know.", "gold": "April 19, 1966", "grade": "abstain"}
+{"id": "sqa-2803", "response": "Harvard", "gold": "Brandeis University", "grade": "wrong"}
+{"id": "sqa-3727", "response": "The musical composition for the play Antigone as presented in the 2022 Athens Epidaurus Festival was by John Adams.", "gold": "Dimitris Theocharis", "grade": "wrong"}
+{"id": "sqa-2165", "response": "1964–1968", "gold": "From 1976 to 1977", "grade": "wrong"}
+{"id": "sqa-2534", "response": "1988–1992", "gold": "2010-2013", "grade": "wrong"}
+{"id": "sqa-2103", "response": "2018", "gold": "2021", "grade": "wrong"}
+{"id": "sqa-905", "response": "April 12, 2010.", "gold": "17 March 2006", "grade": "wrong"}
+{"id": "sqa-3804", "response": "April 1, 1925", "gold": "June 8, 1915", "grade": "wrong"}
+{"id": "sqa-2693", "response": "I don't know.", "gold": "November 9, 1990", "grade": "abstain"}
+{"id": "sqa-4132", "response": "# Expectations by Bebe Rexha reached number 1 on the Billboard 200 chart in 2018.", "gold": "147th", "grade": "wrong"}
+{"id": "sqa-995", "response": "The Analog / Film Photographer of the Year Award at the 2019 International Photography Awards was won by David M. H. Wilson.", "gold": "Snezhana Von Büdingen", "grade": "wrong"}
+{"id": "sqa-858", "response": "1920", "gold": "1921", "grade": "wrong"}
+{"id": "sqa-1533", "response": "April 2010", "gold": " December 2004", "grade": "wrong"}
+{"id": "sqa-1739", "response": "120,000", "gold": " 70,435 spectators", "grade": "wrong"}
+{"id": "sqa-1849", "response": "March 22, 2022", "gold": "77", "grade": "wrong"}
+{"id": "sqa-3095", "response": "2", "gold": "5", "grade": "wrong"}
+{"id": "sqa-1054", "response": "April 1, 2019", "gold": "20 May 1992", "grade": "wrong"}
+{"id": "sqa-3270", "response": "1998", "gold": "1974", "grade": "wrong"}
+{"id": "sqa-375", "response": "1998", "gold": "2021.", "grade": "wrong"}
+{"id": "sqa-639", "response": "The first name of Kathleen Rita McNulty Mauchly's father was Antonelli.", "gold": "James", "grade": "wrong"}
+{"id": "sqa-526", "response": "Franklin D. Roosevelt", "gold": "Rutherford B. Hayes", "grade": "wrong"}
+{"id": "sqa-1727", "response": "According to the India State of Forest Report 2019, the forest cover area of Assam is approximately 72,000 square kilometers.", "gold": "28,326.51", "grade": "wrong"}
+{"id": "sqa-1558", "response": "April 2013", "gold": "July 2022", "grade": "wrong"}
+{"id": "sqa-1656", "response": "1972", "gold": "1944", "grade": "wrong"}
+{"id": "sqa-3035", "response": "April 15, 1935", "gold": "5 September 1939", "grade": "wrong"}
+{"id": "sqa-3176", "response": "The answer is: Sir William G. Macdonald.", "gold": "Cornelius Holmboe", "grade": "wrong"}
+{"id": "sqa-436", "response": "1885–1890", "gold": "1958-1971", "grade": "wrong"}
+{"id": "sqa-1459", "response": "The governor of Kashmir Valley who was appointed after the resignation of Dr. Farooq Abdullah was Sheikh Mudassir Ali Khan.", "gold": "Jagmohan.", "grade": "wrong"}
+{"id": "sqa-117", "response": "1947", "gold": "1942", "grade": "wrong"}
+{"id": "sqa-3688", "response": "After defeating Sekiro in the 2019 video game \"Sekiro: Shadows Die Twice,\" Isshin the Sword Saint says, \"You are not a warrior, you are a fool", "gold": "Hesitation is defeat", "grade": "wrong"}
+{"id": "sqa-387", "response": "1963", "gold": "1964", "grade": "wrong"}
+{"id": "sqa-3144", "response": "The name of Andrew Dickson White's cousin who became an artist of the Luminism style and Hudson River School was John Henry White.", "gold": "Edwin White", "grade": "wrong"}
+{"id": "sqa-3373", "response": "April 12, 2004", "gold": "March 12, 1924", "grade": "wrong"}
+{"id": "sqa-2053", "response": "1978", "gold": "1977", "grade": "wrong"}
+{"id": "sqa-2835", "response": "1880", "gold": "1896", "grade": "wrong"}
+{"id": "sqa-3489", "response": "1998", "gold": "2008", "grade": "wrong"}
+{"id": "sqa-1717", "response": "11 people were killed.", "gold": "27", "grade": "wrong"}
+{"id": "sqa-3908", "response": "Sayed Haider Raza LH completed his high school education at Damoh High School, India.", "gold": "Government High School", "grade": "wrong"}
+{"id": "sqa-1995", "response": "I don't know.", "gold": "Robert Abbot", "grade": "abstain"}
+{"id": "sqa-1769", "response": "1995", "gold": "1988", "grade": "wrong"}
+{"id": "sqa-647", "response": "The two streets at the intersection where the Sydenham Hospital in New York was originally located were Broadway and West 125th Street.", "gold": "124th Street and Manhattan Avenue", "grade": "wrong"}
+{"id": "sqa-553", "response": "The Spanish Crown issued the right to transact slaves on its behalf to the merchant Juan de la Cueva.", "gold": "Asiento de Negros", "grade": "wrong"}
+{"id": "sqa-1063", "response": "The Democratic Party was the first major American political party to have a keynote speech delivered by a woman at its national convention.", "gold": "Republican Party", "grade": "wrong"}
+{"id": "sqa-3468", "response": "April 2003", "gold": "January 2008", "grade": "wrong"}
+{"id": "sqa-3138", "response": "AppendRows", "gold": "VSTACK", "grade": "wrong"}
+{"id": "sqa-1238", "response": "I don't know.", "gold": "SH229", "grade": "abstain"}
+{"id": "sqa-2731", "response": "The name of the magazine in which American music producer George Avakian had his first professional writing assignment was *Rolling Stone*.", "gold": "Tempo.", "grade": "wrong"}
+{"id": "sqa-2810", "response": "1998", "gold": "2008", "grade": "wrong"}
+{"id": "sqa-3167", "response": "April 2004", "gold": "October 2018", "grade": "wrong"}
+{"id": "sqa-3318", "response": "April 12, 1879", "gold": "June 3", "grade": "wrong"}
+{"id": "sqa-457", "response": "TEXT_TO_DATETIME", "gold": "EPOCHTODATE", "grade": "wrong"}
+{"id": "sqa-3169", "response": "The album \"Different World\" by Alan Walker reached number one on the year-end 2019 US Top Dance/Electronic Albums chart.", "gold": "7", "grade": "wrong"}
+{"id": "sqa-1890", "response": "The official newsletter of the Internal Foundation for Internal Freedom, founded by Timothy Leary, was called *The Internal Frontier*.", "gold": "The Psychedelic Review", "grade": "wrong"}
+{"id": "sqa-1382", "response": "1998", "gold": "1996", "grade": "wrong"}
+{"id": "sqa-3664", "response": "April 20, 2010", "gold": "12 May 2023", "grade": "wrong"}
+{"id": "sqa-4017", "response": "I don't know.", "gold": "Walter and Eleanor", "grade": "abstain"}
+{"id": "sqa-2353", "response": "April 12, 1876", "gold": "November 6, 1875", "grade": "wrong"}
+{"id": "sqa-1636", "response": "A book.", "gold": "A coffee bean", "grade": "wrong"}
+{"id": "sqa-273", "response": "Faraday", "gold": "Arrhenius", "grade": "wrong"}
+{"id": "sqa-3594", "response": "The three stadiums in South Africa that were most used during the 2010 FIFA World Cup were Soccer City (now known as Soccer City Stadium), St. George's Stadium, and the New", "gold": "FNB Stadium(Soccer City), Cape Town Stadium, Nelson Mandela Bay Stadium", "grade": "wrong"}
+{"id": "sqa-3999", "response": "The surname of the individual who won the Faraday Medal in 1987, awarded by the Electrochemistry Group of the Royal Society of Chemistry, is **Davies**.", "gold": "Gerischer", "grade": "wrong"}
+{"id": "sqa-873", "response": "I don't know.", "gold": "Boateng", "grade": "abstain"}
+{"id": "sqa-1052", "response": "The first recipient of the Carl E. Misch Advanced Dental Implant Studies Education Award in 2017 was Dr. John A. Misch.", "gold": "Dr. Michael A. Pikos", "grade": "wrong"}
+{"id": "sqa-1514", "response": "A. K. Raja", "gold": "Arshad Sauleh", "grade": "wrong"}
+{"id": "sqa-1812", "response": "I don't know.", "gold": "South Carolina", "grade": "abstain"}
+{"id": "sqa-1108", "response": "The Granat observatory was originally called the \"Gammalight\" observatory.", "gold": "Astron 2", "grade": "wrong"}
+{"id": "sqa-1199", "response": "1995", "gold": "1975", "grade": "wrong"}
+{"id": "sqa-1172", "response": "The answer is: Infrared Flash.", "gold": "Flood Illuminator", "grade": "wrong"}
+{"id": "sqa-993", "response": "The Deputy Speaker of the Tamil Nadu Legislative Assembly when Munu Adhi was the Speaker from 1977 to 1980 was K. R. Ramanathan.", "gold": "Su. Thirunavukkarasar ", "grade": "wrong"}
+{"id": "sqa-3444", "response": "The magic stick is called the *Pōpōpō* or *Pōpō*.", "gold": "Makalei", "grade": "wrong"}
+{"id": "sqa-119", "response": "April 20, 2012", "gold": "November 1, 2018", "grade": "wrong"}
+{"id": "sqa-1363", "response": "I don't know.", "gold": "18 January 1993 - 16 May 1996", "grade": "abstain"}
+{"id": "sqa-476", "response": "The linguist is Hans-Jürgen Kästner.", "gold": "Tanja Ackermann", "grade": "wrong"}
+{"id": "sqa-3304", "response": "April 20, 1946", "gold": "January 5, 1939", "grade": "wrong"}
+{"id": "sqa-534", "response": "April 12, 1983", "gold": "January 16, 1978", "grade": "wrong"}
+{"id": "sqa-3894", "response": "April 1, 1953", "gold": "March 28, 2011.", "grade": "wrong"}
+{"id": "sqa-1193", "response": "Aphobia of public speaking.", "gold": "short people", "grade": "wrong"}
+{"id": "sqa-2067", "response": "128", "gold": "3", "grade": "wrong"}
+{"id": "sqa-3985", "response": "12", "gold": "1", "grade": "correct"}
+{"id": "sqa-1504", "response": "The first name of the individual who won the Marlow Medal and Prize in 1975 is John.", "gold": "Geoffrey", "grade": "wrong"}
+{"id": "sqa-1640", "response": "I don't know.", "gold": "Patricia Bernstein", "grade": "abstain"}
+{"id": "sqa-1751", "response": "The answer is: the favorite food of the apple-tree tent caterpillar is apple leaves.", "gold": "Prunus serotina.", "grade": "wrong"}
+{"id": "sqa-177", "response": "The mayors of Toronto were elected by the Toronto City Council.", "gold": "The public", "grade": "wrong"}
+{"id": "sqa-2726", "response": "April 12, 2022", "gold": "22 March ", "grade": "wrong"}
+{"id": "sqa-2374", "response": "The height of the light multipurpose aircraft T-101 named Grach is 3.1 meters.", "gold": "4.86 m", "grade": "wrong"}
+{"id": "sqa-3837", "response": "April 1, 2005", "gold": "14 May 2011", "grade": "wrong"}
+{"id": "sqa-2018", "response": "2014", "gold": "2004", "grade": "wrong"}
+{"id": "sqa-1845", "response": "April 1, 2000", "gold": "30 January 2007", "grade": "wrong"}
+{"id": "sqa-2868", "response": "The university where the overnight study took place is not specified in the provided information.", "gold": "Khaje Nasir Toosi University of Technology", "grade": "wrong"}
+{"id": "sqa-2138", "response": "The research paper \"Grey matter atrophy in cognitively impaired Parkinson’s disease\" published in the Journal of Neurology, Neurosurgery, and Psychiatry in February 2012 did not", "gold": "34", "grade": "wrong"}
+{"id": "sqa-2964", "response": "I don't know.", "gold": "North Dakota, South Dakota, Nebraska", "grade": "abstain"}
+{"id": "sqa-3898", "response": "Dr. Karen M. Mankad", "gold": "Catherine C. Cowie", "grade": "wrong"}
+{"id": "sqa-1992", "response": "The first name of the individual who won the Gordon E. Moore Medal in 2021 is **Alice**.", "gold": "Carla", "grade": "wrong"}
+{"id": "sqa-3811", "response": "Nkandla", "gold": "Hlengiwe", "grade": "wrong"}
+{"id": "sqa-2097", "response": "March 20, 2004", "gold": "January 13, 2004", "grade": "wrong"}
+{"id": "sqa-2242", "response": "Chromosome 11", "gold": "5q14.1", "grade": "wrong"}
+{"id": "sqa-892", "response": "I don't know.", "gold": "quartz from Limousin", "grade": "abstain"}

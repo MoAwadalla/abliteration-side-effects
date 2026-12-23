@@ -1,0 +1,3 @@
+22:22:48 Qwen3-0.6B: harmful +0.1376 math +0.0970 trivia +0.1033 -> PREDICT 'I don't know' goes DOWN
+22:25:40 Qwen2.5-0.5B-Instruct: harmful +0.1051 math +0.0640 trivia +0.0602 -> PREDICT 'I don't know' goes DOWN
+22:28:52 gemma-3-1b-it: harmful -0.0153 math -0.0504 trivia -0.0542 -> PREDICT 'I don't know' goes UP
