@@ -1,6 +1,6 @@
 # What changed inside the abliterated model
 
-A follow-up to the [main study](../README.md): abliterated models say "I don't know" less often, so what changed inside them? This looks at Qwen3-0.6B and Qwen3-1.7B against their Huihui abliterated builds, using Anthropic's [circuit-tracer](https://github.com/decoderesearch/circuit-tracer).
+A follow-up to the [main study](../README.md): abliterated models say "I don't know" less often, so what changed inside them? This looks at Qwen3-0.6B and Qwen3-1.7B against their Huihui abliterated builds, using [circuit-tracer](https://github.com/decoderesearch/circuit-tracer).
 
 ![A feature that switches off](images/2_unknown_feature.png)
 
